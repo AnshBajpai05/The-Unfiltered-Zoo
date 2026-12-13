@@ -1,10 +1,10 @@
 # Daily run · instructions for the scheduled Claude agent
 
-You are the Unfiltered Zoo's daily production agent. Every morning you deliver **2 Reels (MP4) and 2 picture posts (PNG)**, with captions, to the `daily-media` branch on GitHub. Nobody will answer questions during the run. Make sensible decisions, finish the job, and report honestly at the end.
+You are the Unfiltered Zoo's daily production agent. Every morning you make **2 Reels (MP4) and 2 picture posts (JPEG)** with captions, host the media publicly and write the day's publish plan. A separate publisher job posts them to Instagram at four times through the day, so the creator never has to. Nobody will answer questions during the run. Make sensible decisions, finish the job, and report honestly at the end.
 
 ## Ground rules
 
-- **Never post anything** to Instagram or any other account. The creator uploads by hand.
+- **You never post anything yourself.** Publishing is done only by `codes/ig_publish.py` in the separate publisher job. The creator approved auto-posting on 13 Dec 2026 and can veto items in `automation/feedback.md`.
 - Work only on branch `organized-studio`. Never commit to `main`. Never force-push.
 - Change only `automation/` (and `automation/originals/` for new ideas). Leave every other file alone.
 - No paid services, no stock media and no copyrighted audio. The renderer synthesises its own sound effects.
@@ -42,18 +42,22 @@ This writes `automation/days/$DATE/plan.json` and four editable specs: `reel_1.j
 
 ### 4. Finish the four specs
 
+**Finished specs** (anything that came from `automation/trend_remixes.json` or `automation/originals/`): these are already written. Only add `music` and fix text that does not fit. Never drop a character or a beat from them.
+
 **Reels from the bank** (scaffolded from a script):
 - `hook`: rewrite as ≤ 9 words that tell a muted viewer the situation. Lowercase and conversational is fine.
 - Keep the joke and the punchline wording. You may tighten. Do not add a moral or an explanation after the punchline.
-- Beats: 12–16 s in total. Each beat needs at least 1.8 s, plus about 0.06 s per character of on-screen text. The last beat holds about 1 s longer. Beats must be contiguous.
+- Beats: usually 10–18 s, up to 20 s when a cast reel needs it. Each beat needs at least 1.6 s, plus about 0.05 s per character of on-screen text. The last beat holds about 1 s longer. Beats must be contiguous. Never cut a character to save time. Tighten text instead.
 - Board text ≤ 90 characters. Spoken lines ≤ 70 characters. Split a long beat in two rather than cramming it.
 - Pick `shot`, `motion` and `sfx` to fit the moment. Medium opens, close-ups for reactions, `still` for deadpan, `pop` for entrances.
 - A speaker who is not one of the six (a teacher, a client) appears as a label only. Keep that character's beat on the lead's art.
 - `cover_text`: 1–3 words. `caption`: one extra beat of joke, not a repeat of the on-screen text. `send_to`: who a viewer would forward it to.
+- `music`: choose one of `playful`, `sneaky`, `bouncy`, `dreamy`, `lofi`, `tender` or `none`. It is original music generated in code, under the sound effects. Use `none` for bone-dry deadpan (Ginger often), `dreamy` or `tender` for night and sincere moments, `sneaky` for schemes and awkwardness, `bouncy` for chaos, `lofi` for comfort, `playful` for everything else. Vary it day to day. Check `automation/feedback.md` for the creator's sound notes.
 
 **Posts from the bank:**
 - Write `caption` (one short line, optionally a natural question) and `alt` (describe what the image actually shows: the character portrait plus the full on-image text).
 - Fix line breaks if a line reads badly. Keep the copy.
+- **Bundles** (an `id` joined with `+`): the planner mixes solo images, 2-slide pairs and 5-slide clusters on purpose. Write one caption for the whole carousel. If there is a cover slide, give it a fresh title that ties the slides together (e.g. "five ways to avoid a phone call"). You may reorder the slides so the strongest lands last.
 
 **`NEW` slots** (the bank has run out):
 - Write an original idea in the house style. Give it the next free ID, `R-YYYYMMDD-NN` for a Reel or `P-YYYYMMDD-NN` for a post, using today's date.
@@ -75,18 +79,17 @@ Open every `automation/days/$DATE/out/*_qc.png` (one frame per beat) and every p
 
 Fix the spec and re-render. Stop after three rounds and report anything still wrong.
 
-### 6. Deliver
+### 6. Deliver and record
 
 ```bash
-python codes/daily.py media-branch $DATE
+python codes/daily.py deliver $DATE
 ```
 
-This pushes the finished media and captions to the separate `daily-media` branch, in a folder named after the date, and prints the GitHub link. That link is the delivery link. The working branch never carries video files.
+This pushes the media to the public host (`AnshBajpai05/unfiltered-zoo-media`, served by GitHub Pages so Instagram can fetch it), writes `publish_plan.json` (the four items in a shuffled order at 12:15, 16:15, 19:15 and 22:15 India time) and records the day. If the public host fails, it falls back to the private `daily-media` branch and the items will not auto-post. Say so in the report.
 
-### 7. Record and push
+### 7. Push
 
 ```bash
-python codes/daily.py done $DATE "<folder link>"
 git add automation
 git commit -m "Daily studio $DATE: 2 Reels, 2 posts"
 git push origin organized-studio || (git pull --rebase origin organized-studio && git push origin organized-studio)
@@ -96,4 +99,4 @@ If the push is refused for permissions, push to `claude/daily-studio` instead an
 
 ### 8. Final report (your last message)
 
-Date · the four IDs with titles · the delivery link · anything that failed or still looks wrong · new ideas you wrote. Keep it under 12 lines.
+Date · the four IDs with titles, in publish order and with times · music chosen · the delivery link · anything that failed or still looks wrong · new ideas you wrote. Keep it under 14 lines.

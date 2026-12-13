@@ -1,7 +1,7 @@
 """Render Unfiltered Zoo posts (1080x1350 PNG) and Reels (1080x1920 MP4) from JSON specs.
 
 Python 3.10+. Needs Pillow and fonttools, plus ffmpeg on PATH or the imageio-ffmpeg package.
-Spec formats are documented in automation/SPECS.md.
+Spec formats are documented in automation/SPECS.md. Music comes from zoo_music.py (generated, original).
 
     python zoo_render.py post  spec.json  out_dir
     python zoo_render.py reel  spec.json  out_dir
@@ -345,8 +345,8 @@ def render_post(spec, out_dir, stem):
     files, problems = [], []
     for i, s in enumerate(slides, 1):
         img, ok = post_slide(spec, s, i, len(slides))
-        f = out_dir / f'{stem}_{i:02}.png'
-        img.save(f, optimize=True)
+        f = out_dir / f'{stem}_{i:02}.jpg'  # Instagram's API accepts JPEG only
+        img.save(f, quality=93, optimize=True)
         files.append(f)
         if not ok:
             problems.append(f'slide {i}: text did not fit at the minimum size; shorten it')
@@ -530,6 +530,12 @@ def mix_audio(spec, total, path):
         for i in range(n):
             prev = prev * .995 + rnd.uniform(-1, 1) * .005
             buf[i] = prev * .6
+    music = spec.get('music', 'none')
+    if music and music != 'none':
+        import zoo_music
+        bed = zoo_music.bed(music, total, spec.get('id', ''))
+        for i in range(min(n, len(bed))):
+            buf[i] += bed[i]
     cues = list(spec.get('sfx', []))
     for b in spec['beats']:
         if b.get('sfx') and b['sfx'] != 'none':
@@ -583,7 +589,7 @@ def render_reel(spec, out_dir, stem):
     video = out_dir / f'{stem}.mp4'
     cmd = [ffmpeg_bin(), '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{RW}x{RH}', '-r', str(FPS),
            '-i', '-', '-i', str(audio), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
-           '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', str(video)]
+           '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', str(video)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     problems, qc, cache, seen = [], [], {}, set()
     for f in range(int(round(total * FPS))):
@@ -614,8 +620,8 @@ def render_reel(spec, out_dir, stem):
         raise SystemExit('ffmpeg failed')
     audio.unlink()
     cov, ok = cover(spec)
-    cov_file = out_dir / f'{stem}_cover.png'
-    cov.save(cov_file, optimize=True)
+    cov_file = out_dir / f'{stem}_cover.jpg'
+    cov.save(cov_file, quality=93, optimize=True)
     if not ok:
         problems.append('cover text did not fit')
     sheet = Image.new('RGB', (270 * min(len(qc), 6), 480 * math.ceil(len(qc) / 6)), PAPER)

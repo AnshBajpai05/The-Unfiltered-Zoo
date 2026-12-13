@@ -6,12 +6,13 @@
     python daily.py render DATE            render every spec in that folder to automation/days/DATE/out
     python daily.py check DATE             fail if any spec is unfinished (TODO, missing caption or alt text)
     python daily.py done DATE LINK         record delivery in status.json and automation/log.md
+    python daily.py deliver DATE           host media publicly, write the shuffled publish plan, record the day
     python daily.py media-branch DATE      fallback delivery: push the day's media to the daily-media branch
     python daily.py today                  print today's date in India time
 
 Planning is deterministic: the same queue gives the same schedule. Nothing here posts anywhere.
 """
-import ast, datetime as dt, json, re, sys
+import ast, datetime as dt, hashlib, json, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -28,6 +29,27 @@ REELS_FIRST = ['R-20261213-02', 'Z122', 'R-20261213-04', 'R-20261213-01', 'R-202
 POSTS_FIRST = ['P-20261213-11', 'Z076', 'P-20261213-02', 'Z134', 'P-20261213-09', 'Z083', 'Z127',
                'P-20261213-10', 'Z021', 'P-20261213-12']
 SERIES_GAP = 3  # days between two items of the same series
+# Post shapes shuffle by date: a solo image, a 2-slide pair or a 5-slide cluster (creator request, 13 Dec 2026).
+SHAPES = [1, 1, 1, 1, 2, 2, 2, 5, 5, 5]
+SLOT_TIMES = ['12:15', '16:15', '19:15', '22:15']  # India time; must match the publisher's cron
+MEDIA_REPO = 'https://github.com/AnshBajpai05/unfiltered-zoo-media.git'
+MEDIA_URL = 'https://anshbajpai05.github.io/unfiltered-zoo-media'
+
+
+def flat(entries):
+    return [i for e in entries for i in (e if isinstance(e, list) else [e])]
+
+
+def single(x):
+    if x['kind'] != 'post' or x.get('series') or x.get('pin'):
+        return False
+    if x.get('spec'):
+        return len(x['spec']['slides']) == 1
+    return x.get('fmt') in ('Picture', 'Siblings', 'Me & Twin')
+
+
+def shape_for(day, slot):
+    return SHAPES[int(hashlib.md5(f'{day}/{slot}'.encode()).hexdigest(), 16) % len(SHAPES)]
 
 
 def today():
@@ -112,7 +134,7 @@ def schedule(start=None):
     old = load(AUTO / 'schedule.json', {'days': {}})
     # Keep days that already happened so history is stable; replan from start onwards.
     kept = {d: v for d, v in old.get('days', {}).items() if d < start}
-    used = {i for v in kept.values() for i in v['reels'] + v['posts']}
+    used = {i for v in kept.values() for i in v['reels'] + flat(v['posts'])}
     items = [x for x in queue['items'] if x['id'] not in used]
     pinned = {}
     for x in items:
@@ -150,7 +172,20 @@ def schedule(start=None):
                         continue
                     break
                 pool.remove(pick)
-                plan[key].append(pick['id'])
+                entry = pick['id']
+                if kind == 'post' and single(pick):
+                    size = shape_for(d, len(plan[key]))
+                    bundle, casts = [pick['id']], {pick['cast']}
+                    for x in list(pool):
+                        if len(bundle) >= size:
+                            break
+                        if single(x) and in_window(x, d) and x['cast'] not in casts:
+                            pool.remove(x)
+                            bundle.append(x['id'])
+                            casts.add(x['cast'])
+                    if len(bundle) > 1:
+                        entry = bundle
+                plan[key].append(entry)
                 leads.add(pick['cast'])
                 ensemble |= pick['cast'] == 'Ensemble'
                 if pick.get('series'):
@@ -226,6 +261,28 @@ def post_from_bank(x):
     return spec
 
 
+def bundle_spec(srcs):
+    """Several single images in one carousel. Five get a cover slide; two run back to back."""
+    slides, alts, ids = [], [], []
+    for x in srcs:
+        spec = x.get('spec') or post_from_bank(x)
+        for sl in spec['slides']:
+            sl = dict(sl)
+            sl.setdefault('cast', x['cast'] if x['cast'] in CAST else spec.get('cast'))
+            if spec.get('pair'):
+                sl.setdefault('pair', spec['pair'])
+            slides.append(sl)
+        alts.append(spec.get('alt', ''))
+        ids.append(x['id'])
+    if len(srcs) >= 5:
+        slides.insert(0, {'title': 'Pick the one that is you today.', 'lines': [f'{len(srcs)} animals. {len(srcs)} problems.'], 'portrait': 'crew'})
+    first = srcs[0]
+    return {'id': '+'.join(ids), 'title': ' / '.join(x.get('title', '') for x in srcs), 'lead': first['cast'],
+            'cast': first['cast'] if first['cast'] in CAST else 'Leo', 'slides': slides,
+            'caption': '', 'alt': f'{len(slides)}-slide carousel. ' + ' Next: '.join(a for a in alts if a)[:900],
+            'bundle_note': 'Write one caption for the whole carousel and a cover title if there is a cover slide.'}
+
+
 def scaffold(date, force=False):
     folder = AUTO / 'days' / date
     sched = load(AUTO / 'schedule.json', {'days': {}})
@@ -235,6 +292,13 @@ def scaffold(date, force=False):
     for kind, key in (('reel', 'reels'), ('post', 'posts')):
         for i, ident in enumerate(plan[key], 1):
             name = f'{kind}_{i}.json'
+            if isinstance(ident, list):
+                srcs = [queue[j] for j in ident]
+                items.append({'slot': name, 'id': '+'.join(ident), 'kind': kind, 'bundle': ident, 'source': srcs})
+                if (folder / name).exists() and not force:
+                    continue
+                save(folder / name, bundle_spec(srcs))
+                continue
             src = queue.get(ident)
             items.append({'slot': name, 'id': ident, 'kind': kind, 'source': src})
             if (folder / name).exists() and not force:
@@ -282,7 +346,7 @@ def render(date):
     folder = AUTO / 'days' / date
     out = folder / 'out'
     out.mkdir(parents=True, exist_ok=True)
-    notes = [f'THE UNFILTERED ZOO · {date}', 'Upload manually. Order: Reel 1, Post 1, Reel 2, Post 2 (spread across the day).', '']
+    notes = [f'THE UNFILTERED ZOO · {date}', 'Auto-posted at the times in publish_plan.json. To stop one, add HOLD: <ID> to automation/feedback.md.', '']
     problems = []
     for f in specs(folder):
         s = load(f)
@@ -314,14 +378,15 @@ def render(date):
 def done(date, link):
     folder = AUTO / 'days' / date
     files = sorted(x.name for x in (folder / 'out').glob('*') if not x.name.endswith('_qc.png')) if (folder / 'out').exists() else []
-    save(folder / 'status.json', {'date': date, 'state': 'Creator review', 'drive': link, 'files': files})
+    save(folder / 'status.json', {'date': date, 'state': 'Delivered', 'media': link, 'files': files})
     plan = load(folder / 'plan.json', {'items': []})
     ids = ', '.join(f'{x["slot"][:-5]} {x["id"]}' for x in plan['items'])
     log = AUTO / 'log.md'
     if not log.exists():
         log.write_text('# Daily delivery log\n\n| Date | Items | Drive | State |\n| --- | --- | --- | --- |\n', encoding='utf8')
-    with log.open('a', encoding='utf8') as fh:
-        fh.write(f'| {date} | {ids} | [folder]({link}) | Creator review |\n')
+    rows = [r for r in log.read_text(encoding='utf8').splitlines(keepends=True) if not r.startswith(f'| {date} |')]
+    rows.append(f'| {date} | {ids} | [media]({link}) | Scheduled to post |\n')
+    log.write_text(''.join(rows), encoding='utf8')
     print('recorded', date)
 
 
@@ -355,10 +420,66 @@ def media_branch(date, branch='daily-media'):
     return link
 
 
+def media_push(date):
+    """Copy the day's media to the public media repo (GitHub Pages) so Instagram can fetch it. Returns the base URL."""
+    import shutil, subprocess, tempfile
+    out = AUTO / 'days' / date / 'out'
+    files = sorted(x for x in out.glob('*') if x.suffix in ('.mp4', '.jpg'))
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp) / 'media'
+        run = lambda *c: subprocess.run(['git', *c], cwd=repo, capture_output=True, text=True, check=True)
+        subprocess.run(['git', 'clone', '--depth', '1', MEDIA_REPO, str(repo)], capture_output=True, text=True, check=True)
+        (repo / date).mkdir(exist_ok=True)
+        for f in files:
+            shutil.copy2(f, repo / date / f.name)
+        run('add', date)
+        if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=repo).returncode:
+            run('-c', 'user.name=Unfiltered Zoo daily', '-c', 'user.email=daily@users.noreply.github.com', 'commit', '-m', f'Media for {date}')
+            run('push', 'origin', 'HEAD:main')
+    return f'{MEDIA_URL}/{date}'
+
+
+def deliver(date):
+    """Host the media publicly, write the shuffled publish plan, record the day."""
+    import random as rnd_mod
+    folder, cfg = AUTO / 'days' / date, load(AUTO / 'instagram.json', {})
+    try:
+        base, where = media_push(date), 'public media repo'
+    except Exception as e:  # keep the day deliverable even if the public host is unavailable
+        print('WARNING public media push failed:', str(e)[:200])
+        base, where = None, 'daily-media branch'
+    link = base or media_branch(date)
+    slots = [f.stem for f in specs(folder)]
+    order = slots[:]
+    rnd_mod.Random(date).shuffle(order)
+    times = cfg.get('slot_times', SLOT_TIMES)
+    items, out = [], folder / 'out'
+    for i, slot in enumerate(order):
+        s = load(folder / f'{slot}.json')
+        stem = f'{date}_{slot}_{s.get("id", "NEW")}'
+        is_reel = slot.startswith('reel')
+        media = [f.name for f in sorted(out.glob(stem + ('.mp4' if is_reel else '_*.jpg')))]
+        item = {'slot': slot, 'id': s.get('id', 'NEW'), 'title': s.get('title', ''), 'type': 'reel' if is_reel else 'post',
+                'at': times[i % len(times)], 'caption': s.get('caption', ''), 'alt': s.get('alt', ''),
+                'hashtags': s.get('hashtags') or cfg.get('hashtags_reel' if is_reel else 'hashtags_post', HASHTAGS),
+                'media': [f'{base}/{m}' for m in media] if base else []}
+        if is_reel and base and (out / f'{stem}_cover.jpg').exists():
+            item['cover'] = f'{base}/{stem}_cover.jpg'
+        items.append(item)
+    save(folder / 'publish_plan.json', {'date': date, 'host': where, 'items': items})
+    done(date, link)
+    print('delivered', date, '->', link)
+    for it in items:
+        print(f'  {it["at"]} {it["slot"]} {it["id"]} ({len(it["media"])} file(s))')
+
+
 def main(a):
     cmd = a[1] if len(a) > 1 else ''
     if cmd == 'media-branch':
         media_branch(a[2])
+        return 0
+    if cmd == 'deliver':
+        deliver(a[2])
         return 0
     if cmd == 'build':
         build()

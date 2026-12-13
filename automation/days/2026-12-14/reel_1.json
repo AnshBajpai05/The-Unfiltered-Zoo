@@ -10,28 +10,38 @@
  "beats": [
   {
    "start": 0,
-   "end": 3.8,
+   "end": 2.0,
    "cast": "Leo",
    "shot": "medium",
    "motion": "pop",
-   "line": "You're late. I ordered for you.",
+   "line": "You're late. I've ordered for you.",
    "speaker": "Leo",
    "sfx": "pop"
   },
   {
-   "start": 3.8,
-   "end": 7.1,
+   "start": 2.0,
+   "end": 4.0,
    "cast": "Frankie",
    "shot": "close",
    "motion": "shake",
-   "line": "I'd started the poster.",
+   "board": "holding a MISSING poster",
+   "line": "Oh good. I'd started on the poster.",
    "speaker": "Frankie",
-   "label": "MISSING",
    "sfx": "whoosh"
   },
   {
-   "start": 7.1,
-   "end": 10.7,
+   "start": 4.0,
+   "end": 5.7,
+   "cast": "Rocky",
+   "shot": "close",
+   "motion": "push",
+   "line": "Perfect. You're the getaway driver.",
+   "speaker": "Rocky",
+   "sfx": "tick"
+  },
+  {
+   "start": 5.7,
+   "end": 7.2,
    "cast": "Ginger",
    "shot": "close",
    "motion": "still",
@@ -39,12 +49,22 @@
    "sfx": "none"
   },
   {
-   "start": 10.7,
-   "end": 15.6,
+   "start": 7.2,
+   "end": 9.0,
+   "cast": "Pablo",
+   "shot": "close",
+   "motion": "push",
+   "line": "Are you late… or were we early?",
+   "speaker": "Pablo",
+   "sfx": "tick"
+  },
+  {
+   "start": 9.0,
+   "end": 12.0,
    "cast": "Coco",
    "shot": "medium",
    "motion": "push",
-   "board": "Coco moves his pillow off your seat.",
+   "board": "Coco moves his pillow off the seat he saved for you.",
    "sfx": "pop",
    "sfx_at": 0.8
   }
@@ -53,5 +73,6 @@
  "send_to": "the friend who is always late",
  "id": "R-20261213-02",
  "title": "You're late",
- "lead": "Ensemble"
+ "lead": "Ensemble",
+ "music": "playful"
 }
