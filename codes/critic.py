@@ -1,0 +1,135 @@
+"""The post critic's referee. Measures what can't be argued with, caps the creative scores accordingly,
+and refuses delivery until every post reaches 8.0 with no blocker. Rubric: automation/CRITIC.md.
+
+    python codes/critic.py facts DATE     write automation/days/DATE/critic_facts.json (run after render)
+    python codes/critic.py check DATE     validate critique.json against the facts; exit 1 if any post fails
+"""
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+AUTO = ROOT / "automation"
+PASS = 8.0
+FEELING = {"Tender", "Bittersweet", "Nostalgia", "Vulnerable", "Kindness", "Comfort", "Hope", "Soft pride"}
+WEIGHTS = {
+    "comedy": {"humour": 25, "surprise": 15, "relatability": 15, "character": 10, "visual": 10, "hook": 10,
+               "readability": 5, "freshness": 5, "share": 5},
+    "feeling": {"resonance": 25, "specificity": 15, "relatability": 15, "character": 10, "visual": 10, "hook": 5,
+                "restraint": 10, "readability": 5, "freshness": 5},
+}
+COVER_TODO = "WRITE A THEME TITLE"
+
+
+def load(p, default=None):
+    p = Path(p)
+    return json.loads(p.read_text(encoding="utf8")) if p.exists() else default
+
+
+def mode_of(spec):
+    moods = [sl.get("mood") for sl in spec.get("slides", [])] + [spec.get("mood")]
+    moods = [m for m in moods if m]
+    feel = sum(m in FEELING for m in moods)
+    return "feeling" if moods and feel * 2 >= len(moods) else "comedy"
+
+
+def facts(date, auto=AUTO):
+    folder = Path(auto) / "days" / date
+    choices = load(folder / "art_choices.json", {"posts": {}, "history_before": {}})
+    before = choices.get("history_before", {})
+    out = {}
+    for f in sorted(folder.glob("post_*.json")):
+        spec = load(f)
+        slides = spec.get("slides", [])
+        picked = (choices["posts"].get(f.stem) or {}).get("slides", [])
+        block, caps = [], {}
+        if not str(spec.get("caption", "")).strip():
+            block.append("caption missing")
+        if not str(spec.get("alt", "")).strip():
+            block.append("alt text missing")
+        if (choices["posts"].get(f.stem) or {}).get("problems"):
+            block.append("render warnings: " + "; ".join(choices["posts"][f.stem]["problems"]))
+        if not picked and f.stem not in choices["posts"]:
+            block.append("not rendered since the last edit (run daily.py render)")
+        items = len(spec.get("id", "").split("+"))
+        if items >= 3 and (not slides or not slides[0].get("title") or slides[0]["title"] == COVER_TODO):
+            block.append("cluster needs a real theme title on its cover slide")
+        for i, (sl, ch) in enumerate(zip(slides, picked), 1):
+            if not ch:  # fixed art: the plain poster (close/wide/pair) or group art; chat slides use avatars
+                if sl.get("type") == "chat" or sl.get("portrait") in ("close", "wide", "pair", "crew"):
+                    caps["visual"] = min(caps.get("visual", 10), 6)
+                continue
+            cast = sl.get("cast", spec.get("cast"))
+            recent = before.get(cast, [])[-8:]
+            if any(r["art"] == ch["art"] and r["layout"] == ch["layout"] for r in recent):
+                block.append(f"slide {i}: {cast} repeats a recent look ({ch['art']}, {ch['layout']})")
+            if ch["art"].startswith("poster"):
+                caps["visual"] = min(caps.get("visual", 10), 6)
+            if sl.get("scene") and not ch["art"].startswith("scene"):
+                caps["visual"] = min(caps.get("visual", 10), 4)
+                caps["hook"] = min(caps.get("hook", 10), 6)
+            if recent and recent[-1]["layout"] == ch["layout"]:
+                caps["freshness"] = min(caps.get("freshness", 10), 6)
+        first = slides[0] if slides else {}
+        words = " ".join(first.get("lines", []) + [first.get("top", ""), first.get("bottom", "")]).strip()
+        if len(words) > 110 and not first.get("title"):
+            caps["hook"] = min(caps.get("hook", 10), 6)
+        out[f.stem] = {"id": spec.get("id"), "mode": mode_of(spec), "blockers": block, "caps": caps}
+    (folder / "critic_facts.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf8")
+    return out
+
+
+def overall(mode, scores):
+    w = WEIGHTS[mode]
+    return round(sum(scores[k] * v for k, v in w.items()) / sum(w.values()), 2)
+
+
+def check(date, auto=AUTO, quiet=False):
+    folder = Path(auto) / "days" / date
+    known = facts(date, auto)
+    crit = load(folder / "critique.json", {})
+    ok, rows = True, []
+    for slot, fx in known.items():
+        c = crit.get(slot)
+        why = list(fx["blockers"])
+        score = None
+        if not c:
+            why.append("no critique written yet (automation/CRITIC.md)")
+        else:
+            mode = c.get("mode") or fx["mode"]
+            if mode not in WEIGHTS:
+                why.append(f"unknown mode {mode!r}")
+            else:
+                s = c.get("scores", {})
+                missing = [k for k in WEIGHTS[mode] if not isinstance(s.get(k), (int, float))]
+                if missing:
+                    why.append("missing scores: " + ", ".join(missing))
+                else:
+                    over = [f"{k} {s[k]} > cap {cap}" for k, cap in fx["caps"].items() if s.get(k, 0) > cap]
+                    if over:
+                        why.append("scores above the facts allow: " + "; ".join(over))
+                    reasons = c.get("reasons", {})
+                    thin = [k for k in WEIGHTS[mode] if len(str(reasons.get(k, "")).strip()) < 12]
+                    if thin:
+                        why.append("give a real reason for: " + ", ".join(thin))
+                    score = overall(mode, {k: min(s[k], fx["caps"].get(k, 10)) for k in WEIGHTS[mode]})
+                    if score < PASS:
+                        why.append(f"overall {score} < {PASS}; weakest: {c.get('weakest', '?')}; fix: {c.get('fix', '?')}")
+        passed = not why
+        ok &= passed
+        rows.append((slot, fx["id"], fx["mode"], score, "PASS" if passed else "FAIL", why))
+    if not quiet:
+        for slot, ident, mode, score, verdict, why in rows:
+            print(f"{verdict} {slot} {ident} [{mode}] overall={score}")
+            for w in why:
+                print("   -", w)
+    return ok
+
+
+if __name__ == "__main__":
+    cmd, date = sys.argv[1], sys.argv[2]
+    if cmd == "facts":
+        print(json.dumps(facts(date), indent=1))
+    elif cmd == "check":
+        sys.exit(0 if check(date) else 1)

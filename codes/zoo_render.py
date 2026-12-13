@@ -280,8 +280,12 @@ SAFE = 64  # the 3:4 profile grid trims ~34 px per side; stay well inside
 
 def art_for(cast, choice, toward=None):
     """The picture for a choice: a pose cut-out (RGBA) or a poster crop (RGB), turned to face `toward` (L/R)."""
+    if choice['kind'] == 'scene':
+        return Image.open(choice['path']).convert('RGB')
     if choice['kind'] == 'pose':
         im = Image.open(choice['path']).convert('RGBA')
+        if choice['facing'] == 'F':
+            return ImageOps.mirror(im) if choice.get('flip') else im
         if toward and choice['facing'] != toward:
             im = ImageOps.mirror(im)
         return im
@@ -339,10 +343,10 @@ def place_art(img, cast, choice, layout, title=False):
         return (SAFE + 26, 1000, W - SAFE - 26, 1262), 'm'
     art = art_for(cast, choice)  # bottom
     if pose:
-        cutout(img, art, (290, 800, 790, 1300))
+        cutout(img, art, (200, 720, 880, 1320))
     else:
         card(img, art, (330, 855, 750, 1275), circle=True)
-    return (SAFE + 26, top, W - SAFE - 26, 790), 'm'
+    return (SAFE + 26, top, W - SAFE - 26, 760 if pose else 790), 'm'
 
 
 def hash_side(choice):
@@ -366,6 +370,7 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
             ch = dict(ch, crop='close')
         art = art_for(cast, ch)
         cutout(img, art, (175, 360, 905, 1080)) if ch['kind'] == 'pose' else card(img, art, (215, 395, 865, 1045), radius=60)
+        slide['_art'] = {k: ch[k] for k in ('layout', 'art', 'expr')}
         ok &= text_block(d, [clean(slide.get('top', '')).upper()], 'head', (SAFE, 160, W - SAFE, 350), INK, 76, 40, spacing=1.08)
         ok &= text_block(d, [clean(slide.get('bottom', '')).upper()], 'head', (SAFE, 1095, W - SAFE, 1290), INK, 76, 40, spacing=1.08)
     elif kind == 'chat':
@@ -375,7 +380,8 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
         hist = history if history is not None else {}
         lines = [clean(x) for x in slide.get('lines', [])]
         words = ' '.join(lines + [spec.get('caption', '')])
-        ch = post_art.choose(cast, words, slide.get('mood', spec.get('mood')), key, hist, previous_layout=prev, explicit=slide.get('pose'))
+        ch = post_art.choose(cast, words, slide.get('mood', spec.get('mood')), key, hist, previous_layout=prev,
+                             explicit=slide.get('pose'), scene=slide.get('scene_art'))
         y = 170
         if slide.get('title'):
             bottom, fits = banner(d, clean(slide['title']), 'head', W - 2 * SAFE - 20, 170, 64, 38, W / 2, y, pad=24)

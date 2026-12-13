@@ -77,7 +77,7 @@ def library(name):
     out = []
     if folder.is_dir():
         for f in sorted(folder.glob("*.png")):
-            m = re.match(r"([a-z_]+?)_(L|R)(?:_\d+)?$", f.stem)
+            m = re.match(r"([a-z_]+?)_(L|R|F)(?:_\d+)?$", f.stem)
             if m and m.group(1) in EXPRESSIONS:
                 out.append({"expr": m.group(1), "facing": m.group(2), "path": str(f)})
     return out
@@ -106,19 +106,24 @@ def layouts_for(text_len):
     return ["side", "peek", "banner", "bottom"]
 
 
-def choose(cast, text, mood, key, history, previous_layout=None, explicit=None):
+def choose(cast, text, mood, key, history, previous_layout=None, explicit=None, scene=None):
     """Pick expression, art and layout for one slide. Records the choice in `history`."""
     recent = history.setdefault(cast, [])
     seen = {(r["art"], r["layout"]) for r in recent[-REMEMBER:]}
     seen_layouts = [r["layout"] for r in recent[-2:]]
     wanted = [explicit] if explicit else expressions_for(text, mood)
     options = []
+    if scene and not Path(scene).is_absolute():
+        scene = str(ROOT / scene)
+    if scene and Path(scene).exists():  # per-post scene art drawn for exactly this line: always the first choice
+        options.append((0, {"kind": "scene", "expr": wanted[0], "path": scene, "art": f"scene:{Path(scene).name}"}))
     poses = library(cast)
     for rank, expr in enumerate(wanted):
         for p in poses:
             if p["expr"] == expr:
-                options.append((rank, {"kind": "pose", "expr": expr, "path": p["path"], "facing": p["facing"],
-                                       "art": f"pose:{Path(p['path']).name}"}))
+                for flip in ((False, True) if p["facing"] == "F" else (False,)):
+                    options.append((rank, {"kind": "pose", "expr": expr, "path": p["path"], "facing": p["facing"],
+                                           "flip": flip, "art": f"pose:{Path(p['path']).name}:{'m' if flip else 'n'}"}))
     if not options:  # no pose drawn yet: vary the poster
         for c in CROPS:
             for flip in (False, True):
@@ -131,6 +136,8 @@ def choose(cast, text, mood, key, history, previous_layout=None, explicit=None):
     for rank, opt in options:
         for layout in layouts:
             if opt["kind"] == "poster" and opt["crop"] not in FITS[layout]:
+                continue
+            if opt["kind"] == "scene" and layout not in ("big", "banner", "side"):
                 continue
             score = rank * 10
             score += 50 if (opt["art"], layout) in seen else 0

@@ -1,0 +1,76 @@
+# Post critic
+
+Every picture post is scored before it can be published. Bar: **8.0 / 10 overall, and no blocker**. The standard comes from the creator's V4 review (`automation/run_v4_review_&_suggestion.md`).
+
+| Score | Decision |
+| --- | --- |
+| below 5 | Reject: swap in another idea |
+| 5–6.9 | Rethink: new copy, new art or new structure |
+| 7–7.9 | Revise the weakest category, re-render, re-score |
+| 8–8.4 | Publishable |
+| 8.5+ | Strong; note what worked in `automation/feedback.md` |
+
+Up to three revision rounds per post. If it still scores under 8, swap in the next bank idea that fits the day and score that one. Never publish under 8.
+
+## 1. What kind of post is it?
+
+Not every post is a joke. Pick the mode from the content, then use that column's weights.
+
+- **comedy:** the payoff is a laugh (Chaos, Mischief, Dry, Wry, Awkward, Pride…).
+- **feeling:** the payoff is a lump in the throat or a warm "same" (Tender, Bittersweet, Nostalgia, Vulnerable, Kindness, Comfort, Hope…).
+
+| Category | comedy | feeling | What it asks |
+| --- | ---: | ---: | --- |
+| Humour or Resonance | 25 | 25 | Comedy: would a stranger actually laugh? Feeling: would they feel it in the chest? |
+| Surprise or Specificity | 15 | 15 | Comedy: does the turn land somewhere unexpected? Feeling: is there one concrete, true detail (the extra spoon, the seating chart)? |
+| Relatability | 15 | 15 | "That's literally me / my friend" within 2 seconds |
+| Character truth | 10 | 10 | Cover the name: does it still sound like this animal (bible voice)? |
+| Visual storytelling | 10 | 10 | Does the picture *add* (expression, pose, scene), not just decorate? |
+| Hook | 10 | 5 | Would the first slide or the grid thumbnail stop a thumb? |
+| Restraint | — | 10 | No moral, no explaining; the last beat is left to the reader |
+| Readability and layout | 5 | 5 | Phone-size legible, breathing room, punchline emphasised, clear of the 3:4 crop |
+| Freshness | 5 | 5 | No repeated look, layout, premise or ending from the last 7 days |
+| Shareability | 5 | — | You can name who it gets sent to |
+
+## 2. Anchors: what each score means
+
+- **10:** instantly screenshot-and-send. Quotable. The image adds a second laugh or feeling.
+- **9:** lands hard, specific, ownable by the zoo; one hair from perfect.
+- **8:** clearly lands for a stranger in about 2 seconds without the caption; one small flaw.
+- **7:** works, but it's predictable, or the image is decoration.
+- **5–6:** understandable but flat, generic, or seen before.
+- **3–4:** confusing, off-voice, or it needs explaining.
+- **1–2:** misfires, off-brand, unkind, or broken.
+
+## 3. Rules that keep the critic honest
+
+- **Evidence or it didn't happen.** Every category gets a one-line reason quoting the actual words or naming the visible detail. "Funny" is not a reason.
+- **8+ needs a stranger test.** Write the reaction you'd expect from someone who has never seen the account. If you can't, it isn't an 8.
+- **Caps from the facts beat opinions.** `python codes/critic.py DATE` measures things that can't be argued with and caps categories (below). Your score may not exceed a cap.
+- **Name the weakest category and the exact fix** (new line, new pose, new layout, new scene art, swap). Then do it.
+- **Don't grade your own effort.** Grade what a scroller sees in 2 seconds.
+
+## 4. Automatic caps and blockers (critic.py)
+
+| Fact | Effect |
+| --- | --- |
+| Text overflowed, caption or alt missing, logo missing | **Blocker** |
+| A character repeats one of its last 8 looks | **Blocker** |
+| Cluster of 3+ images with no theme title | **Blocker** |
+| Picture is the plain poster (no pose or scene art) | Visual storytelling ≤ 6 |
+| Line depends on a scene the picture doesn't show | Visual storytelling ≤ 4, Hook ≤ 6 |
+| Slide 1 has more than 110 characters and no title | Hook ≤ 6 |
+| Same layout as this character's previous post | Freshness ≤ 6 |
+
+## 5. Write the scores
+
+Save `automation/days/<DATE>/critique.json`:
+
+```json
+{"post_1": {"mode": "comedy", "scores": {"humour": 8, "surprise": 7, "relatability": 9, "character": 8, "visual": 6,
+  "hook": 7, "readability": 8, "freshness": 8, "share": 8},
+  "reasons": {"humour": "'Very… numbers' — the trail-off is the joke", "...": "..."},
+  "weakest": "visual", "fix": "generate scene art: Rocky on four books, laptop on the floor", "round": 1}}
+```
+
+(Feeling posts use `resonance`, `specificity` and `restraint` in place of humour, surprise and share.) Then run `python codes/daily.py critic DATE`. Delivery is blocked until every post shows **≥ 8.0 and no blocker**.

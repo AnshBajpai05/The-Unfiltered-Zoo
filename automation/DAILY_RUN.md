@@ -69,6 +69,14 @@ This writes `automation/days/$DATE/plan.json` and one editable spec per planned 
 - Search the bank first (`grep -ri "<keyword>" 06_Content_Bank automation/originals`) so you do not repeat a premise.
 - Save the full spec in the day slot **and** save `automation/originals/<ID>.json` as `{"id", "kind": "reel"|"post", "title", "cast", "mood", "spec": {...}}` so the idea enters the queue.
 
+### 4b. Scene art and poses (free GPU quota; it runs out after about 7 images, so spend it in this order)
+
+```bash
+python codes/daily.py art $DATE        # draws each slide's scene note in the character's style
+```
+
+Open every new `automation/days/$DATE/art/*.jpg`. If one is off-model (wrong species or colours, extra limbs, text in the image), delete it and remove that slide's `scene_art` line. Then grow the pose library with what's left: `python codes/pose_maker.py`. Open each new `02_Characters/*/poses/*.png` and delete any off-model ones. If the quota is used up, carry on; the renderer falls back to poses, then to the poster.
+
 ### 5. Render and check
 
 ```bash
@@ -82,6 +90,16 @@ Open every `automation/days/$DATE/out/*_qc.png` (one frame per beat) and every p
 - a joke that no longer lands
 
 Review the encoded MP4 too. Watch on mute and identify the setup, evidence and final choice. Check the sound after every pause. Compare the first and final frames. Report what you could actually inspect. Never deliver a failed render or a missed visual gag. Fix the spec and re-render. Stop after three rounds and report anything still wrong.
+
+### 5b. Critic loop (required): every post must reach 8.0
+
+Read `automation/CRITIC.md`. For each post, open its images as a scroller would: first slide, then the rest. Write `automation/days/$DATE/critique.json` with the mode (comedy or feeling), a score per category, a one-line evidence reason for each, the weakest category and the exact fix. Then:
+
+```bash
+python codes/daily.py critic $DATE
+```
+
+Any FAIL: apply the fix (sharper line, better pose or `"pose"` override, scene art, layout, a real theme title for clusters), re-render, re-score. Up to three rounds. If a post still fails, replace it with another bank idea that suits the day and score that. Never deliver a post under 8.0. Delivery refuses to run until the critic passes.
 
 ### 6. Deliver and record
 

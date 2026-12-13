@@ -6,6 +6,8 @@
     python daily.py render DATE            render every spec in that folder to automation/days/DATE/out
     python daily.py check DATE             fail if any spec is unfinished (TODO, missing caption or alt text)
     python daily.py done DATE LINK         record delivery in status.json and automation/log.md
+    python daily.py art DATE               draw scene art for slides with a scene note (free GPU quota)
+    python daily.py critic DATE            score gate: every post needs 8.0+ and no blocker (automation/CRITIC.md)
     python daily.py deliver DATE           host media publicly, write the shuffled publish plan, record the day
     python daily.py media-branch DATE      fallback delivery: push the day's media to the daily-media branch
     python daily.py today                  print today's date in India time
@@ -285,6 +287,8 @@ def post_from_bank(x):
         slides = [{'lines': [p], 'portrait': portrait} for p in x['parts']]
     else:
         slides = [{'lines': x['parts'], 'portrait': portrait}]
+        if x.get('pose') and not partner:
+            slides[0]['scene'] = x['pose']  # drawn by `daily.py art` so the picture shows the joke
     who = SPECIES.get(cast, 'the zoo crew') + (f' and {SPECIES[partner]}' if partner in SPECIES else '')
     alt = f'{who[0].upper() + who[1:]}, with the text: ' + ' / '.join(x['parts'])
     for sl in slides:
@@ -293,6 +297,9 @@ def post_from_bank(x):
     if partner:
         spec['pair'] = [cast, partner]
     return spec
+
+
+COVER_TODO = 'WRITE A THEME TITLE'
 
 
 def bundle_spec(srcs):
@@ -309,8 +316,8 @@ def bundle_spec(srcs):
             slides.append(sl)
         alts.append(spec.get('alt', ''))
         ids.append(x['id'])
-    if len(srcs) >= 5:
-        slides.insert(0, {'title': 'Pick the one that is you today.', 'lines': [f'{len(srcs)} animals. {len(srcs)} problems.'], 'portrait': 'crew'})
+    if len(srcs) >= 3:
+        slides.insert(0, {'title': COVER_TODO, 'lines': [f'{len(srcs)} animals. {len(srcs)} problems.'], 'portrait': 'crew'})
     first = srcs[0]
     return {'id': '+'.join(ids), 'title': ' / '.join(x.get('title', '') for x in srcs), 'lead': first['cast'],
             'cast': first['cast'] if first['cast'] in CAST else 'Leo', 'slides': slides,
@@ -402,6 +409,8 @@ def render(date):
     import post_art
     art_log = AUTO / 'art_history.json'
     history = post_art.load_history(art_log, skip_prefix=f'{date}_')
+    before = {c: list(v) for c, v in history.items()}
+    choices = {}
     for f in specs(folder):
         s = load(f)
         if s.get('TODO'):
@@ -413,6 +422,7 @@ def render(date):
             files.append(qc)
         else:
             files, p = zr.render_post(s, out, stem, history)
+            choices[f.stem] = {'slides': [sl.get('_art') for sl in s.get('slides', [])], 'problems': p}
         problems += [f'{f.name}: {x}' for x in p]
         tags = s.get('hashtags') or (HASHTAGS + (' #CartoonComedy' if f.name.startswith('reel') else ''))
         notes += [f'== {f.stem.upper().replace("_", " ")} · {s.get("id")} · {s.get("title", "")}',
@@ -424,6 +434,7 @@ def render(date):
             notes += [f'Send target: {s["send_to"]}', '']
     (out / f'{date}_captions.txt').write_text('\n'.join(notes), encoding='utf8')
     post_art.save_history(history, art_log)
+    save(folder / 'art_choices.json', {'date': date, 'posts': choices, 'history_before': before})
     for p in problems:
         print('WARNING', p)
     if not problems:
@@ -479,6 +490,31 @@ def media_branch(date, branch='daily-media'):
     return link
 
 
+def art(date, limit=6):
+    """Draw scene art for every slide with a scene note (pose_maker.scene). Free GPU quota; stops quietly."""
+    import pose_maker
+    folder = AUTO / 'days' / date
+    made = 0
+    for f in specs(folder):
+        if not f.name.startswith('post'):
+            continue
+        s = load(f)
+        changed = False
+        for i, sl in enumerate(s.get('slides', []), 1):
+            cast = sl.get('cast', s.get('cast'))
+            if not sl.get('scene') or sl.get('scene_art') or cast not in CAST or made >= limit:
+                continue
+            dest = folder / 'art' / f'{f.stem}_{i:02}.jpg'
+            if pose_maker.scene(cast, sl['scene'], dest):
+                sl['scene_art'] = dest.relative_to(ROOT).as_posix()
+                made += 1
+                changed = True
+                print('drew', dest.name, '-', sl['scene'][:70])
+        if changed:
+            save(f, s)
+    print(made, 'scene(s) drawn. Open each one: delete any that is off-model and remove its scene_art line.')
+
+
 def media_push(date):
     """Copy the day's media to the public media repo (GitHub Pages) so Instagram can fetch it. Returns the base URL."""
     import shutil, subprocess, tempfile
@@ -511,6 +547,9 @@ def deliver(date):
         raise SystemExit(f'Expected exactly the planned specs: {sorted(planned)}.')
     from studio.delivery import ready
     ready(folder, specs(folder))
+    import critic
+    if any(p.name.startswith('post') for p in specs(folder)) and not critic.check(date, AUTO):
+        raise SystemExit('Critic: every post needs 8.0+ and no blocker before delivery (automation/CRITIC.md).')
     try:
         base, where = media_push(date), 'public media repo'
     except Exception as e:  # keep the day deliverable even if the public host is unavailable
@@ -545,6 +584,12 @@ def main(a):
     cmd = a[1] if len(a) > 1 else ''
     if cmd == 'media-branch':
         media_branch(a[2])
+        return 0
+    if cmd == 'critic':
+        import critic
+        return 0 if critic.check(a[2], AUTO) else 1
+    if cmd == 'art':
+        art(a[2])
         return 0
     if cmd == 'deliver':
         deliver(a[2])

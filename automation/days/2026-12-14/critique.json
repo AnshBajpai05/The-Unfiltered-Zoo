@@ -1,0 +1,86 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "round": 2,
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 9,
+   "visual": 6,
+   "hook": 8,
+   "readability": 8,
+   "freshness": 8,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'has sent one word since 2023. It was \"no\"' and Leo renaming the group after himself get real laughs",
+   "surprise": "each role now ends on a specific twist: 2:47 AM 'guys', pizza within 3 seconds",
+   "relatability": "everyone can map these six onto their own group chat instantly",
+   "character": "each detail is the bible's drive: Leo authority, Ginger bluntness, Coco food, Pablo abstraction",
+   "visual": "capped: tiny poster avatars; the chat layout carries it, art adds nothing",
+   "hook": "title 'EVERY GROUP CHAT HAS THESE SIX' is an identity hook that invites tagging",
+   "readability": "six bubbles readable on a phone, a little dense at the bottom",
+   "freshness": "no repeat of this format or these lines in the last 7 days",
+   "share": "gets forwarded straight into the reader's own group chat"
+  },
+  "weakest": "visual",
+  "fix": "once poses exist, give each avatar its signature expression"
+ },
+ "post_2": {
+  "mode": "comedy",
+  "round": 2,
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 8,
+   "character": 9,
+   "visual": 6,
+   "hook": 8,
+   "readability": 7,
+   "freshness": 7,
+   "share": 8
+  },
+  "reasons": {
+   "humour": "'Let's circle back to me' and the ₹499 'acting surprised' line both land",
+   "surprise": "the ₹499 price reveal after two ₹0 lines is a proper turn",
+   "relatability": "everyone has the venting friend and the meeting-phrase colleague",
+   "character": "Leo's list is pure verdict-energy; Ginger pricing friendship is exactly her",
+   "visual": "capped: Ginger is still the plain poster; Leo's smug pose works",
+   "hook": "slide 1 now opens on Leo's smug pose beside the list",
+   "readability": "Leo's list is small in the side layout",
+   "freshness": "unrelated pair with no shared theme beyond the caption",
+   "share": "send to the friend you vent to"
+  },
+  "weakest": "visual",
+  "fix": "scene art for Ginger leaning back with a calculator, one brow raised (her pose note), when the GPU quota resets"
+ },
+ "post_3": {
+  "mode": "comedy",
+  "round": 2,
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 8,
+   "character": 9,
+   "visual": 6,
+   "hook": 7,
+   "readability": 8,
+   "freshness": 8,
+   "share": 8
+  },
+  "reasons": {
+   "humour": "kayak paddle with no milk, aeroplane mode on the ground, questioning the toaster",
+   "surprise": "each 'maxxing' turns into the character's own flaw",
+   "relatability": "maxxing slang plus habits people really have",
+   "character": "every slide is that animal's drive (Coco sleep, Frankie backup plans, Rocky side quests)",
+   "visual": "capped: five of seven slides are the plain poster",
+   "hook": "cover 'Everyone's maxxing something' with the group art is generic",
+   "readability": "short lines, readable",
+   "freshness": "first use of this format",
+   "share": "send to the friend whose personality is one of these"
+  },
+  "weakest": "visual",
+  "fix": "poses: Coco sleepy, Rocky delighted, Ginger melting, Pablo confused, Frankie smug; then a sharper cover hook"
+ }
+}

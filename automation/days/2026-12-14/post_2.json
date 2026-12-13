@@ -5,16 +5,6 @@
  "cast": "Ginger",
  "slides": [
   {
-   "lines": [
-    "Vent to me anytime.",
-    "Listening ₹0",
-    "Hating them with you ₹0",
-    "Acting surprised when you get back together ₹499"
-   ],
-   "portrait": "close",
-   "cast": "Ginger"
-  },
-  {
    "title": "Leo's phrases for sounding confident in meetings",
    "align": "l",
    "lines": [
@@ -25,9 +15,19 @@
     "5. \"I was about to say that.\""
    ],
    "cast": "Leo"
+  },
+  {
+   "lines": [
+    "Vent to me anytime.",
+    "Listening ₹0",
+    "Hating them with you ₹0",
+    "Acting surprised when you get back together ₹499"
+   ],
+   "portrait": "auto",
+   "cast": "Ginger"
   }
  ],
- "caption": "Ginger has rates. Leo has phrases. Neither is negotiable.",
+ "caption": "Leo has phrases. Ginger has rates. Both are non-negotiable.",
  "alt": "2-slide carousel. An orange tabby cartoon cat with a sideways glance, with the text: Vent to me anytime. / Listening ₹0 / Hating them with you ₹0 / Acting surprised when you get back together ₹499 Next: Cartoon lion under a list of five confident but terrible meeting phrases.",
  "bundle_note": "Write one caption for the whole carousel and a cover title if there is a cover slide.",
  "send_to": "the friend you vent to, and the colleague who says 'per my last email'"

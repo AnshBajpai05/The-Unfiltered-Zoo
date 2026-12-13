@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-14",
+ "posts": {
+  "post_1": {
+   "slides": [
+    null
+   ],
+   "problems": []
+  },
+  "post_2": {
+   "slides": [
+    {
+     "layout": "side",
+     "art": "pose:smug_F.png:m",
+     "expr": "smug"
+    },
+    {
+     "layout": "bottom",
+     "art": "poster:face:m",
+     "expr": "smug"
+    }
+   ],
+   "problems": []
+  },
+  "post_3": {
+   "slides": [
+    null,
+    {
+     "layout": "peek",
+     "art": "poster:close:m",
+     "expr": "smug"
+    },
+    {
+     "layout": "bottom",
+     "art": "poster:body:n",
+     "expr": "scheming"
+    },
+    {
+     "layout": "bottom",
+     "art": "poster:body:m",
+     "expr": "smug"
+    },
+    {
+     "layout": "side",
+     "art": "poster:face:n",
+     "expr": "smug"
+    },
+    {
+     "layout": "peek",
+     "art": "pose:smug_F.png:n",
+     "expr": "smug"
+    },
+    {
+     "layout": "bottom",
+     "art": "poster:face:n",
+     "expr": "smug"
+    }
+   ],
+   "problems": []
+  }
+ },
+ "history_before": {
+  "Leo": [],
+  "Coco": [],
+  "Frankie": [],
+  "Rocky": [],
+  "Ginger": [],
+  "Pablo": []
+ }
+}
