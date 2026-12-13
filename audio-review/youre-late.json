@@ -1,0 +1,98 @@
+{
+  "hook": "walking into the friend group 20 minutes late",
+  "hook_until": 2.4,
+  "cover_text": "you're late",
+  "cover_cast": [
+    "Leo",
+    "Frankie",
+    "Coco"
+  ],
+  "beats": [
+    {
+      "start": 0,
+      "end": 2,
+      "cast": "Leo",
+      "shot": "medium",
+      "motion": "pop",
+      "line": "You're late. I've ordered for you.",
+      "speaker": "Leo"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "cast": "Frankie",
+      "shot": "close",
+      "motion": "shake",
+      "board": "holding a MISSING poster",
+      "line": "Oh good. I'd started on the poster.",
+      "speaker": "Frankie"
+    },
+    {
+      "start": 4,
+      "end": 5.7,
+      "cast": "Rocky",
+      "shot": "close",
+      "motion": "push",
+      "line": "Perfect. You're the getaway driver.",
+      "speaker": "Rocky"
+    },
+    {
+      "start": 5.7,
+      "end": 7.2,
+      "cast": "Ginger",
+      "shot": "close",
+      "motion": "still",
+      "board": "Ginger has acknowledged you."
+    },
+    {
+      "start": 7.2,
+      "end": 9,
+      "cast": "Pablo",
+      "shot": "close",
+      "motion": "push",
+      "line": "Are you late… or were we early?",
+      "speaker": "Pablo"
+    },
+    {
+      "start": 9,
+      "end": 12,
+      "cast": "Coco",
+      "shot": "medium",
+      "motion": "push",
+      "board": "Coco moves his pillow off the seat he saved for you."
+    }
+  ],
+  "caption": "Leo ordered you the soup. You don't like the soup. You're having the soup.",
+  "send_to": "the friend who is always late",
+  "id": "R-20261213-02",
+  "title": "You're late",
+  "lead": "Ensemble",
+  "music": "playful",
+  "music_breaks": [
+    [
+      5.7,
+      7.17
+    ]
+  ],
+  "sfx": [
+    {
+      "t": 0.12,
+      "sfx": "pop",
+      "gain": 0.7
+    },
+    {
+      "t": 2.06,
+      "sfx": "paper",
+      "pan": -0.28
+    },
+    {
+      "t": 4.04,
+      "sfx": "click"
+    },
+    {
+      "t": 9.75,
+      "sfx": "cloth",
+      "pan": 0.22
+    }
+  ]
+}

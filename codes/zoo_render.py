@@ -484,74 +484,13 @@ SR = 44100
 
 
 def synth(kind, dur=None):
-    """Tiny original sound effects. No samples, nothing licensed."""
-    out = []
-    if kind == 'pop':
-        n = int(SR * .09)
-        out = [math.sin(2 * math.pi * (400 + 900 * i / n) * i / SR) * (1 - i / n) ** 2 * .5 for i in range(n)]
-    elif kind == 'tick':
-        n = int(SR * .03)
-        out = [math.sin(2 * math.pi * 2200 * i / SR) * (1 - i / n) ** 3 * .35 for i in range(n)]
-    elif kind in ('chime', 'ding'):
-        n = int(SR * .9)
-        notes = (1318.5, 1975.5) if kind == 'chime' else (1568.0,)
-        out = [sum(math.sin(2 * math.pi * f * i / SR) for f in notes) / len(notes) * math.exp(-4.5 * i / SR) * .4 for i in range(n)]
-    elif kind == 'whoosh':
-        n, rnd, prev = int(SR * .45), random.Random(3), 0.0
-        for i in range(n):
-            a = .02 + .25 * (i / n)
-            prev = prev * (1 - a) + rnd.uniform(-1, 1) * a
-            out.append(prev * math.sin(math.pi * i / n) * .9)
-    elif kind == 'marker':
-        n, rnd = int(SR * .35), random.Random(5)
-        out = [rnd.uniform(-1, 1) * .18 * (1 if (i // 1800) % 2 == 0 else .3) * math.sin(math.pi * i / n) for i in range(n)]
-    elif kind == 'click':
-        n, rnd = int(SR * .04), random.Random(9)
-        out = [rnd.uniform(-1, 1) * .6 * (1 - i / n) ** 4 for i in range(n)]
-    elif kind == 'snore':
-        n, rnd, prev = int(SR * 1.6), random.Random(11), 0.0
-        for i in range(n):
-            prev = prev * .97 + rnd.uniform(-1, 1) * .03
-            out.append(prev * 4 * (.5 + .5 * math.sin(2 * math.pi * 38 * i / SR)) * math.sin(math.pi * i / n))
-    elif kind == 'thud':
-        n = int(SR * .25)
-        out = [math.sin(2 * math.pi * (110 - 60 * i / n) * i / SR) * (1 - i / n) ** 2 * .7 for i in range(n)]
-    elif kind == 'buzz':
-        n = int(SR * .5)
-        out = [(.3 if math.sin(2 * math.pi * 170 * i / SR) > 0 else -.3) * (1 if (i // 3300) % 2 == 0 else 0) for i in range(n)]
-    return out
+    import zoo_music
+    return zoo_music.effect(kind).tolist()
 
 
 def mix_audio(spec, total, path):
-    n = int(total * SR)
-    buf = [0.0] * n
-    if spec.get('room_tone', True):
-        rnd, prev = random.Random(1), 0.0
-        for i in range(n):
-            prev = prev * .995 + rnd.uniform(-1, 1) * .005
-            buf[i] = prev * .6
-    music = spec.get('music', 'none')
-    if music and music != 'none':
-        import zoo_music
-        bed = zoo_music.bed(music, total, spec.get('id', ''))
-        for i in range(min(n, len(bed))):
-            buf[i] += bed[i]
-    cues = list(spec.get('sfx', []))
-    for b in spec['beats']:
-        if b.get('sfx') and b['sfx'] != 'none':
-            cues.append({'t': b['start'] + b.get('sfx_at', 0.0), 'sfx': b['sfx']})
-    for c in cues:
-        s = synth(c['sfx'])
-        start = int(c['t'] * SR)
-        for i, v in enumerate(s):
-            if 0 <= start + i < n:
-                buf[start + i] += v
-    pcm = array.array('h', (max(-32767, min(32767, int(v * 32767))) for v in buf))
-    with wave.open(str(path), 'wb') as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(SR)
-        w.writeframes(pcm.tobytes())
+    import zoo_music
+    zoo_music.write(spec, total, path)
 
 
 def ffmpeg_bin():
@@ -589,7 +528,7 @@ def render_reel(spec, out_dir, stem):
     video = out_dir / f'{stem}.mp4'
     cmd = [ffmpeg_bin(), '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{RW}x{RH}', '-r', str(FPS),
            '-i', '-', '-i', str(audio), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
-           '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', str(video)]
+           '-af', 'loudnorm=I=-16:TP=-2:LRA=11', '-ar', '44100', '-c:a', 'aac', '-b:a', '224k', '-shortest', '-movflags', '+faststart', str(video)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     problems, qc, cache, seen = [], [], {}, set()
     for f in range(int(round(total * FPS))):

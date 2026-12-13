@@ -49,6 +49,7 @@ This writes `automation/days/$DATE/plan.json` and four editable specs: `reel_1.j
 - Keep the joke and the punchline wording. You may tighten. Do not add a moral or an explanation after the punchline.
 - Beats: usually 10–18 s, up to 20 s when a cast reel needs it. Each beat needs at least 1.6 s, plus about 0.05 s per character of on-screen text. The last beat holds about 1 s longer. Beats must be contiguous. Never cut a character to save time. Tighten text instead.
 - Board text ≤ 90 characters. Spoken lines ≤ 70 characters. Split a long beat in two rather than cramming it.
+- Score the turn. Choose one defining sound for a visible action. Try paper for a poster, keys for scrolling, chair for a seat sliding over or cloth for a cushion. For a silent reaction, omit the cue and dip the music with music_breaks. Check the final mix on a single speaker. See [listening notes](../audio-review/README.md).
 - Pick `shot`, `motion` and `sfx` to fit the moment. Medium opens, close-ups for reactions, `still` for deadpan, `pop` for entrances.
 - A speaker who is not one of the six (a teacher, a client) appears as a label only. Keep that character's beat on the lead's art.
 - `cover_text`: 1–3 words. `caption`: one extra beat of joke, not a repeat of the on-screen text. `send_to`: who a viewer would forward it to.
