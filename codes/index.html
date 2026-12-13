@@ -4,7 +4,7 @@
 <main>
 <aside><small>01 &nbsp; LIBRARY</small><h2 id="total">Ideas</h2>
 <input id="query" aria-label="Search" placeholder="Search a scene or ID">
-<select id="fmt" aria-label="Format"><option value="">All formats</option></select>
+<select id="series" aria-label="Collection"><option value="">All collections</option><option value="horizon">Small victories</option><option value="reaction">Caught in the act</option></select><select id="fmt" aria-label="Format"><option value="">All formats</option></select>
 <select id="cast" aria-label="Cast"><option value="">All characters</option></select>
 <select id="mood" aria-label="Mood"><option value="">All moods</option></select>
 <div id="results"></div></aside>
@@ -12,20 +12,28 @@
 <label>Copy · one beat or slide per line<textarea id="copy" rows="6"></textarea></label>
 <label>Art direction<textarea id="pose" rows="2"></textarea></label>
 <label>Instagram caption<textarea id="caption" rows="3"></textarea></label>
-<details><summary>Write with ChatGPT</summary>
+<div class="desk"><small>WRITERS’ ROOM</small><p id="direction"></p><p id="feedback"></p>
+<details><summary>Compare takes &amp; brief the team</summary>
+<label>What actually happened? Keep it anonymous.<input maxlength="300" id="detail" placeholder="He peeled the price sticker off first."></label>
+<select id="route" aria-label="Story angle"><option value="">Choose an angle for me</option></select>
+<label>Keep or change on the next pass<input id="edit" maxlength="300" placeholder="Keep the receipt. Cut the explanation."></label>
+<button id="angles">Copy 3-take prompt</button><button id="handoff">Copy handoff</button>
+<textarea hidden readonly id="handoffText" aria-label="Shared text"></textarea></details></div>
+<details open><summary>Write with ChatGPT</summary>
 <input id="topic" placeholder="New situation, e.g. first client" aria-label="New situation">
 <button id="prompt">Copy ChatGPT prompt</button><button id="ai">Optional Ollama</button>
-<textarea id="reply" rows="4" placeholder="Paste the JSON reply here" aria-label="AI reply"></textarea><button id="apply">Review draft</button>
+<textarea id="reply" rows="4" placeholder="Paste the JSON reply here" aria-label="AI reply"></textarea><button id="apply">Review draft</button><div id="compare"></div>
 </details>
 <label>Personal reminder · local time<input type="datetime-local" id="date"></label>
 <div id="checks"></div><button id="save">Save draft</button><button class="primary" id="approve">Approve</button>
 <p role="status" id="msg"></p>
 </section>
 <section><small>03 &nbsp; PREVIEW</small><h2 id="status">Draft</h2>
-<label>Picture layout<select id="layout"><option value="card">Studio card</option><option value="overlay">Full image · outlined text</option></select></label><canvas width="1080" height="1350" id="art"></canvas>
+<label>Picture layout<select id="layout"><option value="horizon">Small victories · landscape</option><option value="reaction">Caught in the act · close-up</option><option value="card">Studio card</option><option value="overlay">Full image · outlined text</option></select></label><canvas width="1080" height="1350" id="art"></canvas>
 <div id="pager"></div><label>Replace portrait · square image for this session<input type="file" accept="image/png,image/jpeg,image/webp" id="portrait"></label>
 <button class="primary" id="export">Export ZIP</button><button id="posted">Mark posted</button>
 <p id="note"></p></section>
 </main>
 <footer><small>04 &nbsp; LOCAL QUEUE</small><h2>Posting plan</h2><p>Open a card to review. Reminders appear here while Studio is open. Upload manually in Instagram.</p><button id="weeklyPrompt">Copy ChatGPT batch prompt</button><details><summary>Import ChatGPT drafts</summary><textarea id="weeklyReply" aria-label="Batch reply" placeholder="Paste the JSON array here"></textarea><button id="importBatch">Import for review</button></details><details><summary>Optional local model</summary><button id="batch">Draft with Ollama</button></details><p id="progress" role="status"></p><div id="queue"></div></footer>
 <script src="/app.js"></script></html>
+

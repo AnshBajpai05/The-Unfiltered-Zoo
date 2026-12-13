@@ -24,7 +24,7 @@ with sync_playwright() as w:
     p.evaluate("openIdea(ideas.find(x=>x.id!=='Z001'&&!db[x.id]))")
     p.fill('#copy',p.evaluate("ideas[0].parts.join(' ')"))
     assert p.is_disabled('#approve')
-    p.locator('summary').first.click()
+    p.locator('#reply').wait_for()
     p.fill('#reply','{"parts":["One","Two"],"caption":"Test caption","pose":"Raised eyebrow"}')
     p.click('#apply')
     assert p.input_value('#copy')=='One\nTwo'
@@ -51,9 +51,23 @@ with sync_playwright() as w:
       dirty=false;openIdea(x);$('layout').value='overlay';return !paint(0)
     }).length""")
     p.click('#week')
-    p.locator('summary').nth(1).click()
+    p.locator('summary').nth(2).click()
     ids=p.evaluate('planned().map(x=>x.id)')
     p.fill('#weeklyReply',json.dumps([dict(id=k,parts=['New'],pose='Sitting',caption='Hello') for k in ids]))
     p.click('#importBatch')
     assert len(ids)==7 and '7 drafts imported' in p.inner_text('#progress')
+
+    p.evaluate("openIdea(ideas.find(x=>x.id==='H003'))")
+    assert p.input_value('#layout')=='horizon'
+    p.fill('#reply',json.dumps({'takes':[dict(parts=[v],pose='Face',caption='Paint') for v in ['Red','Blue','Green']]}))
+    p.click('#apply')
+    p.locator('.take').nth(1).click()
+    assert p.input_value('#copy')=='Blue'
+    p.click('#compare button')
+    assert 'paints' in p.input_value('#copy')
+    p.fill('#copy','The struggle is real')
+    assert 'Replace' in p.inner_text('#feedback')
+    p.evaluate("dirty=false; openIdea(ideas.find(x=>x.id==='R001'))")
+    assert p.input_value('#layout')=='reaction'
+    assert p.evaluate('ideas.length===186 && ideas.every(x=>defaults(x).caption.length>0)')
     b.close()

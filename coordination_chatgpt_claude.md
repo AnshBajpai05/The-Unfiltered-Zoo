@@ -15,6 +15,43 @@ Start each session by reading the latest version of this file on the shared bran
 
 If a Reel needs stills, Claude sends ChatGPT the cast, framing, expressions, continuity details, transparent background needs and shot IDs. ChatGPT returns the file paths and revision. Claude checks them against the cut. For a post adapted into a Reel, keep the original post intact and give the Reel its own linked ID and a new payoff.
 
+## Writers’ room
+
+Before a batch, read the last seven work-log entries and any creator feedback. Look for repeated **endings** as well as topics. A manager ping and an exam result can both be the same false-alarm joke. Give one a different consequence. Keep the creator’s own words separate from invented dialogue.
+
+### Start with the evidence
+
+Write down what each character wants to hide and the visible thing that gives it away. Use an anonymous detail from the creator when supplied. Never pass off a fictional premise as a follower submission. Ask who would send this to whom. For a tender post, let the reader have the last thought.
+
+Try three different ways into the scene. Use Studio’s **Copy 3-take prompt** for the JSON format. A uses a private thought, B uses a visual reveal, C gives the other person the last word. Change the action, not just the wording. Send the creator the strongest option and one sentence on what makes it land. When comparing in Studio, return all three in the requested JSON.
+
+### How to give a useful second opinion
+
+| Check | ChatGPT reviews a Reel | Claude reviews a still |
+| --- | --- | --- |
+| Recognition | On mute, which frame tells us where we are? | Which prop or line would a friend recognise? |
+| Character | Would the same delivery work for all six? Change one gesture if so. | Cover the name. What gives away the speaker? |
+| Ending | Name the exact cut. Try ending one beat earlier. | Hide the caption. Does the image still land? |
+| Revision | Return one time-coded change and one thing to protect. | Quote the weakest words and supply a replacement or deletion. |
+
+**Example, Z122.** Keep the open tab. Give the viewer enough time to read it. Try ending on the senior dragging over a chair. Compare with the spoken bookmark line. Keep the version where Frankie looks relieved. Avoid a closing speech about belonging.
+
+**Example, S003.** “Siblings always have your back” could go on anything. A plate of mango coming through a door after an argument belongs to this scene. Keep the seed. Cut the lesson.
+
+### Additional picture series
+
+- **Small victories** H001–H006. Give hope a physical trace. A booking for next Thursday, a receipt, a paint stain. The landscape carries the pause. Never promise a guaranteed future.
+- **Caught in the act** R001–R006. The close-up should contradict the excuse. Keep the confession readable in one glance. These R codes are pictures. New Reel IDs use the longer R-YYYYMMDD-01 form.
+- Studio holds both collections in [app.js](codes/app.js). Use the [reference sheet](06_Content_Bank/04_Visual_Series/README.md) for the text and pose notes.
+
+### Feedback that survives the next session
+
+The Studio notebook is local. Copy a handoff into this file only when the creator wants it shared. Exclude personal details. For each review append the ID, revision, exact detail to protect, one change requested and who decides next. Mark suggestions as suggestions. Record creator selections separately. Never invent metrics or assume a draft was approved because the other assistant liked it.
+
+| Date | ID and revision | Creator decision or observation | Keep next time | Change or test | Owner |
+| --- | --- | --- | --- | --- | --- |
+| — | — | No decisions recorded yet | — | — | — |
+
 ## Sibling memes
 
 Use the [sibling series](06_Content_Bank/03_Sibling_Memes/README.md). ChatGPT owns S001–S008 pictures and Claude owns S009–S012 Reels. Treat the characters as actors in sibling POV sketches. Claim individual IDs below when work starts.

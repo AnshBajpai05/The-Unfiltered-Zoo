@@ -28,10 +28,20 @@ Search or filter first. **Plan 7 days** uses up to seven unused matches, one per
 
 - **ChatGPT** — Expand Write a fresh take. Optionally enter a new situation, copy the prompt, paste it in ChatGPT, then paste the JSON response back and click Review draft. This shares the selected voice brief and copy with ChatGPT only if you paste them. Free usage limits may apply.
 - **Optional local generation** — Install [Ollama](https://ollama.com/) and run `ollama pull qwen2.5:3b` once. Keep Ollama running on its default loopback port. This model requires a multi-GB download and adequate RAM. Use local AI for a suggestion or draft up to seven untouched planned items from the queue. Batch uses the earliest eligible items across all filters, skips similar copy and never approves. The model is separate from ChatGPT. Review wording, English, claims, slide count and text fit yourself. Similarity checks use word overlap and can miss paraphrases.
-- Without a model, the 174 English drafts, planning, manual editing and export work offline. Edits stay attached to the source ID. Restart for changes to the repository library. The source Markdown is never rewritten.
+- Without a model, the 186 English drafts, planning, manual editing and export work offline. Edits stay attached to the source ID. Restart for changes to the repository library. The source Markdown is never rewritten.
 
 ## Development
 
 Keep the server on loopback. Only listed files and the local model endpoint are served. For the optional smoke test, run the server first, install Playwright and Chromium in a development environment, then run `python check.py`. The test uses an isolated browser profile and mocks batch generation.
 
 Search **siblings** for eight paired pictures and four Reel scripts. Edit the siblingIdeas array in app.js and the [series guide](../06_Content_Bank/03_Sibling_Memes/README.md) together.
+
+## Writers’ room
+
+Open **Compare takes & brief the team**. Add an anonymous detail, a story angle and any feedback. The notebook is per idea and stays in this browser. Its text is included in prompts and handoffs, including batch prompts. Leave private details out.
+
+Use **Copy 3-take prompt**, paste into ChatGPT and paste the JSON reply under **Write with ChatGPT**. Review draft shows three options. Click to preview or restore the original. Save the chosen one before switching. Alternatives are temporary. Copy handoff prepares a text brief for the other assistant. It does not send it or change GitHub.
+
+The editor looks for stock phrases, repeated captions, similar wording and missing visual cues. These are suggestions. Exact wording overlap is easier to catch than a repeated premise. Check the last few posts yourself.
+
+Try **Small victories** or **Caught in the act** in the collection filter. Both are Picture layouts. The landscape uses a procedural background and a portrait inset. Close-ups use a centre crop. Replace the portrait to match the expression. Existing saved drafts retain their caption.
