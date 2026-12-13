@@ -77,22 +77,11 @@ Fix the spec and re-render. Stop after three rounds and report anything still wr
 
 ### 6. Deliver
 
-**First choice: Google Drive.** The Drive folder is called **Unfiltered Zoo Daily**, at the top level of My Drive.
-
-1. Find it with the Drive search tool (a folder with that exact title, not trashed). If it does not exist, create it with `create_file`: `title` "Unfiltered Zoo Daily", `contentMimeType` `application/vnd.google-apps.folder`.
-2. Inside it, create a subfolder titled `$DATE` the same way, with `parentId` = the main folder's ID.
-3. Upload every file in `out/` **except** `*_qc.png`, with `parentId` = the subfolder and `disableConversionToGoogleType: true`:
-   - `.mp4` as `video/mp4` and `.png` as `image/png`, using `base64Content` as a file reference: `sha256:<sha256sum of the file>:<absolute path>`.
-   - The captions file as `text/plain` using `textContent` (its contents).
-4. The link is `https://drive.google.com/drive/folders/<subfolder id>`.
-
-**Fallback: if any Drive call fails** (for example "insufficient scope", which means the creator still has to grant write access), run:
-
 ```bash
 python codes/daily.py media-branch $DATE
 ```
 
-It pushes the media to the separate `daily-media` branch and prints a GitHub link. Use that link instead and mention in the report that Drive needs write access at claude.ai → Settings → Connectors → Google Drive.
+This pushes the finished media and captions to the separate `daily-media` branch, in a folder named after the date, and prints the GitHub link. That link is the delivery link. The working branch never carries video files.
 
 ### 7. Record and push
 

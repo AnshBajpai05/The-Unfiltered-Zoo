@@ -13,7 +13,7 @@ A folder named after the date, for example `2026-12-14`:
 | `…_post_N_<ID>_01.png` (`_02`, … for carousels) | 1080 × 1350 posts. Upload the numbered PNGs in order. |
 | `…_captions.txt` | Caption, hashtags, alt text and the send target for all four |
 
-**Where:** Google Drive → **Unfiltered Zoo Daily** → date folder. Until Drive write access is granted, the same files go to the [`daily-media` branch](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/tree/daily-media) on GitHub. Each day's log entry links the right place: [log.md](log.md).
+**Where:** the [`daily-media` branch](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/tree/daily-media) on GitHub, one folder per date. Each day's entry in [log.md](log.md) links it. On a phone, open the file in the GitHub app or a signed-in browser and use **Download** (the ⋯ menu), then upload from your gallery.
 
 Suggested order: Reel 1 around lunch, Post 1 in the afternoon, Reel 2 in the evening, Post 2 late evening. Adjust once Insights show when your followers are online.
 
