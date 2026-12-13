@@ -1,0 +1,189 @@
+"""Run from repo root with Pillow, numpy and FFmpeg on PATH."""
+import math as m, subprocess as sp, numpy as np
+from PIL import Image,ImageDraw
+from pathlib import Path
+S=2
+ink='#301c1c'
+cream='#ffedc7'
+green='#b5cd45'
+logo=Image.open('pilots/wordmark.jpeg').convert('RGB').resize((300,74))
+def pt(*a):return tuple(round(i*S) for i in a)
+def oval(x,y,w,h,c,o=ink,b=4):
+ d.ellipse(pt(x-w,y-h,x+w,y+h),c,o,width=b*S)
+def rect(x,y,w,h,c,r=10,o=ink,b=4):
+ d.rounded_rectangle(pt(x,y,x+w,y+h),r*S,c,o,width=b*S)
+def line(p,c=ink,b=4):
+ d.line([pt(*a) for a in p],c,width=b*S,joint='curve')
+def arc(x,y,w,h,a,z,c=ink,b=4):
+ d.arc(pt(x-w,y-h,x+w,y+h),a,z,c,b*S)
+def dot(x,y,w,c):oval(x,y,w,w,c,None)
+def curve(a,b,c,col=ink,width=4):
+ line([tuple((1-t)**2*i+2*t*(1-t)*j+t*t*k for i,j,k in zip(a,b,c)) for t in np.linspace(0,1,36)],col,width)
+def ease(t):
+ t=max(0,min(t,1));return t*t*(3-2*t)
+def step(a,b):return ease((t-a)/(b-a))
+def room():
+ for i in range(960):line([(0,i),(540,i)],(55+i//9,58+i//12,92+i//18),2)
+ rect(24,76,492,405,'#332f50',24)
+ rect(37,90,466,378,'#9087bc',15,None)
+ for j in range(5):
+  rect(37,185+j*52,466,53,['#b897bb','#efa79a','#ffbb84','#ffd493','#ffe7b4'][j],0,None)
+ dot(123,293,54,'#ffeac1')
+ for j in range(11):
+  x=39+j*42;y=356+31*m.sin(j*5)
+  rect(x,y,42,460-y,'#69587d',1,None)
+  for i in range(3):rect(x+9,y+9+i*19,9,11,'#ffc88a',1,None)
+ for x in (177,370):rect(x,90,12,370,'#403552',1,None)
+ rect(0,463,540,18,'#3a334d',2)
+ rect(26,436,322,358,'#392f49',64)
+ rect(36,450,302,330,'#544661',60,None)
+ rect(-8,686,560,280,'#b86442',4)
+ rect(-8,690,560,188,'#e99558',3,None)
+ for i in range(6):line([(0,704+29*i),(540,700+29*i)],'#dc804b',2)
+ rect(0,877,540,8,'#ffbd78',0,None)
+ rect(193,892,154,41,cream,6,None)
+ im.paste(logo,pt(195,894))
+def leo(x,y):
+ gold='#f6a638'
+ rect(x-92,y+103,219,590-y,'#9f4927',43)
+ oval(x,y,129,143,'#743420')
+ for a in range(10):
+  u=a*m.pi/5
+  oval(x+105*m.cos(u),y+111*m.sin(u),40,44,'#8e4020')
+ oval(x,y,128,134,'#8e4020',None)
+ for s in [-1,1]:
+  dot(x+s*85,y-70,31,ink);dot(x+s*85,y-70,27,gold);dot(x+s*85,y-70,16,'#ad572d')
+ oval(x,y,100,103,gold)
+ oval(x-12,y+41,66,51,'#ffd18b',None)
+ for s in [-1,1]:
+  a=x+s*40-9
+  oval(a,y-9,30,25,cream)
+  dot(a-10,y-3+7*step(2.4,2.7)-8*step(5.1,5.3),11,ink)
+  rect(a-33,y-42,66,29,gold,0,None)
+  line([(a-31,y-13),(a+31,y-13)])
+  curve((a-22,y-32),(a,y-34-23*step(4.25,4.52)*(s==1)),(a+22,y-30),ink,7)
+  oval(x-14+s*21,y+39,29,24,'#ffdda4',None)
+  for i in range(2):line([(x+s*52,y+37+10*i),(x+s*102,y+28+19*i)],ink,2)
+ oval(x-14,y+22,21,13,ink)
+ curve((x-32,y+61),(x-11,y+57),(x+13,y+63))
+ for j in range(3):
+  a=x-48+j*31;b=y-143
+  line([(a,b),(a+4,b-30*(j==1)-10)],'#ffcb53',7)
+ line([(x-53,y-148),(x-65,y-186),(x-32,y-165),(x-17,y-203),(x,y-165),(x+32,y-186),(x+22,y-148),(x-53,y-148)],ink,8)
+ d.polygon([pt(*p) for p in [(x-53,y-148),(x-65,y-186),(x-32,y-165),(x-17,y-203),(x,y-165),(x+32,y-186),(x+22,y-148)]],'#ffbc3d')
+def frog(x,y):
+ scared=step(3.14,3.31)-step(6.4,6.77)
+ oval(x,658,130,133,'#405735')
+ oval(x,576,146,68,'#34452c')
+ for s in [-1,1]:
+  curve((x+s*106,561),(x+s*65,638),(x+s*9,613),'#799149',9)
+  line([(x+s*32,615),(x+s*38,676)],cream,5)
+  dot(x+s*38,674,5,ink)
+ oval(x,y+33,148,93,green)
+ for s in [-1,1]:oval(x+s*70,y-26,69,76,green)
+ oval(x,y+33,142,87,green,None)
+ oval(x,y+68,119,51,'#fbe69c',None)
+ for s in [-1,1]:
+  a=x+68*s;h=y-24
+  for j in range(3):dot(x+s*(108+j*8),y+24+9*(j%2),4,'#879f31')
+  blink=max(max(0,1-abs(t-i)/.095) for i in [.57,1.56,3.07,5.1,5.43,6.64,8.19])
+  r=(37+19*scared-13*step(6.6,6.86))*(1-blink)
+  if r>3:
+   oval(a,h,53,r,'#fffbee')
+   gaze=step(1.86,2.02)-step(2.38,2.52)+step(3.15,3.25)-step(4.92,5.05)+step(5.4,5.55)-step(6.42,6.61)
+   u=a+gaze*24;v=h+(1-gaze)*r*.32-12*(step(5.4,5.55)-step(6.42,6.61))
+   z=min(r*.56,19-10*scared)
+   if r>20:dot(u,v,z,ink);dot(u-3,v-3,3,'white')
+  else:line([(a-45,h),(a+45,h)],ink,6)
+  curve((a-24,h-r-9),(a,h-r-21),(a+24,h-r-10),ink,5)
+  dot(x+s*9,y+26,3,ink)
+ if 3.22<t<4.96:oval(x,y+68,14,18,ink)
+ else:curve((x-55,y+61),(x,y+88-43*scared-31*step(6.62,6.9)),(x+55,y+59),ink,5)
+ if 3.4<t<6.5:
+  v=y+20+50*step(3.4,6.45)
+  oval(x-120,v,8,14,'#9be4ee',ink,2)
+def frame():
+ global im,d
+ im=bg.copy();d=ImageDraw.Draw(im)
+ lift=step(2.57,3.33)-step(6.04,6.57)
+ speed=1-step(3.09,3.19)+step(6.8,6.94)
+ lean=step(.68,1.57)
+ leo(730-331*lean,338+12*m.sin(t*2)+31*step(2.1,2.63))
+ x=193-27*step(3.05,3.38)+19*step(6.6,6.99)
+ y=468+5*m.sin(t*34)*speed-22*step(3.05,3.34)+30*step(6.56,6.91)
+ frog(x,y)
+ oval(212,795,195,27,'#b35e3e',None)
+ rect(29,713,337,88,'#563943')
+ rect(29,704,337,83,'#897689')
+ for i in range(11):
+  for j in range(3):
+   if j==2 and 2<i<8:continue
+   rect(39+i*29,710+j*24,141 if j==2 and i==2 else 25,20,cream if i<10 else '#ff924c',4,ink,2)
+ u=463-32*lift;v=777-217*lift+8*m.sin(t*6)*lift
+ for c,b in [(ink,12),('#625262',5)]:curve((363,751),(524,873-221*lift),(u,v),c,b)
+ arm=step(2.11,2.58)-step(6.58,7.03)
+ if arm:
+  a=u+20+133*(1-arm);h=v-8
+  for c,b in [(ink,56),('#ee9536',46)]:curve((526,530),(558,641),(a,h),c,b)
+  oval(a,h,39,31,'#ffb648')
+  for i in range(3):oval(a-22,h-15+i*15,18,11,'#ffce78',ink,3)
+ rect(u-15,v-52,30,54,'#443849',6)
+ rect(u-12,v-79,24,28,'#e9e5d7',2,ink,3)
+ for s in [-1,1]:rect(u+s*5-2,v-71,4,6,ink,0,None)
+ if 3.26<t<3.75:
+  for i in [-1,0,1]:line([(u+i*31,v-92),(u+i*46,v-115)],cream,5)
+ for s in [-1,1]:
+  phase=t*34+s*1.57
+  a=x+s*86+speed*18*m.sin(t*9+s)
+  h=712+speed*28*m.sin(phase)-57*(1-speed)
+  for c,b in [(ink,68),('#475f34',58)]:curve((x+s*93,627),(x+s*164,680),(a,h),c,b)
+  oval(a,h,43,30,green)
+  for i in [-1,0,1]:
+   end=h+25+7*m.cos(phase+i)*speed
+   oval(a+i*24,end,15,18,green,ink,3)
+ if 3.31<=t<4.51:im=im.crop(pt(292,351,526,767)).resize(pt(540,960),Image.Resampling.LANCZOS)
+ elif 4.51<=t<6.55:im=im.crop(pt(17,123,503,987)).resize(pt(540,960),Image.Resampling.LANCZOS)
+ return im.resize((720,1280),Image.Resampling.LANCZOS)
+im=Image.new('RGB',pt(540,960));d=ImageDraw.Draw(im);room();bg=im
+if __name__=='__main__':
+ import sys
+ if 'check' in sys.argv:
+  sheet=Image.new('RGB',(1080,480))
+  for i,t in enumerate([0,2,3.65,5.7]):sheet.paste(frame().resize((270,480)),(i*270,0))
+  sheet.save('check.jpg');quit()
+ import tempfile,wave
+ rate=44100
+ mix=np.zeros((9*rate,2))
+ def play(at,name,gain,pan=0):
+  path=next(Path('sound_store').glob('*/'+name+'.mp3'))
+  buf=sp.check_output(['ffmpeg','-v','error','-f','mp3','-i',str(path),'-ac','1','-ar',str(rate),'-f','f32le','-'])
+  a=np.frombuffer(buf,'<f4')
+  a=a[np.flatnonzero(abs(a)>.01)[0]:]
+  start=int(at*rate)
+  dest=mix[start:start+len(a)]
+  dest+=a[:len(dest),None]*np.array([1-pan,1+pan])*gain
+ play(0,'keyboard_calm',.43,-.12)
+ play(.86,'wood_knock',.27,.32)
+ play(1.37,'wood_knock',.38,.24)
+ play(1.62,'keyboard_panic',.52,-.16)
+ mix[int(3.16*rate):]=0
+ play(2.58,'cable_connect',.45,.23)
+ play(3.31,'question_chirp',.42,.2)
+ play(5.1,'eye_blink',.17)
+ play(5.43,'eye_blink',.23)
+ play(6.52,'keyboard_enter',.56,.24)
+ play(6.86,'keyboard_panic',.59,-.1)
+ play(8.62,'keyboard_enter',.42)
+ mix[-2200:]*=np.linspace(1,0,2200)[:,None]
+ with tempfile.TemporaryDirectory() as tmp:
+  wav=tmp+'/foley.wav'
+  with wave.open(wav,'wb') as f:
+   f.setparams((2,2,rate,0,'NONE','NONE'))
+   f.writeframes((mix*.78/abs(mix).max()*32767).astype('<i2').tobytes())
+  cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','720x1280','-r','24','-i','-','-i',wav,'-c:v','libx264','-threads','3','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart','pilots/unplugged.mp4']
+  with sp.Popen(cmd,stdin=sp.PIPE) as p:
+   for i in range(216):
+    t=i/24
+    p.stdin.write(frame().tobytes())
+   p.stdin.close()
+   if p.wait():raise RuntimeError('Video encoding failed')
