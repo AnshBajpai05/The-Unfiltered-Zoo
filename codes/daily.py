@@ -383,9 +383,10 @@ def done(date, link):
     ids = ', '.join(f'{x["slot"][:-5]} {x["id"]}' for x in plan['items'])
     log = AUTO / 'log.md'
     if not log.exists():
-        log.write_text('# Daily delivery log\n\n| Date | Items | Drive | State |\n| --- | --- | --- | --- |\n', encoding='utf8')
+        log.write_text('# Daily delivery log\n\n| Date | Items | Media | State |\n| --- | --- | --- | --- |\n', encoding='utf8')
     rows = [r for r in log.read_text(encoding='utf8').splitlines(keepends=True) if not r.startswith(f'| {date} |')]
-    rows.append(f'| {date} | {ids} | [media]({link}) | Scheduled to post |\n')
+    state = 'Delivered · publication pending' if link.startswith('https://github.com/AnshBajpai05/unfiltered-zoo-media/tree/main/') else 'Private fallback · upload manually'
+    rows.append(f'| {date} | {ids} | [media]({link}) | {state} |\n')
     log.write_text(''.join(rows), encoding='utf8')
     print('recorded', date)
 
@@ -424,7 +425,19 @@ def media_push(date):
     """Copy the day's media to the public media repo (GitHub Pages) so Instagram can fetch it. Returns the base URL."""
     import shutil, subprocess, tempfile
     out = AUTO / 'days' / date / 'out'
-    files = sorted(x for x in out.glob('*') if x.suffix in ('.mp4', '.jpg'))
+    files = []
+    for path in specs(out.parent):
+        spec = load(path)
+        stem = f'{date}_{path.stem}_{spec["id"]}'
+        suffixes = (['.mp4', '_cover.jpg'] if path.stem.startswith('reel') else
+                    [f'_{i:02}.jpg' for i in range(1, len(spec.get('slides', [])) + 1)])
+        if not suffixes:
+            raise SystemExit('Missing slides for ' + path.stem)
+        for suffix in suffixes:
+            file = out / (stem + suffix)
+            if file.parent != out or file.is_symlink() or not file.is_file() or not file.stat().st_size:
+                raise SystemExit('Missing or invalid render: ' + file.name)
+            files.append(file)
     with tempfile.TemporaryDirectory() as tmp:
         repo = Path(tmp) / 'media'
         run = lambda *c: subprocess.run(['git', *c], cwd=repo, capture_output=True, text=True, check=True)
@@ -443,12 +456,17 @@ def deliver(date):
     """Host the media publicly, write the shuffled publish plan, record the day."""
     import random as rnd_mod
     folder, cfg = AUTO / 'days' / date, load(AUTO / 'instagram.json', {})
+    existing = load(folder / 'publish_plan.json', {})
+    if any(item.get('published') for item in existing.get('items', [])):
+        raise SystemExit('This date already has published items. Refusing to reset publication records.')
+    if not check(date) or {p.stem for p in specs(folder)} != {'post_1','post_2','reel_1','reel_2'}:
+        raise SystemExit('Expected four finished specs.')
     try:
         base, where = media_push(date), 'public media repo'
     except Exception as e:  # keep the day deliverable even if the public host is unavailable
         print('WARNING public media push failed:', str(e)[:200])
         base, where = None, 'daily-media branch'
-    link = base or media_branch(date)
+    link = f'https://github.com/AnshBajpai05/unfiltered-zoo-media/tree/main/{date}' if base else media_branch(date)
     slots = [f.stem for f in specs(folder)]
     order = slots[:]
     rnd_mod.Random(date).shuffle(order)
@@ -458,7 +476,7 @@ def deliver(date):
         s = load(folder / f'{slot}.json')
         stem = f'{date}_{slot}_{s.get("id", "NEW")}'
         is_reel = slot.startswith('reel')
-        media = [f.name for f in sorted(out.glob(stem + ('.mp4' if is_reel else '_*.jpg')))]
+        media = [stem + '.mp4'] if is_reel else [stem + f'_{j:02}.jpg' for j in range(1, len(s['slides']) + 1)]
         item = {'slot': slot, 'id': s.get('id', 'NEW'), 'title': s.get('title', ''), 'type': 'reel' if is_reel else 'post',
                 'at': times[i % len(times)], 'caption': s.get('caption', ''), 'alt': s.get('alt', ''),
                 'hashtags': s.get('hashtags') or cfg.get('hashtags_reel' if is_reel else 'hashtags_post', HASHTAGS),

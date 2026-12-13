@@ -1,6 +1,7 @@
 """Publish the day's planned items to Instagram through the official Instagram API (Instagram Login).
 
     python ig_publish.py check              confirm the token works (prints the username only)
+    python ig_publish.py verify DATE        check all four slots and Pages assets without publishing
     python ig_publish.py status [DATE]      show the day's publish plan and what has gone out
     python ig_publish.py due [--dry-run]    publish items whose time has come (at most 2 per run)
 
@@ -22,7 +23,7 @@ MAX_PER_RUN = 2
 
 
 def now_ist():
-    return dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30)))
 
 
 def load(p, default=None):
@@ -103,7 +104,9 @@ def controls():
 def reachable(url):
     try:
         with urllib.request.urlopen(urllib.request.Request(url, method='HEAD'), timeout=30) as r:
-            return r.status == 200
+            mime = 'video/mp4' if url.endswith('.mp4') else 'image/jpeg'
+            return (r.status == 200 and r.headers.get_content_type() == mime
+                    and r.headers.get('Content-Length') != '0')
     except Exception:
         return False
 
@@ -150,7 +153,12 @@ def publish(item, dry=False):
         container = call('POST', f'{uid}/media', {'media_type': 'CAROUSEL', 'children': ','.join(children), 'caption': cap, **ai})['id']
     wait_ready(container)
     media_id = call('POST', f'{uid}/media_publish', {'creation_id': container})['id']
-    link = call('GET', media_id, {'fields': 'permalink'}).get('permalink', '')
+    # Publication succeeded even if Instagram delays the permalink.
+    try:
+        link = call('GET', media_id, {'fields': 'permalink'}).get('permalink', '')
+    except (IGError, OSError, ValueError):
+        print('Permalink unavailable. Keeping the published media ID.')
+        link = ''
     return {'media_id': media_id, 'permalink': link}
 
 
@@ -196,6 +204,9 @@ def due(dry=False):
                 res = publish(item, dry)
                 if not dry:
                     item['published'] = {**res, 'at': now.isoformat(timespec='minutes')}
+                    item.pop('last_error', None)
+                    item.pop('skipped', None)
+                    save(p, plan)
                 print(f'{"WOULD PUBLISH" if dry else "PUBLISHED"} {date} {item["slot"]} {item["id"]} {res.get("permalink", "")}')
                 done_any += 1
             except IGError as e:
@@ -207,6 +218,50 @@ def due(dry=False):
     if not done_any and not failures:
         print('Nothing due right now.')
     return 1 if failures else 0
+
+
+def verify(date):
+    """Read-only delivery check, independent of Instagram credentials and due times."""
+    from concurrent.futures import ThreadPoolExecutor
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date):
+        raise IGError('Expected YYYY-MM-DD')
+    plan = load(plan_for(date), {})
+    items = plan.get('items', [])
+    expected = {'post_1', 'post_2', 'reel_1', 'reel_2'}
+    if (plan.get('date') != date or len(items) != 4 or
+            {it.get('slot') for it in items} != expected or
+            sorted(it.get('at', '') for it in items) != sorted(CONFIG['slot_times'])):
+        raise IGError('Plan is missing or has incorrect slots or times')
+    root = f'https://anshbajpai05.github.io/unfiltered-zoo-media/{date}/'
+    urls = []
+    for it in items:
+        slot = it['slot']
+        spec = load(plan_for(date).parent / (slot + '.json'), {})
+        reel = slot.startswith('reel')
+        if (not it.get('id') or it['id'] != spec.get('id') or
+                it.get('type') != slot.split('_')[0] or
+                not it.get('caption', '').strip() or it['caption'] != spec.get('caption')):
+            raise IGError('Check ID, caption and format for ' + slot)
+        stem = root + date + '_' + slot + '_' + it['id']
+        media = ([stem + '.mp4'] if reel else
+                 [stem + f'_{i:02}.jpg' for i in range(1, len(spec.get('slides', [])) + 1)])
+        if not media or it.get('media') != media or (reel and it.get('cover') != stem + '_cover.jpg'):
+            raise IGError('Check media, slide count and cover for ' + slot)
+        urls.extend(media)
+        if reel:
+            urls.append(it['cover'])
+    for delay in (0, 5, 15, 30, 60):
+        if delay:
+            print('Waiting for Pages:', len(urls), 'file(s)')
+            time.sleep(delay)
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            urls = [url for url, ok in zip(urls, pool.map(reachable, urls)) if not ok]
+        if not urls:
+            print('Verified four planned slots and all media headers. No Instagram requests.')
+            return status(date)
+    for url in urls:
+        print('Unavailable or wrong content type:', url)
+    return 1
 
 
 def status(date=None):
@@ -234,6 +289,8 @@ if __name__ == '__main__':
     try:
         if a and a[0] == 'due':
             sys.exit(due('--dry-run' in a))
+        if len(a) == 2 and a[0] == 'verify':
+            sys.exit(verify(a[1]))
         if a and a[0] == 'status':
             sys.exit(status(a[1] if len(a) > 1 else None))
         if a and a[0] == 'check':

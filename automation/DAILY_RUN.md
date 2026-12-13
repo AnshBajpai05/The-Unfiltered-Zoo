@@ -71,7 +71,7 @@ This writes `automation/days/$DATE/plan.json` and four editable specs: `reel_1.j
 python codes/daily.py check $DATE && python codes/daily.py render $DATE
 ```
 
-Open every `automation/days/$DATE/out/*_qc.png` (one frame per beat) and every post PNG with the Read tool. Look for:
+Open every `automation/days/$DATE/out/*_qc.png` (one frame per beat) and every post JPEG and Reel cover with the Read tool. Look for:
 - cut-off or overlapping text and any WARNING lines
 - the wrong character for a line
 - a beat too short to read
@@ -86,6 +86,8 @@ python codes/daily.py deliver $DATE
 ```
 
 This pushes the media to the public host (`AnshBajpai05/unfiltered-zoo-media`, served by GitHub Pages so Instagram can fetch it), writes `publish_plan.json` (the four items in a shuffled order at 12:15, 16:15, 19:15 and 22:15 India time) and records the day. If the public host fails, it falls back to the private `daily-media` branch and the items will not auto-post. Say so in the report.
+
+For public delivery, run `python codes/ig_publish.py verify $DATE`. This checks all four slots and the public file types, retrying transient Pages failures. If it still fails, report the affected files. Check again before publishing. Do not re-deliver just to retry verification. A working delivery link does not confirm a live Instagram scheduler.
 
 ### 7. Push
 
