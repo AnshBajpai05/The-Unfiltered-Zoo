@@ -216,6 +216,12 @@
     "source": "Zoo original \u2022 studio/voices.py"
   },
   {
+    "id": "frankie_hum",
+    "file": "voices/frankie_hum.mp3",
+    "seconds": 0.64,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
     "id": "frankie_mhm",
     "file": "voices/frankie_mhm.mp3",
     "seconds": 0.582,
@@ -231,6 +237,24 @@
     "id": "ginger_scoff",
     "file": "voices/ginger_scoff.mp3",
     "seconds": 0.405,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "leo_chuckle",
+    "file": "voices/leo_chuckle.mp3",
+    "seconds": 0.45,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "leo_grunt",
+    "file": "voices/leo_grunt.mp3",
+    "seconds": 0.3,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "leo_hmm",
+    "file": "voices/leo_hmm.mp3",
+    "seconds": 0.42,
     "source": "Zoo original \u2022 studio/voices.py"
   },
   {

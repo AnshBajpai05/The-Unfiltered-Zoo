@@ -50,6 +50,18 @@ LINES = {
         (0.33, 0.2, "e", [221, 193, 130], 0.6, 0.4),
     ],
     "coco_content": [(0, 0.73, "m", [105, 132, 150, 144, 104, 94], 0.88, 0.08)],
+    "leo_hmm": [(0, 0.42, "m", [112, 118, 104, 92], 0.85, 0.12)],
+    "leo_chuckle": [
+        (0, 0.11, "e", [128, 142, 120], 0.9, 0.45),
+        (0.15, 0.1, "e", [124, 136, 115], 0.8, 0.45),
+        (0.29, 0.16, "a", [118, 126, 98], 0.7, 0.5),
+    ],
+    "leo_grunt": [(0, 0.3, "u", [98, 112, 108, 95], 1, 0.35)],
+    "frankie_hum": [
+        (0, 0.14, "m", [262, 294, 280], 0.7, 0.1),
+        (0.17, 0.14, "m", [300, 330, 315], 0.75, 0.1),
+        (0.34, 0.3, "m", [340, 392, 380, 330], 0.85, 0.1),
+    ],
     "pablo_puzzled": [
         (0, 0.25, "b", [165, 183, 155], 0.66, 0.25),
         (0.31, 0.37, "o", [168, 170, 199, 232, 204], 1, 0.2),
@@ -70,14 +82,32 @@ def unit(x):
     return x / max(1e-7, np.max(np.abs(x)))
 
 
+def takes(name):
+    """'frankie_gulp#3' is take 3 of frankie_gulp: same shape, different pitch, pace and breath."""
+    base, _, k = name.partition("#")
+    lines = LINES[base]
+    if not k:
+        return lines
+    k = int(k)
+    j = rng(name)
+    pitch = 1 + 0.07 * np.sin(1.9 * k)
+    pace = 1 + 0.09 * np.cos(1.3 * k)
+    air = 0.05 * np.sin(2.7 * k)
+    return [
+        (a * pace, d * pace, v, [p * pitch * (1 + 0.03 * j.normal()) for p in ps], w, min(0.95, max(0.0, f + air)))
+        for a, d, v, ps, w, f in lines
+    ]
+
+
 @lru_cache(None)
 def speak(name):
     r = rng(name)
-    result = clock(max(a + b for a, b, *_ in LINES[name])) * 0
+    lines = takes(name)
+    result = clock(max(a + b for a, b, *_ in lines)) * 0
     size = {"frankie": 1.19, "leo": 0.81, "coco": 0.85, "ginger": 1.08}.get(
         name.split("_")[0], 1
     )
-    for a, d, v, pitches, weight, air in LINES[name]:
+    for a, d, v, pitches, weight, air in lines:
         t = clock(d)
         f = np.interp(t, np.linspace(0, d, len(pitches)), pitches)
         f *= (
