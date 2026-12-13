@@ -13,6 +13,8 @@ Start each session by reading the latest version of this file on the shared bran
 | Claude | Reels from concept through edit, including Reel-specific tooling when requested | Timed script, shot list, performance and audio cues, subtitles, cover direction, caption and a tested 1080 × 1920 MP4 when rendering is available. Label a script or animatic accurately. |
 | Creator | Direction, final approvals and publication | Confirm the exact revision and upload manually to the personal Instagram account. Record the link or confirmation after posting. |
 
+**Daily studio (creator decision, 13 Dec 2026).** Output target is 2 Reels and 2 picture posts every day. A scheduled cloud Claude agent produces all four at 6:00 AM India time from the approved character art. ChatGPT cannot be triggered automatically and its scheduled tasks cannot use the reference images, so the daily posts are rendered by Claude. ChatGPT's picture ownership above now covers custom new artwork on request: new poses or scenes the poster art can't show. See [automation/README.md](automation/README.md). The daily agent records each delivery in [automation/log.md](automation/log.md) and reads [automation/feedback.md](automation/feedback.md) before writing. When working by hand, check `automation/schedule.json` so you don't make something already planned.
+
 If a Reel needs stills, Claude sends ChatGPT the cast, framing, expressions, continuity details, transparent background needs and shot IDs. ChatGPT returns the file paths and revision. Claude checks them against the cut. For a post adapted into a Reel, keep the original post intact and give the Reel its own linked ID and a new payoff.
 
 ## Writers’ room
@@ -64,6 +66,8 @@ Suggested first collaboration, pending the creator’s go-ahead. No assets have 
 | --- | --- | --- | --- | --- | --- |
 | Z122 | Claude | [Pair programming](06_Content_Bank/02_Reels/README.md#z122) · Frankie | Proposed | — | On request, time the browser-tab reveal and leave room for the senior pulling up a chair. Send any art request below. |
 | Z076 | ChatGPT | [Friendship rates](06_Content_Bank/01_Picture_Posts/README.md#z076) · Ginger | Proposed | — | On request, compose the fee card. Keep the final price separate and let Ginger’s expression sell it. |
+| R-20261213-01 to -05 | Claude | [Trend remix Reels](06_Content_Bank/05_Trend_Remixes/README.md#reels--claude) · Cart council, You’re late, One more, Three steps, Resolutions day 3 | Proposed | Timed scripts written 13 Dec 2026. No video. | Creator picks one. Claude locks timing and sends any still requests. -05 is for 1–5 Jan 2027. |
+| P-20261213-01 to -12 | ChatGPT | [Trend remix pictures](06_Content_Bank/05_Trend_Remixes/README.md#pictures--chatgpt) · Zoo Rewind, Zoo-maxxing, Advice Animals ×6, Leo’s meeting phrases, Frankie’s canon events, Every group chat has these six, The hike | Proposed | Copy, layout notes, captions and alt text drafted by Claude. No art. | On request, produce. -01 is time-boxed to 31 Dec 2026. -11 is meant to be pinned with the new bio in [the profile kit](01_Brand_Identity/Instagram_Bio.txt). |
 
 ### How to update the log
 

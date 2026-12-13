@@ -1,0 +1,648 @@
+"""Render Unfiltered Zoo posts (1080x1350 PNG) and Reels (1080x1920 MP4) from JSON specs.
+
+Python 3.10+. Needs Pillow and fonttools, plus ffmpeg on PATH or the imageio-ffmpeg package.
+Spec formats are documented in automation/SPECS.md.
+
+    python zoo_render.py post  spec.json  out_dir
+    python zoo_render.py reel  spec.json  out_dir
+"""
+import array, functools, json, math, random, re, shutil, subprocess, sys, wave
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+FONTS = HERE / 'fonts'
+CAST = ['Leo', 'Frankie', 'Rocky', 'Ginger', 'Pablo', 'Coco']
+
+CREAM = (251, 232, 200)
+PAPER = (255, 243, 222)
+HONEY = (234, 180, 109)
+HONEY_LIGHT = (246, 214, 164)
+INK = (56, 32, 15)
+OLIVE = (105, 120, 59)
+RUST = (185, 77, 53)
+NIGHT = (40, 26, 18)
+BLACK = (14, 9, 6)
+
+# Character crops as fractions of the approved poster (Original_<Name>.png).
+# "wide" keeps desk props; "close" is Studio's circular portrait crop.
+WIDE = {name: (0.03, 0.195, 0.97, 0.472) for name in CAST}
+CLOSE_X = {'Rocky': .44, 'Leo': .45, 'Coco': .43}
+CLOSE_Y = {'Coco': .375, 'Rocky': .34, 'Leo': .34}
+
+EMOJI = re.compile('[\U0001F000-\U0001FAFF\U00002600-\U000027BF\U0001F1E6-\U0001F1FF️‍⬀-⯿]')
+
+
+# ---------------------------------------------------------------- fonts
+FACES = {'head': ('Baloo2.ttf', 'ExtraBold'), 'bold': ('Baloo2.ttf', 'Bold'),
+         'semi': ('Baloo2.ttf', 'SemiBold'), 'hand': ('PatrickHand-Regular.ttf', None)}
+
+
+@functools.lru_cache(maxsize=None)
+def coverage(file):
+    try:
+        from fontTools.ttLib import TTFont
+        return frozenset(TTFont(FONTS / file).getBestCmap())
+    except Exception:
+        return None
+
+
+@functools.lru_cache(maxsize=512)
+def font(face, size):
+    file, weight = FACES[face]
+    f = ImageFont.truetype(str(FONTS / file), size)
+    if weight:
+        try:
+            f.set_variation_by_name(weight)
+        except Exception:
+            pass
+    return f
+
+
+def runs(text, face):
+    """Split text into (run, face) pieces, falling back to Baloo 2 for missing glyphs."""
+    cov = coverage(FACES[face][0])
+    if cov is None:
+        return [(text, face)]
+    out = []
+    for ch in text:
+        f = face if (ord(ch) in cov or ch.isspace()) else 'bold'
+        if out and out[-1][1] == f:
+            out[-1] = (out[-1][0] + ch, f)
+        else:
+            out.append((ch, f))
+    return out
+
+
+def clean(text):
+    """Strip emoji and control characters the fonts cannot draw."""
+    return re.sub(r'[ \t]+', ' ', EMOJI.sub('', str(text))).strip()
+
+
+def width(text, face, size):
+    return sum(font(f, size).getlength(r) for r, f in runs(text, face))
+
+
+@functools.lru_cache(maxsize=None)
+def cap(face):
+    """Cap height as a fraction of the font size, measured from the font itself."""
+    f = font(face, 100)
+    return (f.getmetrics()[0] - f.getbbox('H')[1]) / 100
+
+
+DESC = 0.27  # room for descenders below the baseline, as a fraction of size
+
+
+def visual(face, size, n, spacing=1.18, gaps=0.0):
+    """Height from the top of the first line's capitals to the bottom of the last line's descenders."""
+    return (n - 1 + gaps) * size * spacing + (cap(face) + DESC) * size
+
+
+def draw_line(d, x, y, text, face, size, fill, anchor='l', stroke=0, stroke_fill=None):
+    """Draw one line. x is the left edge, centre or right edge (anchor l/m/r). y is the top of the capitals."""
+    w = width(text, face, size)
+    if anchor == 'm':
+        x -= w / 2
+    elif anchor == 'r':
+        x -= w
+    base = y + cap(face) * size
+    for r, f in runs(text, face):
+        d.text((x, base), r, font=font(f, size), fill=fill, anchor='ls', stroke_width=stroke, stroke_fill=stroke_fill)
+        x += font(f, size).getlength(r)
+
+
+def lines_at(d, lines, face, size, cx, y, fill, spacing=1.18, stroke=0, stroke_fill=None):
+    for i, line in enumerate(lines):
+        draw_line(d, cx, y + i * size * spacing, line, face, size, fill, 'm', stroke, stroke_fill)
+
+
+def banner(d, text, face, box_w, max_h, start, low, cx, y, fill=HONEY, ink=INK, pad=30):
+    """Wrap text to fit, draw a brush banner sized to it, centre the text inside. Returns (bottom, fits)."""
+    size, wrapped, h, ok = fit([text], face, box_w - 2 * pad - 40, max_h, start, low)
+    lines = wrapped[0]
+    bh = visual(face, size, len(lines)) + 2 * pad
+    brush(d, (cx - box_w / 2, y, cx + box_w / 2, y + bh), fill)
+    lines_at(d, lines, face, size, cx, y + pad, ink)
+    return y + bh, ok
+
+
+def wrap(text, face, size, max_w):
+    lines = []
+    for para in str(text).split('\n'):
+        words, cur = para.split(' '), ''
+        for w in words:
+            trial = (cur + ' ' + w).strip()
+            if cur and width(trial, face, size) > max_w:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = trial
+        lines.append(cur)
+    return lines
+
+
+def fit(blocks, face, max_w, max_h, start, low, spacing=1.18, gap=0.55):
+    """Find the largest size where every block (a paragraph) wraps inside max_w x max_h."""
+    size = start
+    while True:
+        wrapped = [wrap(b, face, size, max_w) for b in blocks]
+        n = sum(len(w) for w in wrapped)
+        h = visual(face, size, n, spacing, max(0, len(blocks) - 1) * gap)
+        if (h <= max_h and all(width(l, face, size) <= max_w for w in wrapped for l in w)) or size <= low:
+            return size, wrapped, h, h <= max_h
+        size -= 2
+
+
+def text_block(d, blocks, face, box, fill, start, low, align='m', spacing=1.18, gap=0.55, valign='m', stroke=0, stroke_fill=None):
+    x0, y0, x1, y1 = box
+    size, wrapped, h, ok = fit(blocks, face, x1 - x0, y1 - y0, start, low, spacing, gap)
+    lh = size * spacing
+    y = y0 + ((y1 - y0 - h) / 2 if valign == 'm' else 0)
+    for i, lines in enumerate(wrapped):
+        for line in lines:
+            x = {'l': x0, 'm': (x0 + x1) / 2, 'r': x1}[align]
+            draw_line(d, x, y, line, face, size, fill, align, stroke, stroke_fill)
+            y += lh
+        y += lh * gap
+    return ok
+
+
+# ---------------------------------------------------------------- art
+@functools.lru_cache(maxsize=4)
+def paper(w, h, tone=CREAM):
+    random.seed(7)
+    base = Image.new('RGB', (w, h), tone)
+    noise = Image.effect_noise((w // 4, h // 4), 22).resize((w, h), Image.BICUBIC)
+    grain = Image.merge('RGB', [noise] * 3)
+    return Image.blend(base, grain, 0.05)
+
+
+@functools.lru_cache(maxsize=None)
+def poster(name):
+    if name not in CAST:
+        raise ValueError(f'Unknown character {name!r}. Use one of {CAST}.')
+    return Image.open(ROOT / '02_Characters' / name / f'Original_{name}.png').convert('RGB')
+
+
+@functools.lru_cache(maxsize=64)
+def crop(name, kind='wide'):
+    if name == 'crew':  # approved group art: all six
+        im = Image.open(ROOT / '01_Brand_Identity' / 'Profile_Picture.png').convert('RGB')
+        s = min(im.size)
+        return im.crop(((im.width - s) // 2, (im.height - s) // 2, (im.width + s) // 2, (im.height + s) // 2))
+    im = poster(name)
+    w, h = im.size
+    if kind == 'close':
+        s = w * .49
+        cx, cy = w * CLOSE_X.get(name, .47), h * CLOSE_Y.get(name, .345)
+        return im.crop((int(cx - s / 2), int(cy - s / 2), int(cx + s / 2), int(cy + s / 2)))
+    x0, y0, x1, y1 = WIDE[name]
+    return im.crop((int(w * x0), int(h * y0), int(w * x1), int(h * y1)))
+
+
+@functools.lru_cache(maxsize=None)
+def logo():
+    im = Image.open(ROOT / '01_Brand_Identity' / 'Mandatory_Logo.jpeg').convert('RGB')
+    lum = im.convert('L')
+    # Ink is dark, paper is ~230. Key the paper out so the official mark sits on any background unchanged.
+    alpha = lum.point(lambda v: max(0, min(255, int((215 - v) * 255 / 150))))
+    out = im.copy()
+    out.putalpha(alpha)
+    return out
+
+
+def put_logo(img, cx, top, w, pill=False):
+    lg = logo()
+    h = round(lg.height * w / lg.width)
+    lg = lg.resize((w, h), Image.LANCZOS)
+    x = round(cx - w / 2)
+    if pill:
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle((x - 26, top - 14, x + w + 26, top + h + 14), radius=(h + 28) // 2, fill=PAPER)
+    img.paste(lg, (x, top), lg)
+    return top + h
+
+
+def rounded_mask(size, radius):
+    m = Image.new('L', size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, size[0] - 1, size[1] - 1), radius=radius, fill=255)
+    return m
+
+
+def card(img, art, box, radius=46, outline=8, zoom=1.0, dim=1.0, circle=False):
+    """Paste art into box with a cream ring and chocolate outline. zoom > 1 crops in (push-in)."""
+    x0, y0, x1, y1 = [round(v) for v in box]
+    bw, bh = x1 - x0, y1 - y0
+    aw, ah = art.size
+    scale = max(bw / aw, bh / ah) * zoom
+    sw, sh = aw * scale, ah * scale
+    left, top = (sw - bw) / 2 / scale, (sh - bh) / 2 / scale
+    piece = art.crop((round(left), round(top), round(left + bw / scale), round(top + bh / scale))).resize((bw, bh), Image.LANCZOS)
+    if dim != 1.0:
+        piece = ImageEnhance.Brightness(piece).enhance(dim)
+    d = ImageDraw.Draw(img)
+    ring = 14
+    if circle:
+        d.ellipse((x0 - ring - outline, y0 - ring - outline, x1 + ring + outline, y1 + ring + outline), fill=INK)
+        d.ellipse((x0 - ring, y0 - ring, x1 + ring, y1 + ring), fill=PAPER)
+        m = Image.new('L', (bw, bh), 0)
+        ImageDraw.Draw(m).ellipse((0, 0, bw - 1, bh - 1), fill=255)
+    else:
+        d.rounded_rectangle((x0 - ring - outline, y0 - ring - outline, x1 + ring + outline, y1 + ring + outline), radius=radius + ring + outline, fill=INK)
+        d.rounded_rectangle((x0 - ring, y0 - ring, x1 + ring, y1 + ring), radius=radius + ring, fill=PAPER)
+        m = rounded_mask((bw, bh), radius)
+    img.paste(piece, (x0, y0), m)
+
+
+def brush(d, box, fill=HONEY):
+    """A soft hand-painted banner: rounded bar with ragged ends."""
+    x0, y0, x1, y1 = box
+    r = (y1 - y0) / 2
+    d.rounded_rectangle(box, radius=r, fill=fill)
+    rnd = random.Random(int(x0 + y0))
+    for i in range(6):
+        yy = y0 + (i + .5) * (y1 - y0) / 6
+        d.line((x0 - rnd.randint(6, 26), yy, x0 + r, yy), fill=fill, width=int((y1 - y0) / 7))
+        d.line((x1 - r, yy, x1 + rnd.randint(6, 26), yy), fill=fill, width=int((y1 - y0) / 7))
+
+
+# ---------------------------------------------------------------- posts
+W, H = 1080, 1350
+SAFE = 64  # the 3:4 profile grid trims ~34 px per side; stay well inside
+
+
+def post_slide(spec, slide, index, total):
+    img = paper(W, H).copy()
+    d = ImageDraw.Draw(img)
+    put_logo(img, W / 2, 40, 360)
+    kind = slide.get('type', 'card')
+    cast = slide.get('cast', spec.get('cast'))
+    pair = slide.get('pair', spec.get('pair'))
+    ok = True
+    if kind == 'macro':
+        card(img, crop(cast, 'close'), (215, 395, 865, 1045), radius=60)
+        ok &= text_block(d, [clean(slide.get('top', '')).upper()], 'head', (SAFE, 160, W - SAFE, 350), INK, 76, 40, spacing=1.08)
+        ok &= text_block(d, [clean(slide.get('bottom', '')).upper()], 'head', (SAFE, 1095, W - SAFE, 1290), INK, 76, 40, spacing=1.08)
+    elif kind == 'chat':
+        ok &= chat(img, d, slide)
+    else:
+        portrait = slide.get('portrait', 'close')
+        text_bottom = 790 if portrait != 'none' else 1220
+        y = 170
+        if slide.get('title'):
+            bottom, fits = banner(d, clean(slide['title']), 'head', W - 2 * SAFE - 20, 170, 64, 38, W / 2, y, pad=24)
+            y = bottom + 36
+            ok &= fits
+        lines = [clean(x) for x in slide.get('lines', [])]
+        align = slide.get('align', 'm')
+        box = (SAFE + 26, y, W - SAFE - 26, text_bottom)
+        ok &= text_block(d, lines, 'hand', box, INK, 84, 40, align=align, gap=0.45)
+        if portrait == 'crew':
+            card(img, crop('crew'), (300, 830, 780, 1310), circle=True)
+        elif portrait == 'close':
+            card(img, crop(cast, 'close'), (330, 855, 750, 1275), circle=True)
+        elif portrait == 'wide':
+            card(img, crop(cast, 'wide'), (120, 870, 960, 1275), radius=40)
+        elif portrait == 'pair' and pair:
+            card(img, crop(pair[0], 'close'), (170, 880, 520, 1230), circle=True)
+            card(img, crop(pair[1], 'close'), (560, 880, 910, 1230), circle=True)
+    if total > 1:
+        draw_line(d, W - SAFE - 4, H - 64, f'{index} / {total}', 'bold', 34, INK, 'r')
+    return img, ok
+
+
+def chat(img, d, slide):
+    msgs = slide.get('chat', [])
+    header = clean(slide.get('header', 'the zoo (6)'))
+    d.rounded_rectangle((SAFE, 150, W - SAFE, 240), radius=28, fill=INK)
+    draw_line(d, W / 2, 150 + (90 - cap('bold') * 50) / 2, header, 'bold', 50, PAPER, 'm')
+    for size in range(64, 28, -2):
+        av = round(size * 1.6)
+        name_h = round(size * 0.6)
+        y, layout = 272, []
+        for who, text in msgs:
+            lines = wrap(clean(text), 'hand', size, W - 2 * SAFE - av - 90)
+            bh = visual('hand', size, len(lines), 1.12) + 30
+            layout.append((who, lines, y, bh))
+            y += max(name_h + 10 + bh, av) + 22
+        if y < H - 80:
+            break
+    for who, lines, y, bh in layout:
+        card(img, crop(who, 'close'), (SAFE + 10, y + 6, SAFE + 10 + av - 20, y + av - 14), circle=True)
+        bx = SAFE + av + 16
+        draw_line(d, bx + 6, y, who, 'bold', name_h, OLIVE)
+        by = y + name_h + 10
+        bw = max(width(l, 'hand', size) for l in lines) + 44
+        d.rounded_rectangle((bx, by, bx + bw, by + bh), radius=26, fill=HONEY_LIGHT, outline=INK, width=3)
+        for i, line in enumerate(lines):
+            draw_line(d, bx + 22, by + 15 + i * size * 1.12, line, 'hand', size, INK)
+    return y < H - 80
+
+
+def render_post(spec, out_dir, stem):
+    slides = spec['slides']
+    files, problems = [], []
+    for i, s in enumerate(slides, 1):
+        img, ok = post_slide(spec, s, i, len(slides))
+        f = out_dir / f'{stem}_{i:02}.png'
+        img.save(f, optimize=True)
+        files.append(f)
+        if not ok:
+            problems.append(f'slide {i}: text did not fit at the minimum size; shorten it')
+    return files, problems
+
+
+# ---------------------------------------------------------------- reels
+RW, RH, FPS = 1080, 1920, 30
+
+
+def ease_out_back(t):
+    c1, c3 = 1.70158, 2.70158
+    return 1 + c3 * (t - 1) ** 3 + c1 * (t - 1) ** 2
+
+
+def reel_frame(spec, beat, t, show_hook):
+    """t is seconds since the beat started."""
+    dur = beat['end'] - beat['start']
+    p = min(1.0, t / dur) if dur else 1.0
+    bg = beat.get('bg', 'cream')
+    if bg == 'black':
+        img = Image.new('RGB', (RW, RH), BLACK)
+    elif bg == 'night':
+        img = paper(RW, RH, NIGHT).copy()
+    else:
+        img = paper(RW, RH).copy()
+    d = ImageDraw.Draw(img)
+    put_logo(img, RW / 2, 150, 330, pill=True)
+    light = bg in ('night', 'black')
+    ok = True
+
+    if beat.get('card'):
+        fill = PAPER if light else INK
+        ok &= text_block(d, [clean(x) for x in str(beat['card']).split('\n')], 'head', (90, 420, RW - 90, 1380), fill, 120, 50)
+        return img, ok
+
+    y = 300
+    if show_hook and spec.get('hook'):
+        bottom, fits = banner(d, clean(spec['hook']), 'head', RW - 140, 200, 66, 40, RW / 2, y, pad=26)
+        ok &= fits
+        y = bottom + 60
+    else:
+        y = 360
+
+    cast = beat.get('cast')
+    shot = beat.get('shot', 'medium')
+    motion = beat.get('motion', 'push')
+    zoom = {'push': 1.0 + 0.07 * p, 'pull': 1.07 - 0.07 * p}.get(motion, 1.0)
+    dx = dy = 0
+    if motion == 'shake' and t < 0.35:
+        dx, dy = random.Random(int(t * 100)).randint(-10, 10), random.Random(int(t * 100) + 1).randint(-8, 8)
+    pop = 0.7 + 0.3 * ease_out_back(min(1.0, t / 0.22)) if motion == 'pop' else 1.0
+    dim = 0.55 if bg == 'night' else 1.0
+    if cast and bg != 'black':
+        names = cast if isinstance(cast, list) else [cast]
+        top = max(y, 400)
+        # Leave room for text: the more text this beat carries, the smaller the art.
+        load_ = bool(beat.get('board')) + bool(beat.get('line')) + bool(show_hook and spec.get('hook'))
+        load_ += len(clean(beat.get('board', '')) + clean(beat.get('line', ''))) > 70
+        close_s = {0: 760, 1: 700, 2: 560, 3: 470}.get(load_, 420)
+        wide_w = {0: 980, 1: 980, 2: 860, 3: 740}.get(load_, 680)
+        if len(names) == 1 and shot == 'close':
+            s = close_s * pop
+            box = (RW / 2 - s / 2 + dx, top + (close_s - s) / 2 + dy, RW / 2 + s / 2 + dx, top + (close_s + s) / 2 + dy)
+            card(img, crop(names[0], 'close'), box, radius=60, zoom=zoom, dim=dim)
+            bottom = top + close_s
+        elif len(names) == 1:
+            bw = wide_w * pop
+            bh = bw * 0.53
+            box = (RW / 2 - bw / 2 + dx, top + dy, RW / 2 + bw / 2 + dx, top + bh + dy)
+            card(img, crop(names[0], 'wide'), box, radius=46, zoom=zoom, dim=dim)
+            bottom = top + wide_w * 0.53
+        else:
+            n = min(len(names), 3)
+            s = min((950 - (n - 1) * 80) / n, close_s)
+            x0 = (RW - (n * s + (n - 1) * 80)) / 2
+            for i, name in enumerate(names[:3]):
+                x = x0 + i * (s + 80)
+                card(img, crop(name, 'close'), (x + dx, top + dy, x + s + dx, top + s + dy), radius=40, zoom=zoom, dim=dim)
+            bottom = top + s
+        if beat.get('label'):
+            lab = clean(beat['label'])
+            lw = width(lab, 'bold', 46) + 50
+            d.rounded_rectangle((RW - 90 - lw, top - 30, RW - 90, top + 46), radius=38, fill=INK)
+            draw_line(d, RW - 90 - lw / 2, top - 30 + (76 - cap('bold') * 46) / 2, lab, 'bold', 46, PAPER, 'm')
+        y = bottom + 60
+    else:
+        y = max(y, 560)
+
+    text_fill = PAPER if light else INK
+    if beat.get('board'):
+        h_avail = 1440 - y - (250 if beat.get('line') else 0)
+        size, lines, h, fits = fit([clean(beat['board'])], 'hand', RW - 240, max(120, h_avail - 40), 86, 44)
+        box_h = h + 56
+        d.rounded_rectangle((100, y, RW - 100, y + box_h), radius=30, fill=HONEY_LIGHT if not light else NIGHT, outline=HONEY, width=5)
+        lines_at(d, lines[0], 'hand', size, RW / 2, y + 28, text_fill)
+        y += box_h + 36
+        ok &= fits
+    if beat.get('line'):
+        speaker = clean(beat.get('speaker', '') or '')
+        if speaker:
+            sw = width(speaker, 'bold', 46) + 52
+            d.rounded_rectangle((RW / 2 - sw / 2, y, RW / 2 + sw / 2, y + 68), radius=34, fill=HONEY)
+            draw_line(d, RW / 2, y + (68 - cap('bold') * 46) / 2, speaker, 'bold', 46, INK, 'm')
+            y += 92
+        size, lines, h, fits = fit([clean(beat['line'])], 'bold', RW - 180, max(110, 1450 - y), 80, 44)
+        for i, line in enumerate(lines[0]):
+            draw_line(d, RW / 2, y + i * size * 1.18, line, 'bold', size, text_fill, 'm')
+        ok &= fits and y + h <= 1460
+    return img, ok
+
+
+def cover(spec):
+    img = paper(RW, RH).copy()
+    d = ImageDraw.Draw(img)
+    put_logo(img, RW / 2, 300, 380)
+    bottom, ok = banner(d, clean(spec.get('cover_text', spec.get('title', ''))), 'head', RW - 160, 340, 150, 60, RW / 2, 470, pad=40)
+    h = bottom - 470 - 50
+    cast = spec.get('cover_cast') or sorted({c for b in spec['beats'] for c in ([b['cast']] if isinstance(b.get('cast'), str) else b.get('cast') or [])}, key=CAST.index)
+    cast = cast[:3]
+    top = 470 + h + 110
+    if len(cast) == 1:
+        card(img, crop(cast[0], 'close'), (190, top, 890, top + 700), radius=60)
+    elif cast:
+        n = len(cast)
+        s = (960 - (n - 1) * 40) / n
+        for i, name in enumerate(cast):
+            x = 60 + i * (s + 40)
+            card(img, crop(name, 'close'), (x, top, x + s, top + s), radius=40)
+    return img, ok
+
+
+# ---------------------------------------------------------------- audio
+SR = 44100
+
+
+def synth(kind, dur=None):
+    """Tiny original sound effects. No samples, nothing licensed."""
+    out = []
+    if kind == 'pop':
+        n = int(SR * .09)
+        out = [math.sin(2 * math.pi * (400 + 900 * i / n) * i / SR) * (1 - i / n) ** 2 * .5 for i in range(n)]
+    elif kind == 'tick':
+        n = int(SR * .03)
+        out = [math.sin(2 * math.pi * 2200 * i / SR) * (1 - i / n) ** 3 * .35 for i in range(n)]
+    elif kind in ('chime', 'ding'):
+        n = int(SR * .9)
+        notes = (1318.5, 1975.5) if kind == 'chime' else (1568.0,)
+        out = [sum(math.sin(2 * math.pi * f * i / SR) for f in notes) / len(notes) * math.exp(-4.5 * i / SR) * .4 for i in range(n)]
+    elif kind == 'whoosh':
+        n, rnd, prev = int(SR * .45), random.Random(3), 0.0
+        for i in range(n):
+            a = .02 + .25 * (i / n)
+            prev = prev * (1 - a) + rnd.uniform(-1, 1) * a
+            out.append(prev * math.sin(math.pi * i / n) * .9)
+    elif kind == 'marker':
+        n, rnd = int(SR * .35), random.Random(5)
+        out = [rnd.uniform(-1, 1) * .18 * (1 if (i // 1800) % 2 == 0 else .3) * math.sin(math.pi * i / n) for i in range(n)]
+    elif kind == 'click':
+        n, rnd = int(SR * .04), random.Random(9)
+        out = [rnd.uniform(-1, 1) * .6 * (1 - i / n) ** 4 for i in range(n)]
+    elif kind == 'snore':
+        n, rnd, prev = int(SR * 1.6), random.Random(11), 0.0
+        for i in range(n):
+            prev = prev * .97 + rnd.uniform(-1, 1) * .03
+            out.append(prev * 4 * (.5 + .5 * math.sin(2 * math.pi * 38 * i / SR)) * math.sin(math.pi * i / n))
+    elif kind == 'thud':
+        n = int(SR * .25)
+        out = [math.sin(2 * math.pi * (110 - 60 * i / n) * i / SR) * (1 - i / n) ** 2 * .7 for i in range(n)]
+    elif kind == 'buzz':
+        n = int(SR * .5)
+        out = [(.3 if math.sin(2 * math.pi * 170 * i / SR) > 0 else -.3) * (1 if (i // 3300) % 2 == 0 else 0) for i in range(n)]
+    return out
+
+
+def mix_audio(spec, total, path):
+    n = int(total * SR)
+    buf = [0.0] * n
+    if spec.get('room_tone', True):
+        rnd, prev = random.Random(1), 0.0
+        for i in range(n):
+            prev = prev * .995 + rnd.uniform(-1, 1) * .005
+            buf[i] = prev * .6
+    cues = list(spec.get('sfx', []))
+    for b in spec['beats']:
+        if b.get('sfx') and b['sfx'] != 'none':
+            cues.append({'t': b['start'] + b.get('sfx_at', 0.0), 'sfx': b['sfx']})
+    for c in cues:
+        s = synth(c['sfx'])
+        start = int(c['t'] * SR)
+        for i, v in enumerate(s):
+            if 0 <= start + i < n:
+                buf[start + i] += v
+    pcm = array.array('h', (max(-32767, min(32767, int(v * 32767))) for v in buf))
+    with wave.open(str(path), 'wb') as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(pcm.tobytes())
+
+
+def ffmpeg_bin():
+    exe = shutil.which('ffmpeg')
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        raise SystemExit('ffmpeg not found. Install it or run: pip install imageio-ffmpeg')
+
+
+def validate_reel(spec):
+    beats = spec['beats']
+    for i, b in enumerate(beats):
+        if b['end'] <= b['start']:
+            raise ValueError(f'beat {i + 1}: end must be after start')
+        if i and abs(b['start'] - beats[i - 1]['end']) > 1e-6:
+            raise ValueError(f'beat {i + 1}: starts at {b["start"]} but the previous beat ends at {beats[i - 1]["end"]}')
+        for name in ([b['cast']] if isinstance(b.get('cast'), str) else b.get('cast') or []):
+            if name not in CAST + ['crew']:
+                raise ValueError(f'beat {i + 1}: unknown character {name!r}')
+    if beats[0]['start'] != 0:
+        raise ValueError('first beat must start at 0')
+
+
+def render_reel(spec, out_dir, stem):
+    validate_reel(spec)
+    beats = spec['beats']
+    total = beats[-1]['end']
+    hook_until = spec.get('hook_until', min(3.0, beats[0]['end']))
+    audio = out_dir / f'{stem}.wav'
+    mix_audio(spec, total, audio)
+    video = out_dir / f'{stem}.mp4'
+    cmd = [ffmpeg_bin(), '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{RW}x{RH}', '-r', str(FPS),
+           '-i', '-', '-i', str(audio), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
+           '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', str(video)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    problems, qc, cache, seen = [], [], {}, set()
+    for f in range(int(round(total * FPS))):
+        t = f / FPS
+        bi = next((i for i, b in enumerate(beats) if b['start'] <= t < b['end']), len(beats) - 1)
+        b = beats[bi]
+        local = t - b['start']
+        hook = t < hook_until
+        still = b.get('motion', 'push') in ('still', 'none') or b.get('card') or b.get('bg') == 'black'
+        key = (bi, hook)
+        if still and key in cache:
+            frame = cache[key]
+        else:
+            img, ok = reel_frame(spec, b, local, hook)
+            msg = f'beat {bi + 1}: text did not fit; shorten it or split the beat'
+            if not ok and msg not in problems:
+                problems.append(msg)
+            frame = img.tobytes()
+            if still:
+                cache[key] = frame
+        mid = b['start'] + (b['end'] - b['start']) / 2
+        if t >= mid and bi not in seen:
+            seen.add(bi)
+            qc.append(Image.frombytes('RGB', (RW, RH), frame).resize((270, 480)))
+        proc.stdin.write(frame)
+    proc.stdin.close()
+    if proc.wait():
+        raise SystemExit('ffmpeg failed')
+    audio.unlink()
+    cov, ok = cover(spec)
+    cov_file = out_dir / f'{stem}_cover.png'
+    cov.save(cov_file, optimize=True)
+    if not ok:
+        problems.append('cover text did not fit')
+    sheet = Image.new('RGB', (270 * min(len(qc), 6), 480 * math.ceil(len(qc) / 6)), PAPER)
+    for i, q in enumerate(qc):
+        sheet.paste(q, ((i % 6) * 270, (i // 6) * 480))
+    qc_file = out_dir / f'{stem}_qc.png'
+    sheet.save(qc_file)
+    return [video, cov_file], problems, qc_file
+
+
+def main(argv):
+    if len(argv) != 4 or argv[1] not in ('post', 'reel'):
+        raise SystemExit(__doc__)
+    kind, spec_path, out = argv[1], Path(argv[2]), Path(argv[3])
+    out.mkdir(parents=True, exist_ok=True)
+    spec = json.loads(spec_path.read_text(encoding='utf8'))
+    if kind == 'post':
+        files, problems = render_post(spec, out, spec_path.stem)
+    else:
+        files, problems, qc = render_reel(spec, out, spec_path.stem)
+        files.append(qc)
+    for f in files:
+        print('wrote', f)
+    for p in problems:
+        print('WARNING', p)
+    return 1 if problems else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))
