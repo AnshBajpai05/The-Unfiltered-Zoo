@@ -14,6 +14,10 @@ Download and extract the ZIP, then open **00_Start_Here.html** in your browser t
 | Produce a reel | [Production guides](05_Production_Guidelines/) · [Quality checklist](05_Production_Guidelines/Quality_Control_Checklist.md) |
 | Publish and review | [Published posts](08_Published_Content/) · [Performance tracker](07_Publishing_and_Analytics/Content_Performance_Tracker.xlsx) · [Experiments](09_Experimental_Content/) |
 
+## Browse ideas
+
+[Picture posts](06_Content_Bank/01_Picture_Posts/) · [Reels](06_Content_Bank/02_Reels/)
+
 ## Cast
 
 [Ginger](02_Characters/Ginger/) · [Pablo](02_Characters/Pablo/) · [Coco](02_Characters/Coco/) · [Rocky](02_Characters/Rocky/) · [Leo](02_Characters/Leo/) · [Frankie](02_Characters/Frankie/)
