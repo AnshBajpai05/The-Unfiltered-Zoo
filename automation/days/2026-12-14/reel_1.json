@@ -1,0 +1,78 @@
+{
+ "hook": "walking into the friend group 20 minutes late",
+ "hook_until": 2.4,
+ "cover_text": "you're late",
+ "cover_cast": [
+  "Leo",
+  "Frankie",
+  "Coco"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 2.0,
+   "cast": "Leo",
+   "shot": "medium",
+   "motion": "pop",
+   "line": "You're late. I've ordered for you.",
+   "speaker": "Leo",
+   "sfx": "pop"
+  },
+  {
+   "start": 2.0,
+   "end": 4.0,
+   "cast": "Frankie",
+   "shot": "close",
+   "motion": "shake",
+   "board": "holding a MISSING poster",
+   "line": "Oh good. I'd started on the poster.",
+   "speaker": "Frankie",
+   "sfx": "whoosh"
+  },
+  {
+   "start": 4.0,
+   "end": 5.7,
+   "cast": "Rocky",
+   "shot": "close",
+   "motion": "push",
+   "line": "Perfect. You're the getaway driver.",
+   "speaker": "Rocky",
+   "sfx": "tick"
+  },
+  {
+   "start": 5.7,
+   "end": 7.2,
+   "cast": "Ginger",
+   "shot": "close",
+   "motion": "still",
+   "board": "Ginger has acknowledged you.",
+   "sfx": "none"
+  },
+  {
+   "start": 7.2,
+   "end": 9.0,
+   "cast": "Pablo",
+   "shot": "close",
+   "motion": "push",
+   "line": "Are you late… or were we early?",
+   "speaker": "Pablo",
+   "sfx": "tick"
+  },
+  {
+   "start": 9.0,
+   "end": 12.0,
+   "cast": "Coco",
+   "shot": "medium",
+   "motion": "push",
+   "board": "Coco moves his pillow off the seat he saved for you.",
+   "sfx": "pop",
+   "sfx_at": 0.8
+  }
+ ],
+ "caption": "Leo ordered you the soup. You don't like the soup. You're having the soup.",
+ "send_to": "the friend who is always late",
+ "id": "R-20261213-02",
+ "title": "You're late",
+ "lead": "Ensemble",
+ "music": "playful"
+}

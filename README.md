@@ -10,13 +10,14 @@ Download and extract the ZIP, then open **00_Start_Here.html** in your browser t
 | --- | --- |
 | Check the brand | [Master instructions](00_Master_Instructions/Master_Instructions.md) · [Mandatory logo](01_Brand_Identity/Mandatory_Logo.jpeg) · [Visual style](01_Brand_Identity/Visual_Style_Guide.md) |
 | Write a scene | [Universe](03_Universe_and_Lore/Universe_Bible.md) · [Character dynamics](03_Universe_and_Lore/Character_Dynamics.md) |
-| Plan a post | [Playbook](04_Content_Strategy/The_Unfiltered_Zoo_Playbook.md) · [Ideas](06_Content_Bank/Content_Idea_Bank.md) · [Calendar](07_Publishing_and_Analytics/Content_Calendar.xlsx) |
+| Plan a post | [Playbook](04_Content_Strategy/The_Unfiltered_Zoo_Playbook.md) · [Viral reference notes](04_Content_Strategy/Viral_Reference_Notes.md) · [Ideas](06_Content_Bank/Content_Idea_Bank.md) · [Calendar](07_Publishing_and_Analytics/Content_Calendar.xlsx) |
+| Set up the profile | [Profile kit: name, bio, takeover bios, pins, highlights](01_Brand_Identity/Instagram_Bio.txt) |
 | Produce a reel | [Production guides](05_Production_Guidelines/) · [Quality checklist](05_Production_Guidelines/Quality_Control_Checklist.md) |
 | Publish and review | [Published posts](08_Published_Content/) · [Performance tracker](07_Publishing_and_Analytics/Content_Performance_Tracker.xlsx) · [Experiments](09_Experimental_Content/) |
 
 ## Browse ideas
 
-[Picture posts](06_Content_Bank/01_Picture_Posts/) · [Reels](06_Content_Bank/02_Reels/)
+[Picture posts](06_Content_Bank/01_Picture_Posts/) · [Reels](06_Content_Bank/02_Reels/) · [Trend remixes](06_Content_Bank/05_Trend_Remixes/)
 
 ## Cast
 

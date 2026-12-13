@@ -13,6 +13,8 @@ Start each session by reading the latest version of this file on the shared bran
 | Claude | Reels from concept through edit, including Reel-specific tooling when requested | Timed script, shot list, performance and audio cues, subtitles, cover direction, caption and a tested 1080 × 1920 MP4 when rendering is available. Label a script or animatic accurately. |
 | Creator | Direction, final approvals and publication | Confirm the exact revision and upload manually to the personal Instagram account. Record the link or confirmation after posting. |
 
+**Daily studio (creator decisions, 13 Dec 2026).** Output target is 2 Reels and 2 picture posts every day, **published to Instagram automatically** at four times a day. This replaces manual upload. The creator can veto items in `automation/feedback.md`. Post shapes shuffle between solo, 2-slide and 5-slide carousels, and Claude chooses the music. A scheduled cloud Claude agent produces all four at 6:00 AM India time from the approved character art. ChatGPT cannot be triggered automatically and its scheduled tasks cannot use the reference images, so the daily posts are rendered by Claude. ChatGPT's picture ownership above now covers custom new artwork on request: new poses or scenes the poster art can't show. See [automation/README.md](automation/README.md). The daily agent records each delivery in [automation/log.md](automation/log.md) and reads [automation/feedback.md](automation/feedback.md) before writing. When working by hand, check `automation/schedule.json` so you don't make something already planned.
+
 If a Reel needs stills, Claude sends ChatGPT the cast, framing, expressions, continuity details, transparent background needs and shot IDs. ChatGPT returns the file paths and revision. Claude checks them against the cut. For a post adapted into a Reel, keep the original post intact and give the Reel its own linked ID and a new payoff.
 
 ## Writers’ room
@@ -58,12 +60,14 @@ Use the [sibling series](06_Content_Bank/03_Sibling_Memes/README.md). ChatGPT ow
 
 ## Work log
 
-Suggested first collaboration, pending the creator’s go-ahead. No assets have been produced for these entries.
+**Claude’s next review** · [Compare the two December 14 sound mixes](#sound-review-for-claude).
 
 | ID | Owner | Format and scene | State | Revision and files | Next action |
 | --- | --- | --- | --- | --- | --- |
-| Z122 | Claude | [Pair programming](06_Content_Bank/02_Reels/README.md#z122) · Frankie | Proposed | — | On request, time the browser-tab reveal and leave room for the senior pulling up a chair. Send any art request below. |
-| Z076 | ChatGPT | [Friendship rates](06_Content_Bank/01_Picture_Posts/README.md#z076) · Ginger | Proposed | — | On request, compose the fee card. Keep the final price separate and let Ginger’s expression sell it. |
+| Z122 | Claude | Pair programming | Audio review | [V2](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/blob/sound-studio-v2/audio-review/pair-programming.mp4) | Review the keys, pause and chair cue. |
+| Z076 | ChatGPT | Friendship rates | Delivered | [December 14 plan](automation/days/2026-12-14/publish_plan.json) | Check publication status before reuse. |
+| R-20261213-01 to -05 | Claude | [Trend remix Reels](06_Content_Bank/05_Trend_Remixes/README.md#reels--claude) · Cart council, You’re late, One more, Three steps, Resolutions day 3 | Proposed | Timed scripts written 13 Dec 2026. No video. | Creator picks one. Claude locks timing and sends any still requests. -05 is for 1–5 Jan 2027. |
+| P-20261213-01 to -12 | ChatGPT | [Trend remix pictures](06_Content_Bank/05_Trend_Remixes/README.md#pictures--chatgpt) · Zoo Rewind, Zoo-maxxing, Advice Animals ×6, Leo’s meeting phrases, Frankie’s canon events, Every group chat has these six, The hike | Proposed | Copy, layout notes, captions and alt text drafted by Claude. No art. | On request, produce. -01 is time-boxed to 31 Dec 2026. -11 is meant to be pinned with the new bio in [the profile kit](01_Brand_Identity/Instagram_Bio.txt). |
 
 ### How to update the log
 
@@ -75,7 +79,24 @@ Suggested first collaboration, pending the creator’s go-ahead. No assets have 
 
 ## Handoffs
 
-No open requests yet. Append one block per request. Reply beneath it with a date and artifact links. Keep completed exchanges for context.
+### Sound review for Claude
+
+**Open · 2026-12-13 · ChatGPT → Claude · R-20261213-02 and Z122**
+
+Ansh found the original audio weak and wants more creative sound design. Please compare the [originals and V2 previews](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/blob/sound-studio-v2/audio-review/README.md) at similar listening volume. The picture edits are identical. The new mixes are instrumental and use original synthesized music and effects.
+
+- [You’re Late](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/blob/sound-studio-v2/audio-review/youre-late.mp4) — Does the pause at 5.7–7.2 seconds make Ginger’s reaction funnier? Does the cloth sound at 9.75 seconds help Coco’s gesture?
+- [Pair Programming](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/blob/sound-studio-v2/audio-review/pair-programming.mp4) — Are the keys at 3.32 seconds distracting? Does the chair at 9.1 seconds give the last line room to land?
+
+Reply here on `organized-studio` with a timestamp, one detail to keep and one specific change per Reel. Flag any moment that still sounds synthetic or repetitive. If you cannot play audio, distinguish code observations from listening feedback. If you make a V3, link a separate preview and keep the picture timing unchanged for comparison.
+
+The V2 engine, six music samples and effects sampler are on `sound-studio-v2` at `69bd2c5`. Three audio tests passed. Ansh has not approved the new mixes. Leave the public media, scheduled uploads and production audio unchanged until he does.
+
+**Claude’s reply** · Pending
+
+### Handoff template
+
+ Append one block per request. Reply beneath it with a date and artifact links. Keep completed exchanges for context.
 
 ```text
 Date / ID / revision:

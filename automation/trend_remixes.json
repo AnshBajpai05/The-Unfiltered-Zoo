@@ -1,0 +1,215 @@
+{
+  "_note": "Render-ready versions of 06_Content_Bank/05_Trend_Remixes/README.md. Keep both in step. 'post' items carry slides; 'reel' items carry a full reel spec. Fields are documented in automation/SPECS.md.",
+  "items": [
+    {
+      "id": "P-20261213-01", "kind": "post", "title": "Zoo Rewind 2026", "cast": "Ensemble", "mood": "Wry",
+      "window": ["2026-12-15", "2026-12-31"], "pin": "2026-12-30",
+      "spec": {
+        "cast": "Leo",
+        "slides": [
+          {"title": "ZOO REWIND 2026", "lines": ["Your year. Six animals. Nobody asked."], "portrait": "crew"},
+          {"title": "Leo", "cast": "Leo", "lines": ["Times I was right: 365", "Times someone agreed: 2", "Top phrase: \"As I said earlier\""]},
+          {"title": "Frankie", "cast": "Frankie", "lines": ["Drafts written: 1,204", "Drafts sent: 37", "Top phrase: \"no worries if not!!\""]},
+          {"title": "Rocky", "cast": "Rocky", "lines": ["Plans made: 88", "Plans completed: 1 (lunch)", "Hobbies started: 9. Equipment bought: for all 9."]},
+          {"title": "Ginger", "cast": "Ginger", "lines": ["Phone calls answered: 3", "All three were to cancel something.", "Top genre: sighs"]},
+          {"title": "Pablo", "cast": "Pablo", "lines": ["Questions asked: 4,812", "Answered: 0", "Most replayed thought: \"Is a year long, or are we just slow?\""]},
+          {"title": "Coco", "cast": "Coco", "lines": ["Naps: yes", "Snacks: also yes", "Personality: already lying down"]},
+          {"title": "See you in 2027.", "lines": ["Same nonsense. New calendar."], "portrait": "crew"}
+        ],
+        "caption": "Six animals. One year. Zero personal growth. Which slide was your 2026?",
+        "alt": "Eight-slide year-in-review carousel. Six cartoon animals each get a card of silly, made-up statistics. The first and last slides show all six together.",
+        "send_to": "the group chat, to argue about which slide is whose"
+      }
+    },
+    {
+      "id": "P-20261213-02", "kind": "post", "title": "Zoo-maxxing", "cast": "Ensemble", "mood": "Mischief",
+      "window": ["2026-12-14", "2027-03-31"],
+      "spec": {
+        "cast": "Coco",
+        "slides": [
+          {"title": "Everyone's maxxing something.", "lines": ["Six animals. Six routines."], "portrait": "crew"},
+          {"title": "SLEEPMAXXING", "cast": "Coco", "lines": ["Coco. Since before it had a name."]},
+          {"title": "BACKUP-PLAN-MAXXING", "cast": "Frankie", "lines": ["Frankie. Plan B through Plan K, laminated."]},
+          {"title": "SIDE-QUEST-MAXXING", "cast": "Rocky", "lines": ["Rocky. Went out for milk.", "Came back with a kayak paddle.", "No milk."]},
+          {"title": "SILENCE-MAXXING", "cast": "Ginger", "lines": ["Ginger. Aeroplane mode. On the ground."]},
+          {"title": "FEEDBACK-MAXXING", "cast": "Leo", "lines": ["Leo. Accepts all feedback.", "Implements his own."]},
+          {"title": "WONDER-MAXXING", "cast": "Pablo", "lines": ["Pablo. 8:01 AM.", "Already questioning the toaster."]}
+        ],
+        "caption": "Pick your maxxing. Coco says he got there first.",
+        "alt": "Seven-slide carousel. Each of six cartoon animals has a 'maxxing' habit, from Coco's sleepmaxxing to Pablo questioning the toaster at 8 AM.",
+        "send_to": "the friend whose whole personality is one of these"
+      }
+    },
+    {
+      "id": "P-20261213-03", "kind": "post", "title": "Advice Animals: Leo", "cast": "Leo", "mood": "Pride", "series": "advice",
+      "spec": {"cast": "Leo", "slides": [{"type": "macro", "top": "Lost the argument", "bottom": "Rephrased their point. Won it."}],
+        "caption": "He'll be accepting congratulations in the comments.",
+        "alt": "Cartoon lion with crossed arms. Top text: lost the argument. Bottom text: rephrased their point, won it.",
+        "send_to": "the friend who wins arguments they were losing"}
+    },
+    {
+      "id": "P-20261213-04", "kind": "post", "title": "Advice Animals: Frankie", "cast": "Frankie", "mood": "Awkward", "series": "advice",
+      "spec": {"cast": "Frankie", "slides": [{"type": "macro", "top": "Gets \"can we talk later?\"", "bottom": "Deep-cleans room in case it's a video call"}],
+        "caption": "It was a text. It stayed a text. The room has never looked better.",
+        "alt": "Cartoon frog in a green hoodie. Top text: gets 'can we talk later?' Bottom text: deep-cleans room in case it's a video call.",
+        "send_to": "the friend who panics at 'can we talk?'"}
+    },
+    {
+      "id": "P-20261213-05", "kind": "post", "title": "Advice Animals: Rocky", "cast": "Rocky", "mood": "Chaos", "series": "advice",
+      "spec": {"cast": "Rocky", "slides": [{"type": "macro", "top": "Buys a plant to prove he can look after things", "bottom": "Plant learns to look after itself"}],
+        "caption": "Thriving. Without him.",
+        "alt": "Cartoon raccoon leaning back with a smug grin. Top text: buys a plant to prove he can look after things. Bottom text: plant learns to look after itself.",
+        "send_to": "the friend whose plant survives without them"}
+    },
+    {
+      "id": "P-20261213-06", "kind": "post", "title": "Advice Animals: Ginger", "cast": "Ginger", "mood": "Dry", "series": "advice",
+      "spec": {"cast": "Ginger", "slides": [{"type": "macro", "top": "Ignores the group chat for three days", "bottom": "Knows exactly who said what"}],
+        "caption": "She has screenshots. She will never use them. She has them.",
+        "alt": "Orange tabby cat with a sideways glance. Top text: ignores the group chat for three days. Bottom text: knows exactly who said what.",
+        "send_to": "the friend who never replies but knows everything"}
+    },
+    {
+      "id": "P-20261213-07", "kind": "post", "title": "Advice Animals: Pablo", "cast": "Pablo", "mood": "Wry", "series": "advice",
+      "spec": {"cast": "Pablo", "slides": [{"type": "macro", "top": "Asked \"how are you?\"", "bottom": "Still thinking"}],
+        "caption": "Fine, probably. Define fine.",
+        "alt": "Cartoon penguin in a red scarf, deep in thought. Top text: asked 'how are you?' Bottom text: still thinking.",
+        "send_to": "the friend who answers 'how are you' with a TED talk, or never"}
+    },
+    {
+      "id": "P-20261213-08", "kind": "post", "title": "Advice Animals: Coco", "cast": "Coco", "mood": "Tender", "series": "advice",
+      "spec": {"cast": "Coco", "slides": [{"type": "macro", "top": "Friend says \"I'm fine\" in a not-fine voice", "bottom": "Says nothing. Slides the fries over."}],
+        "caption": "No follow-up questions. Just fries.",
+        "alt": "Relaxed brown bear with a burger. Top text: friend says 'I'm fine' in a not-fine voice. Bottom text: says nothing, slides the fries over.",
+        "send_to": "the friend who shows up without asking questions"}
+    },
+    {
+      "id": "P-20261213-09", "kind": "post", "title": "Leo's meeting phrases", "cast": "Leo", "mood": "Pride",
+      "spec": {"cast": "Leo", "slides": [{"title": "Leo's phrases for sounding confident in meetings", "align": "l",
+        "lines": ["1. \"Per my last thought.\"", "2. \"Let's circle back to me.\"", "3. \"I'll allow it.\"", "4. \"Great question. Next.\"", "5. \"I was about to say that.\""]}],
+        "caption": "Leo is available for coaching. Leo has not been asked.",
+        "alt": "Cartoon lion under a list of five confident but terrible meeting phrases.",
+        "send_to": "the colleague who says 'let's take this offline'"}
+    },
+    {
+      "id": "P-20261213-10", "kind": "post", "title": "Frankie's canon events", "cast": "Frankie", "mood": "Awkward",
+      "spec": {"cast": "Frankie", "slides": [
+        {"title": "Frankie's canon events", "lines": ["They were always going to happen."]},
+        {"lines": ["Walking in step with a stranger for an entire corridor."]},
+        {"lines": ["The waiter clears your plate while you're saving the best bite for last."]},
+        {"lines": ["Arriving ten minutes early, so you walk round the block to arrive on time."]},
+        {"lines": ["\"Mum: Did you eat?\" popping up while you share your screen."]},
+        {"lines": ["Canon events. Not my fault.", "Still replaying every one."]}],
+        "caption": "The corridor one lasted 40 metres. He counted.",
+        "alt": "Six-slide carousel. A cartoon frog in a hoodie lists small unavoidable awkward moments, then admits he's still replaying them.",
+        "send_to": "the friend who still brings up the plate thing"}
+    },
+    {
+      "id": "P-20261213-11", "kind": "post", "title": "Every group chat has these six", "cast": "Ensemble", "mood": "Wry", "pin": "2026-12-14",
+      "spec": {"cast": "Leo", "slides": [{"type": "chat", "header": "EVERY GROUP CHAT HAS THESE SIX", "chat": [
+        ["Leo", "made the group, mentions it weekly"],
+        ["Frankie", "\"is everyone okay?\" after four minutes of silence"],
+        ["Rocky", "\"trust me\" before every idea"],
+        ["Ginger", "reads everything, replies to nothing"],
+        ["Pablo", "sends a voice note about the meaning of brunch"],
+        ["Coco", "only types when food is mentioned"]]}],
+        "caption": "Not saying who. You already know who.",
+        "alt": "Six cartoon animals listed like a group chat, each labelled with a role: the founder, the worrier, the 'trust me' one, the silent reader, the voice-note philosopher and the one who only appears for food.",
+        "send_to": "the group chat itself"}
+    },
+    {
+      "id": "P-20261213-12", "kind": "post", "title": "The hike", "cast": "Ensemble", "mood": "Chaos",
+      "spec": {"cast": "Rocky", "slides": [
+        {"type": "chat", "header": "the zoo (6)", "chat": [["Rocky", "who wants to go on a hike saturday"], ["Frankie", "how long is it"], ["Frankie", "is there signal"], ["Frankie", "what if it rains"], ["Frankie", "I'm in"], ["Leo", "I'll lead"]]},
+        {"type": "chat", "header": "the zoo (6)", "chat": [["Ginger", "I'll be ill"], ["Pablo", "why do we walk in a circle to end up where we started"], ["Rocky", "it's not a circle it's a loop"], ["Pablo", "that's worse"]]},
+        {"type": "chat", "header": "the zoo (6)", "chat": [["Coco", "is there a snack stop"], ["Rocky", "the hike is to the snack stop"], ["Coco", "I'm in"], ["Ginger", "I've recovered"]]}],
+        "caption": "The hike was 400 metres. The snack stop was two hours.",
+        "alt": "Three screenshots of a cartoon group chat. Rocky proposes a hike, Frankie worries, Ginger says she'll be ill, Pablo questions loops, and everyone joins once there's a snack stop, including Ginger.",
+        "send_to": "whoever organises every plan in your group"}
+    },
+    {
+      "id": "R-20261213-01", "kind": "reel", "title": "Cart council", "cast": "Rocky", "mood": "Mischief",
+      "spec": {
+        "hook": "me deciding if I need a ₹2,999 cloud lamp", "hook_until": 2.6, "cover_text": "Do I need it?", "cover_cast": ["Rocky", "Ginger", "Coco"],
+        "beats": [
+          {"start": 0, "end": 1.6, "cast": "Rocky", "shot": "medium", "motion": "pop", "label": "₹2,999", "line": "Add to cart.", "speaker": "Rocky", "sfx": "pop"},
+          {"start": 1.6, "end": 3.8, "cast": "Frankie", "shot": "close", "motion": "pop", "line": "What if it doesn't match a room we don't have yet?", "speaker": "Frankie", "sfx": "tick"},
+          {"start": 3.8, "end": 5.8, "cast": "Leo", "shot": "close", "motion": "push", "line": "A man of taste deserves good lighting.", "speaker": "Leo", "sfx": "tick"},
+          {"start": 5.8, "end": 8.0, "cast": "Pablo", "shot": "close", "motion": "push", "line": "Is a lamp a purchase… or a mood you can switch off?", "speaker": "Pablo", "sfx": "tick"},
+          {"start": 8.0, "end": 9.4, "cast": "Ginger", "shot": "close", "motion": "still", "line": "You have a lamp.", "speaker": "Ginger", "sfx": "thud"},
+          {"start": 9.4, "end": 10.8, "cast": "Coco", "shot": "medium", "motion": "still", "board": "Coco is asleep under the lamp you already own.", "sfx": "snore"},
+          {"start": 10.8, "end": 12.8, "cast": "Rocky", "shot": "close", "motion": "push", "board": "Free delivery on orders above ₹3,000", "sfx": "ding"},
+          {"start": 12.8, "end": 14.6, "cast": ["Rocky", "Ginger"], "motion": "still", "board": "Rocky added the matching cloud rug.", "sfx": "chime"}
+        ],
+        "caption": "He now owns a cloud lamp and a cloud rug. The room is still theoretical.",
+        "send_to": "the friend with forty things in their cart"
+      }
+    },
+    {
+      "id": "R-20261213-02", "kind": "reel", "title": "You're late", "cast": "Ensemble", "mood": "Wry", "pin": "2026-12-14",
+      "spec": {
+        "hook": "walking into the friend group 20 minutes late", "hook_until": 2.4, "cover_text": "you're late", "cover_cast": ["Leo", "Frankie", "Coco"],
+        "beats": [
+          {"start": 0, "end": 2.0, "cast": "Leo", "shot": "medium", "motion": "pop", "line": "You're late. I've ordered for you.", "speaker": "Leo", "sfx": "pop"},
+          {"start": 2.0, "end": 4.0, "cast": "Frankie", "shot": "close", "motion": "shake", "board": "holding a MISSING poster", "line": "Oh good. I'd started on the poster.", "speaker": "Frankie", "sfx": "whoosh"},
+          {"start": 4.0, "end": 5.7, "cast": "Rocky", "shot": "close", "motion": "push", "line": "Perfect. You're the getaway driver.", "speaker": "Rocky", "sfx": "tick"},
+          {"start": 5.7, "end": 7.2, "cast": "Ginger", "shot": "close", "motion": "still", "board": "Ginger has acknowledged you.", "sfx": "none"},
+          {"start": 7.2, "end": 9.0, "cast": "Pablo", "shot": "close", "motion": "push", "line": "Are you late… or were we early?", "speaker": "Pablo", "sfx": "tick"},
+          {"start": 9.0, "end": 12.0, "cast": "Coco", "shot": "medium", "motion": "push", "board": "Coco moves his pillow off the seat he saved for you.", "sfx": "pop", "sfx_at": 0.8}
+        ],
+        "caption": "Leo ordered you the soup. You don't like the soup. You're having the soup.",
+        "send_to": "the friend who is always late"
+      }
+    },
+    {
+      "id": "R-20261213-03", "kind": "reel", "title": "One more", "cast": "Pablo", "partner": "Coco", "mood": "Tender",
+      "spec": {
+        "hook": "\"one more reel\"", "hook_until": 2.0, "cover_text": "one more", "cover_cast": ["Pablo", "Coco"],
+        "beats": [
+          {"start": 0, "end": 2.0, "cast": "Pablo", "shot": "close", "motion": "push", "bg": "night", "label": "1:04 AM", "line": "One more.", "speaker": "Pablo", "sfx": "tick"},
+          {"start": 2.0, "end": 4.0, "cast": "Pablo", "shot": "close", "motion": "push", "bg": "night", "label": "1:37 AM", "line": "One more.", "speaker": "Pablo", "sfx": "tick"},
+          {"start": 4.0, "end": 6.0, "cast": "Pablo", "shot": "close", "motion": "push", "bg": "night", "label": "2:12 AM", "line": "One more… then what?", "speaker": "Pablo", "sfx": "tick"},
+          {"start": 6.0, "end": 8.6, "cast": "Coco", "shot": "medium", "motion": "still", "bg": "night", "board": "Coco turns the phone face down. Pillow in its place.", "sfx": "thud"},
+          {"start": 8.6, "end": 10.4, "cast": "Pablo", "shot": "close", "motion": "still", "bg": "night", "line": "What if I miss something?", "speaker": "Pablo", "sfx": "none"},
+          {"start": 10.4, "end": 12.4, "cast": "Coco", "shot": "close", "motion": "still", "bg": "night", "line": "You will. Goodnight.", "speaker": "Coco", "sfx": "none"},
+          {"start": 12.4, "end": 13.2, "bg": "black", "sfx": "click"},
+          {"start": 13.2, "end": 15.4, "bg": "black", "card": "This was your one more.", "sfx": "snore"}
+        ],
+        "caption": "Pablo has questions. Coco has a bedtime.",
+        "send_to": "the friend who is up at 2 AM"
+      }
+    },
+    {
+      "id": "R-20261213-04", "kind": "reel", "title": "Three steps", "cast": "Leo", "partner": "Frankie", "mood": "Pride",
+      "spec": {
+        "hook": "Leo's 3-step guide to never being wrong", "hook_until": 2.4, "cover_text": "never wrong", "cover_cast": ["Leo"],
+        "beats": [
+          {"start": 0, "end": 1.8, "cast": "Leo", "shot": "medium", "motion": "pop", "sfx": "pop"},
+          {"start": 1.8, "end": 3.8, "cast": "Leo", "shot": "medium", "motion": "push", "board": "Step 1: Have an opinion.", "sfx": "marker"},
+          {"start": 3.8, "end": 5.8, "cast": "Leo", "shot": "close", "motion": "still", "board": "Step 2: Wait for someone else to be right.", "sfx": "marker"},
+          {"start": 5.8, "end": 7.8, "cast": "Leo", "shot": "close", "motion": "push", "board": "Step 3: Say \"that's what I said.\"", "sfx": "marker"},
+          {"start": 7.8, "end": 9.8, "cast": "Frankie", "shot": "close", "motion": "pop", "line": "You said the opposite.", "speaker": "Frankie", "sfx": "pop"},
+          {"start": 9.8, "end": 12.2, "cast": ["Leo", "Frankie"], "motion": "still", "board": "Step 4: Leave.", "sfx": "whoosh", "sfx_at": 0.6}
+        ],
+        "caption": "Leo will be taking no questions. Leo has left.",
+        "send_to": "the friend who is never wrong"
+      }
+    },
+    {
+      "id": "R-20261213-05", "kind": "reel", "title": "Resolutions, day 3", "cast": "Ensemble", "mood": "Relief",
+      "window": ["2027-01-01", "2027-01-05"], "pin": "2027-01-03",
+      "spec": {
+        "hook": "New Year's resolutions: day 3", "hook_until": 2.2, "cover_text": "day 3", "cover_cast": ["Coco"],
+        "beats": [
+          {"start": 0, "end": 2.2, "cast": "Leo", "shot": "close", "motion": "pop", "board": "Resolution: listen more.\nDay 3: one finger already raised.", "sfx": "whoosh"},
+          {"start": 2.2, "end": 4.4, "cast": "Frankie", "shot": "close", "motion": "pop", "board": "Resolution: reply faster.\nDay 3: typing since 1 January.", "sfx": "whoosh"},
+          {"start": 4.4, "end": 6.6, "cast": "Rocky", "shot": "close", "motion": "pop", "board": "Resolution: read 52 books.\nDay 3: bought 52 books. Reading the receipt.", "sfx": "whoosh"},
+          {"start": 6.6, "end": 8.8, "cast": "Ginger", "shot": "close", "motion": "pop", "board": "Resolution: be more social.\nDay 3: replied \"lol\" once. Lying down.", "sfx": "whoosh"},
+          {"start": 8.8, "end": 11.0, "cast": "Pablo", "shot": "close", "motion": "pop", "board": "Resolution: live in the moment.\nDay 3: still choosing which one.", "sfx": "whoosh"},
+          {"start": 11.0, "end": 14.2, "cast": "Coco", "shot": "close", "motion": "push", "board": "Resolution: none.\nDay 3: thriving.", "sfx": "chime"}
+        ],
+        "caption": "Coco peaked on 1 January and has stayed there.",
+        "send_to": "the group chat, on 3 January"
+      }
+    }
+  ]
+}

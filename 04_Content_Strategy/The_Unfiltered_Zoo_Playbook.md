@@ -95,7 +95,7 @@ Keep the six supplied character reference images, group profile picture and crew
 - [ ] Prepare at least seven original posts before beginning the regular schedule.
 - [ ] Check privacy settings and avoid publishing personal details, school, location or routines.
 
-**Suggested bio:**
+**Suggested bio:** superseded by the [profile kit](../01_Brand_Identity/Instagram_Bio.txt), which has the name field, three bio options, weekly character takeover bios, pinned posts and highlights. The original launch draft, kept for reference:
 
 > Six animals. One shared brain cell. 🐾
 > Unfiltered commentary on human nonsense.
@@ -125,8 +125,8 @@ The original strategy offered both two posts daily and seven feed posts plus sev
 
 | Format | Starter target | Optional stretch |
 |---|---|---|
-| Total feed publications, including Reels | 4–7/week | Up to 2/day only if enjoyable |
-| Reels, included in total | 1–2/week | 3–4/week |
+| Total feed publications, including Reels | 4/day (creator decision, 13 Dec 2026) | Fewer whenever posting stops being fun |
+| Reels, included in total | 2/day, made automatically by the [daily studio](../automation/README.md) | — |
 | Stories | 0–3 on active days | 3–5 when worthwhile |
 | Review | 15 minutes weekly | Monthly deeper review |
 

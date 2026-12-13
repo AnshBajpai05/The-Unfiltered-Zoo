@@ -1,0 +1,45 @@
+{
+ "hook": "senior dev finds your 19 tabs of self-doubt",
+ "cover_text": "19 tabs",
+ "cover_cast": [
+  "Frankie"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 3.2,
+   "cast": "Frankie",
+   "shot": "medium",
+   "motion": "pop",
+   "sfx": "pop",
+   "line": "Show me what you tried.",
+   "speaker": "Senior"
+  },
+  {
+   "start": 3.2,
+   "end": 9.1,
+   "cast": "Frankie",
+   "shot": "close",
+   "motion": "push",
+   "sfx": "tick",
+   "board": "Frankie scrolls past 19 tabs. The last: “am I smart enough to code.”"
+  },
+  {
+   "start": 9.1,
+   "end": 14.7,
+   "cast": "Frankie",
+   "shot": "close",
+   "motion": "still",
+   "sfx": "chime",
+   "board": "Pulls up a chair.",
+   "line": "I’ve got that one bookmarked.",
+   "speaker": "Senior"
+  }
+ ],
+ "caption": "Tab 20 is 'how to ask for help without dying'. He'll find it eventually.",
+ "id": "Z122",
+ "title": "Pair programming",
+ "lead": "Frankie",
+ "send_to": "the junior dev with too many tabs",
+ "music": "tender"
+}

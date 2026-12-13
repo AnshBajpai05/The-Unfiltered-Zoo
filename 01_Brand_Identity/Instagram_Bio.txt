@@ -1,1 +1,135 @@
-https://www.instagram.com/the.unfiltered.zoo?utm_source=qr&lqvp=MXI5aWVtOGs2YzJ2Nw==
+THE UNFILTERED ZOO · PROFILE KIT
+Revision v02 · 13 Dec 2026 · Draft for creator approval
+=====================================================================
+
+Profile link (clean, without the QR tracking code):
+https://www.instagram.com/the.unfiltered.zoo/
+
+Handle: @the.unfiltered.zoo
+Character counts below use Instagram's limits: name 30, bio 150.
+Emoji count as 2. Line breaks count as 1. Check the live counter in
+Edit Profile before saving.
+
+
+1. NAME FIELD  (searchable, max 30)
+---------------------------------------------------------------------
+The handle already says "the unfiltered zoo", so the name field can
+carry a search keyword instead of repeating it.
+
+  RECOMMENDED   Unfiltered Zoo | Animal Memes        (29)
+  Alternative   Unfiltered Zoo | Animal Comics       (30)
+  Alternative   Unfiltered Zoo · Cartoon Memes       (30)
+
+
+2. BIO  (max 150)
+---------------------------------------------------------------------
+RECOMMENDED  (94)
+
+  6 animals. 1 shared brain cell. 🐾
+  Comics about the texts you almost sent.
+  Find your animal 👇
+
+Why it works: line 1 is the hook and works for a first-time visitor.
+Line 2 is the editorial promise from the writers' room ("the thought
+someone almost sent"), so the bio tells people what the page is for,
+not just what it is. Line 3 points down at the pinned Meet the Crew
+post, which turns a profile visit into a reason to scroll.
+
+BOLDER TEST  (84 · built around sends)
+
+  🦁🐸🦝🐱🐧🐻
+  Every group chat has these six.
+  Different animals. Same human nonsense.
+
+Pair this with the pinned "Every group chat has these six" post
+(P-20261213-11). The reader recognises their friends, then sends it.
+
+CLASSIC  (103 · closest to the launch playbook)
+
+  Six animals. One shared brain cell. 🐾
+  Different animals, same human nonsense.
+  Which one are you today?
+
+Do not write "hand-drawn" anywhere on the profile. Part of the art
+pipeline uses image generation (05_Production_Guidelines/
+AI_Prompt_Library.md), and the claim would be false.
+
+
+3. TAKEOVER BIOS  (optional · swap weekly)
+---------------------------------------------------------------------
+One character "has the password" each week. It costs nothing, keeps
+the profile alive between posts, and gives returning visitors a small
+reward. Match the week's lead character in the calendar. Pin that
+character's best post for the week if possible. All six fit the limit
+(Frankie's is the longest at 142).
+
+LEO 👑
+  Leo here. I wrote this bio. It's the best one. 👑
+  Six animals. One of them is right.
+  You may agree below.
+
+FRANKIE 🐸
+  Frankie here. Is this bio okay? I rewrote it 11 times. 🐸
+  Six animals, same human nonsense.
+  No pressure to follow. Unless you want to? Do you?
+
+ROCKY 🦝
+  Rocky changed the password. 🦝
+  Six animals. Zero supervision.
+  Please don't tell Leo.
+
+GINGER 🐱
+  I was told to write a bio. 🐱
+  This is it.
+  Six animals. Five too many.
+
+PABLO 🐧
+  If nobody reads a bio, is it still a bio? 🐧
+  Six animals, same human nonsense.
+  Existential thoughts start at 8 AM.
+
+COCO 🐻
+  Coco. 🐻
+  Comics. Snacks. Naps.
+  Will update the bio after lunch.
+
+
+4. PINNED POSTS  (three slots)
+---------------------------------------------------------------------
+  1. Meet the Crew  — 01_Brand_Identity/Crew_Introduction.png
+     The "Find your animal 👇" line points here.
+  2. Every group chat has these six  — P-20261213-11
+     (06_Content_Bank/05_Trend_Remixes/README.md)
+     The send magnet. Recognition, then "this is literally us".
+  3. Rotating slot — the post with the best sends per reach this month
+     (see Content_Performance_Tracker.xlsx). Swap monthly.
+     Until there is data, pin the week's takeover character.
+
+The profile grid now shows every post as a 3:4 crop. Pinned posts are
+the first row a new visitor sees, so check each tile at phone size.
+
+
+5. HIGHLIGHTS
+---------------------------------------------------------------------
+Covers: the character's face centred for the circular crop, cream
+background, chocolate outline. Same style for all of them.
+
+  LEO 👑  ·  FRANKIE 🐸  ·  ROCKY 🦝  ·  GINGER 🐱  ·  PABLO 🐧  ·  COCO 🐻
+    One per character. Their Meet Story first, then their best Stories.
+  WHICH ONE?
+    Mood polls and "which animal are you today" Stories. Recycle them.
+  WRITERS' ROOM
+    Crossed-out drafts, the three takes, the line that got cut. This is
+    real human work and it shows. People trust pages that show how the
+    joke was made. Never show private chats or personal details.
+
+
+6. PROFILE CHECKLIST
+---------------------------------------------------------------------
+  [ ] Profile picture: 01_Brand_Identity/Profile_Picture.png. Check
+      the circle crop at small size. All six faces should still read.
+  [ ] Name field and bio pasted from above, live counter checked.
+  [ ] Three posts pinned in the order above.
+  [ ] Highlights created with matching covers.
+  [ ] No school, location, real name or contact details anywhere.
+  [ ] Creator approves this revision before it goes live.

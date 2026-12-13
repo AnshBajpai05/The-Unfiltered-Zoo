@@ -1,0 +1,3732 @@
+{
+ "built": "2026-12-13",
+ "count": 203,
+ "items": [
+  {
+   "id": "Z001",
+   "title": "First salary",
+   "cast": "Leo",
+   "mood": "Proud",
+   "fmt": "Picture",
+   "pose": "Dad reaches for the bill. Leo pins it with one paw, chin high.",
+   "parts": [
+    "You can tell me I ordered too much after I pay."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z002",
+   "title": "School partners",
+   "cast": "Frankie",
+   "mood": "Vulnerable",
+   "fmt": "Picture",
+   "pose": "Teacher says “pair up.” Two best friends exchange a look past Frankie.",
+   "parts": [
+    "How long do I look in my bag before someone picks me?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z003",
+   "title": "College timetable",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Picture",
+   "pose": "Rocky brandishes a timetable with no Friday classes. Tiny footer reads “Section B.”",
+   "parts": [
+    "In my defence, I had a lovely Friday."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z004",
+   "title": "Design review",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Picture",
+   "pose": "Ginger lifts an eyebrow as the client circles the watermark on a stock photo.",
+   "parts": [
+    "Finally. Specific feedback."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z005",
+   "title": "Growing up",
+   "cast": "Pablo",
+   "mood": "Tender",
+   "fmt": "Picture",
+   "pose": "Pablo stretches up past the old height marks on the kitchen wall, eyes on the high shelf.",
+   "parts": [
+    "At what age did Mum start asking me to reach things?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z006",
+   "title": "After a shift",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "fmt": "Picture",
+   "pose": "Coco slumps against his front door, still in uniform, one shoe off.",
+   "parts": [
+    "I’m home. The rest of me is on its way."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z007",
+   "title": "Group project",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“Everyone put your name on the slide.”",
+    "“Where should we put yours, Leo?”",
+    "“Check the file properties.”"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z008",
+   "title": "Lunch table",
+   "cast": "Frankie",
+   "mood": "Kindness",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“You can sit with us.”",
+    "I sit on the edge. Bag on my lap.",
+    "Someone moves their bag so I can put mine down.",
+    "Oh. They actually meant it."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z009",
+   "title": "Class group",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I made a second group to plan our teacher’s farewell.",
+    "I used the old group as a checklist.",
+    "First reply from Sir. “Should I leave or is this useful?”"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z010",
+   "title": "Family tech support",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I fixed the printer once. In 2018.",
+    "Today my aunt sent me a photo of her washing machine.",
+    "Apparently I do appliances now."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z011",
+   "title": "Old friends",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "We used to send each other every stupid thing that happened in class.",
+    "Now we send “We should catch up properly.”",
+    "When did we start needing enough news to call?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z012",
+   "title": "Hostel dinner",
+   "cast": "Coco",
+   "mood": "Tender",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“Anyone want anything from downstairs?”",
+    "No replies. I buy two plates anyway.",
+    "Back upstairs. “Can I have one bite?”",
+    "There you are."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z013",
+   "title": "Junior developer",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Stand-up] “Yesterday I deleted two lines.”",
+    "[Lead] “That’s it?”",
+    "[Leo shares screen] “Would you like to see what they were costing us?”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z014",
+   "title": "Manager ping",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Chat] “Hi Frankie.”",
+    "[Typing dots disappear. Frankie opens yesterday’s sent emails.]",
+    "[Ping] “What was that place we got noodles from?”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z015",
+   "title": "Online class",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Rocky names himself Reconnecting…] “Sorted.”",
+    "[Teacher] “Reconnecting, read paragraph two.”",
+    "[Rocky, by reflex] “Yes, ma’am.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z016",
+   "title": "Freelance call",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Client] “Could you do a quick sample first?”",
+    "[Ginger] “Sure. Could you send a sample payment?”",
+    "[Both wait. Client’s typing dots start and stop.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z017",
+   "title": "Graduation",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Pablo taps student ID at the library. Red light.]",
+    "[Guard waves him in] “I know you.”",
+    "[Pablo looks back at the gate] “How come that hurt more than graduation?”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z018",
+   "title": "Cancelled plans",
+   "cast": "Coco",
+   "mood": "Relief",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Phone] “I’m so sorry. Can we do tomorrow?”",
+    "[Coco, already dressed] “Of course. Take care.”",
+    "[He pulls the duvet over his good shirt. Long, happy exhale.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z019",
+   "title": "Code review",
+   "cast": "Leo",
+   "mood": "Soft pride",
+   "fmt": "Picture",
+   "pose": "Leo beams at a tiny green check beside his first open-source contribution.",
+   "parts": [
+    "Yes, I fixed a typo. Scroll down to Contributors."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z020",
+   "title": "School results",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Picture",
+   "pose": "Frankie zooms into a blurry class results screenshot.",
+   "parts": [
+    "I’m looking for my roll number at the speed of someone who doesn’t want to find it."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z021",
+   "title": "Interview prep",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Picture",
+   "pose": "Rocky perches on four books in a blazer. His laptop sits flat on the floor.",
+   "parts": [
+    "They said raise the camera.",
+    "I can see where I went wrong."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z022",
+   "title": "Retail close",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Picture",
+   "pose": "Ginger crouches beneath the half-closed shutter, staring at a hand offering three hangers.",
+   "parts": [
+    "Of course. Take your time. My bus just did."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z023",
+   "title": "Dad’s phone",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "fmt": "Picture",
+   "pose": "Pablo softens as he finds six searches for his college bus route on Dad’s phone.",
+   "parts": [
+    "Why did he say “figure it out yourself” if he was coming with me the whole way?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z024",
+   "title": "Rent day",
+   "cast": "Coco",
+   "mood": "Relief",
+   "fmt": "Picture",
+   "pose": "Coco hugs a steel lunchbox to his chest, eyes shut, rent receipt on the fridge.",
+   "parts": [
+    "Mum asked if I missed home.",
+    "I said yes.",
+    "She sent the part I meant."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z025",
+   "title": "Portfolio",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "My first portfolio said “we.”",
+    "It was me. In my bedroom. On a borrowed laptop.",
+    "Changed it to “I” today. I did all that."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z026",
+   "title": "Internship application",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“Tell us something that isn’t on your CV.”",
+    "I know which stair creaks when I get home late.",
+    "I can tell who’s walking up it.",
+    "Anyway, I’m a team player."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z027",
+   "title": "Password reset",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“Enter the name of your childhood best friend.”",
+    "I try four spellings. Locked out.",
+    "Called him for the first time in six years.",
+    "He’s still saved as “Don’t Pick Up.”"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z028",
+   "title": "Job portals",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Upload CV.",
+    "Enter everything from CV.",
+    "“How was your application experience?”",
+    "See attached CV."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z029",
+   "title": "Old laptop",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "The repair guy asks what I want to save.",
+    "Photos. Documents. Obviously.",
+    "How do I explain the folder called “new new game” that never ran?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z030",
+   "title": "Night study",
+   "cast": "Coco",
+   "mood": "Kindness",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "My roommate said he wasn’t hungry.",
+    "At 2 a.m. I heard him open the biscuit tin very carefully.",
+    "Tomorrow I’m getting the quiet packet."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z031",
+   "title": "Management",
+   "cast": "Leo",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Leo] “Let’s hear from someone who hasn’t spoken.”",
+    "[Camera pans across colleagues staring at him.]",
+    "[Leo closes his own laptop] “Fair.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z032",
+   "title": "First code review",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Screen] “Tiny nit.”",
+    "[Frankie opens the review. One comma.]",
+    "[Zoom out to his draft reply] “To give some context on my upbringing…”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z033",
+   "title": "Demo day",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Rocky] “Try any name.”",
+    "[Tester types her real name. Error.]",
+    "[Rocky gently takes the keyboard] “How attached are you to the apostrophe?”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z034",
+   "title": "Customer support",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Customer] “Can I speak to a human?”",
+    "[Ginger takes off the headset and looks at her reflection.]",
+    "“I used to be one.” [Headset back on.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z035",
+   "title": "Teaching",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Pablo reads a note] “You’re the reason I like maths.”",
+    "[Cut to him typing a message to his own teacher.]",
+    "“Ma’am, do you remember me?” [Reply] “Still drawing in the margins?”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z036",
+   "title": "Hospital shift",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Coco heats lunch. A call bell rings. He turns.]",
+    "[Colleague steps past] “I’ve got this one.”",
+    "[Coco watches the microwave reach zero] “So that’s the sound it makes.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z037",
+   "title": "School debate",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Picture",
+   "pose": "Leo holds the mic in both shaking paws.",
+   "parts": [
+    "I said I’d go first. I didn’t say I was calm."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z038",
+   "title": "Birthday invite",
+   "cast": "Frankie",
+   "mood": "Vulnerable",
+   "fmt": "Picture",
+   "pose": "Frankie rereads “bring a friend” on the invite from his closest friend.",
+   "parts": [
+    "I was going to bring you."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z039",
+   "title": "Weekend cricket",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Picture",
+   "pose": "Rocky grins sheepishly in cricket pads, counting lost balls through the neighbour’s gate.",
+   "parts": [
+    "We’re six runs away from having to introduce ourselves."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z040",
+   "title": "Hair salon",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Picture",
+   "pose": "Ginger holds a tiny snipped lock between two claws, perfectly still as the customer gasps.",
+   "parts": [
+    "We’ve both just learnt what an inch is."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z041",
+   "title": "Moving cities",
+   "cast": "Pablo",
+   "mood": "Proud",
+   "fmt": "Picture",
+   "pose": "Pablo looks at a map of his old neighbourhood.",
+   "parts": [
+    "How can I still know every shortcut and have nobody left to surprise?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z042",
+   "title": "Quiet company",
+   "cast": "Coco",
+   "mood": "Tender",
+   "fmt": "Picture",
+   "pose": "Two bowls on the sofa. One friend in tears. Coco pauses the show.",
+   "parts": [
+    "Want me to ask, or should I put subtitles on?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z043",
+   "title": "Family expectations",
+   "cast": "Leo",
+   "mood": "Soft pride",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“When are you going to get a real job?”",
+    "Three years later, my uncle sends me his son’s portfolio.",
+    "“Could you guide him a little?”",
+    "I booked the kid an hour. He didn’t ask the first question."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z044",
+   "title": "First week",
+   "cast": "Frankie",
+   "mood": "Vulnerable",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Everyone’s going downstairs for tea.",
+    "I tie my shoe slowly to see if they wait.",
+    "“Frankie, lift’s here!”",
+    "Great. Now I have to untie the knot I just made."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z045",
+   "title": "Flatmates",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Our flat needed one responsible adult.",
+    "We gave everyone a chore and put my name next to “electricity.”",
+    "I bought fairy lights."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z046",
+   "title": "Social media manager",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“Can we make the brand sound more human?”",
+    "Wrote “Sorry, we messed up.”",
+    "Legal sent back “We regret any inconvenience caused.”",
+    "There he is. Our human."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z047",
+   "title": "Going home",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "First year, I called it going home.",
+    "Second year, I called it visiting my parents.",
+    "Yesterday Mum asked if I got home safely.",
+    "She meant my flat."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z048",
+   "title": "Money between friends",
+   "cast": "Coco",
+   "mood": "Relief",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“Where do you guys want to eat?”",
+    "I’m zooming in on a menu photo from 2021.",
+    "Someone finally says “Can we just get rolls outside?”",
+    "Whoever said that, I owe you two chutneys."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z049",
+   "title": "First client",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Leo on phone] “I’ll have to check availability.”",
+    "[Calendar shows only a dentist appointment.]",
+    "[He writes down the booking, whispers] “I have a client.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z050",
+   "title": "Voice notes",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Frankie records] “Hey, no pressure…”",
+    "[He plays it back. His voice cracks on “hey.”]",
+    "[Text sent] “👍” [He clears his throat for nobody.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z051",
+   "title": "Gym beginner",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Rocky confidently adjusts the seat. It drops.]",
+    "[Trainer] “What are we working on today?”",
+    "[Rocky, now at knee height] “Getting back up there.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z052",
+   "title": "Architecture review",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Critic turns the model] “What informed this opening?”",
+    "[Flashback. Cat knocks a wall off at 3 a.m.]",
+    "[Ginger] “Site conditions.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z053",
+   "title": "Grandparents",
+   "cast": "Pablo",
+   "mood": "Tender",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Grandma holds the phone to her ear on video.]",
+    "[Pablo] “I can only see the fan.”",
+    "[Grandma] “You used to stare at that for hours.” [He lets the camera stay.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z054",
+   "title": "Roommate reunion",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Door opens. Suitcase wheels.] “I’ve got so much to tell you.”",
+    "[Coco slides over on the bed. Both scroll in silence.]",
+    "[An hour later, feet overlapping] “Missed this.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z055",
+   "title": "Negotiation",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Picture",
+   "pose": "Leo’s finger hovers over Send on a higher salary figure.",
+   "parts": [
+    "I’d like to thank my friend for physically removing “if that’s okay.”"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z056",
+   "title": "School bus",
+   "cast": "Frankie",
+   "mood": "Vulnerable",
+   "fmt": "Picture",
+   "pose": "Frankie watches his friend save a seat as someone else gets on first.",
+   "parts": [
+    "I hate how much information you can get from a school bag moving."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z057",
+   "title": "Cooking for one",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Picture",
+   "pose": "Rocky looks from one cup of dry rice to six full containers.",
+   "parts": [
+    "Good news. I’ve meal prepped against my will."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z058",
+   "title": "Junior lawyer",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Picture",
+   "pose": "Ginger stands at a wedding holding a paper plate and someone’s property papers.",
+   "parts": [
+    "I thought we were all here for the same couple."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z059",
+   "title": "Being the photographer",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Picture",
+   "pose": "Pablo scrolls through 347 pictures after a trip.",
+   "parts": [
+    "If I was there all weekend, why am I only in the sunglasses?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z060",
+   "title": "First heartbreak",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "fmt": "Picture",
+   "pose": "Coco sets down two spoons and a tub of ice cream.",
+   "parts": [
+    "I won’t say I told you so. I liked them too."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z061",
+   "title": "Team credit",
+   "cast": "Leo",
+   "mood": "Proud",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“Great work, Leo.”",
+    "I nearly said “thanks.”",
+    "“Actually, that was our intern’s idea.”",
+    "Her camera came on."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z062",
+   "title": "Left on read",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "They haven’t replied in two days.",
+    "I decide to stop checking their profile.",
+    "A message comes in. “Sorry, rough week.”",
+    "I delete the entire argument they didn’t know we had."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z063",
+   "title": "Science fair",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Our volcano wouldn’t erupt during judging.",
+    "We won a certificate for neatness.",
+    "The bus ride home cost us that reputation."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z064",
+   "title": "Makeup artist",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Bride shows me a reference photo.",
+    "“I want this exact glow.”",
+    "I turn her chair towards the window.",
+    "“Can you come to the venue and do that?”"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z065",
+   "title": "Sibling calls",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "We shared a room for sixteen years.",
+    "Now I hear his voice in the background of Mum’s calls.",
+    "“Tell him I said hi.”",
+    "When did we start needing a middleman?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z066",
+   "title": "First kitchen",
+   "cast": "Coco",
+   "mood": "Kindness",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I told Dad I needed one frying pan.",
+    "He sent a pressure cooker, three lids and a steel box.",
+    "Inside the box, six rotis.",
+    "He knows how long it takes me to read instructions."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z067",
+   "title": "Driving lesson",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Leo parks perfectly. Dad reaches for the door.]",
+    "[Leo] “Wait.” [He rolls down the window.]",
+    "“Can you say ‘nice parking’ again? Mum’s outside.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z068",
+   "title": "School roll call",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Teacher] “Frankie?” [Voice squeaks] “Present.”",
+    "[He rehearses a deeper “present” under his breath.]",
+    "[Teacher] “You’ve answered three times now.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z069",
+   "title": "Live streaming",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Rocky finishes a passionate review. Viewer count 1.]",
+    "[Chat] “Your mic is off.”",
+    "[Rocky] “Thanks, Mum.” [Chat] “Also the washing’s done.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z070",
+   "title": "Restaurant shift",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Table] “Can we have a minute?”",
+    "[Ginger walks three steps. Fingers snap.]",
+    "[She turns. Everyone opens the menu for the first time.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z071",
+   "title": "Last exam",
+   "cast": "Pablo",
+   "mood": "Kindness",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Friends celebrate, tearing up practice papers.]",
+    "[Pablo pockets the seating chart.]",
+    "[Friend] “Why?” [Pablo] “It’s the last photo of us in alphabetical order.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z072",
+   "title": "Night bus",
+   "cast": "Coco",
+   "mood": "Relief",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Coco sets five alarms for his stop.]",
+    "[Conductor] “Sleep. I’ll wake you.”",
+    "[Coco switches off four.] “I’m working on trust.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z073",
+   "title": "Advice desk",
+   "cast": "Leo",
+   "mood": "Soft pride",
+   "fmt": "Picture",
+   "pose": "Leo sits upright behind a tiny brass bell, paw already on it.",
+   "parts": [
+    "Bestie, my advice is free.",
+    "Hearing “you were right” six months later",
+    "is how I get paid."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z074",
+   "title": "Reply service",
+   "cast": "Frankie",
+   "mood": "Vulnerable",
+   "fmt": "Picture",
+   "pose": "Frankie hunches over a phone, hoodie strings pulled tight, eyes huge.",
+   "parts": [
+    "Send me the screenshot.",
+    "I’ll tell you what to reply.",
+    "Please don’t ask why I haven’t replied to you."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z075",
+   "title": "Airport pickup",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Picture",
+   "pose": "Rocky beams behind a handmade arrivals sign held upside down.",
+   "parts": [
+    "Bro I’ll pick you up at 6.",
+    "Just tell me one thing.",
+    "Is the airport open that early or that late?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z076",
+   "title": "Friendship rates",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Picture",
+   "pose": "Ginger leans back with a calculator and one raised brow.",
+   "parts": [
+    "Vent to me anytime.",
+    "Listening ₹0",
+    "Hating them with you ₹0",
+    "Acting surprised when you get back together ₹499"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z077",
+   "title": "Time zones",
+   "cast": "Pablo",
+   "mood": "Tender",
+   "fmt": "Picture",
+   "pose": "Pablo in a scarf, cheek against his glowing phone, sleepy half smile.",
+   "parts": [
+    "I know it’s midnight here.",
+    "I’m waiting for midnight there.",
+    "You deserve two birthdays."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z078",
+   "title": "Support menu",
+   "cast": "Coco",
+   "mood": "Relief",
+   "fmt": "Picture",
+   "pose": "Coco in slippers holds up two takeaway boxes with a solemn nod.",
+   "parts": [
+    "Bad day? Pick one.",
+    "A. Talk about it",
+    "B. Eat in silence",
+    "C. I talk about how bad my day was so you can eat in silence"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z079",
+   "title": "Production incident",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I found the line that brought down checkout.",
+    "“Who wrote this?” I ask the whole call.",
+    "I open git blame.",
+    "I’d like to withdraw the question."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z080",
+   "title": "New developer",
+   "cast": "Frankie",
+   "mood": "Vulnerable",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Spent forty minutes writing a question for the senior dev.",
+    "Halfway through attaching screenshots, I saw the bug.",
+    "Deleted the message.",
+    "“Hey Frankie, saw you typing. Everything okay?”",
+    "Now I need forty more minutes."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z081",
+   "title": "QA testing",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "The ticket said “make sure the button can’t be clicked twice.”",
+    "I clicked it twice. Passed.",
+    "Then I hit Enter.",
+    "Anyway, your three parcels are on the way."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z082",
+   "title": "UX copy",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "The app says “Something went wrong.”",
+    "I ask engineering what went wrong.",
+    "“The card expired.”",
+    "What a lovely little secret we’ve kept from the customer."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z083",
+   "title": "Old code",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I opened my first project to laugh at the code.",
+    "Found a comment. “When I figure this out I can apply for jobs.”",
+    "I’m reading it on my lunch break at work."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z084",
+   "title": "Remote work",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I miss having a commute sometimes.",
+    "I used to have twenty minutes between a bad meeting and walking into my kitchen.",
+    "Now I’m annoyed at a potato."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z085",
+   "title": "Barber chair",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Leo checks a fresh cut from every angle.] “Perfect.”",
+    "[Outside, he walks past the shop window. Walks back.]",
+    "[Barber from inside] “Third time, sir.” [Leo] “Different lighting.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z086",
+   "title": "Presentation",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Frankie shares screen. A tab says “how to pronounce ubiquitous.”]",
+    "[He closes it. Another tab says “ubiquitous synonym.”]",
+    "[Frankie] “This problem is… everywhere.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z087",
+   "title": "Video editing",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Editor Rocky] “Ten hours later. Finally exported.”",
+    "[He watches the opening frame. Text reads YOUR TITLE HERE.]",
+    "[He closes his eyes. The triumphant music keeps playing.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z088",
+   "title": "Reception desk",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Phone] “I’m outside. Where are you?”",
+    "[Ginger looks through the glass at a person pulling the door marked PUSH.]",
+    "[She mouths “push.” They nod and pull harder.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z089",
+   "title": "Learning English",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Pablo rehearses an order in a new language on the walk over.]",
+    "[Cashier asks an unexpected question. He pauses, then answers.]",
+    "[Outside, he calls home] “Mum. I made a joke. She laughed.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z090",
+   "title": "Bakery close",
+   "cast": "Coco",
+   "mood": "Relief",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Coco boxes the last bun. Someone taps the window.]",
+    "[He looks from the bun to the customer.]",
+    "[Customer holds up his forgotten keys. Coco breaks the bun in half.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z091",
+   "title": "Exam comeback",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Picture",
+   "pose": "Leo casually displays his test paper upside down across a crowded desk.",
+   "parts": [
+    "Please don’t make a big deal of my marks. Just read both digits this time."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z092",
+   "title": "Almost dating",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Picture",
+   "pose": "Frankie covers his face while peeking through two fingers at a story like.",
+   "parts": [
+    "They liked a photo from 2022. I need everyone to stay calm and come over."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z093",
+   "title": "Friendship pact",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Picture",
+   "pose": "Rocky stands on a suitcase, pointing heroically at the wrong platform.",
+   "parts": [
+    "If we ever get lost, stay where you are. That way only one of us has to explain this to your mum."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z094",
+   "title": "Healthcare admin",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Picture",
+   "pose": "Ginger in scrubs grips a pen tethered to the desk by string.",
+   "parts": [
+    "Somebody stole my pen during a workshop on trust."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z095",
+   "title": "Career change",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Picture",
+   "pose": "Pablo in a work shirt sits cross-legged outside a beginner music class.",
+   "parts": [
+    "How come “you’re still so young” ends the minute I say I want to start over?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z096",
+   "title": "Pocket money",
+   "cast": "Coco",
+   "mood": "Tender",
+   "fmt": "Picture",
+   "pose": "Coco examines a folded note tucked into his lunch bag.",
+   "parts": [
+    "Grandma, I earn now.",
+    "Grandma, whispering, “Then buy something your mother won’t let you.”"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z097",
+   "title": "Small business",
+   "cast": "Leo",
+   "mood": "Soft pride",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "My first order came from my sister.",
+    "My second came from Mum under a different name.",
+    "Today someone complained about shipping.",
+    "A stranger bought my stuff."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z098",
+   "title": "Friendship drift",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I typed “I miss you.”",
+    "Deleted it. Sent a video of a dog falling off a cushion.",
+    "They replied “I miss you too.”",
+    "How did you read that?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z099",
+   "title": "Concert seats",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I told everyone I’d handle the tickets.",
+    "We got the same row. Same seat numbers. Same artist.",
+    "Two absolutely gorgeous cities."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z100",
+   "title": "Recruiter email",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“We were really impressed with your background.”",
+    "“We’ve decided to move forward with other candidates.”",
+    "“How likely are you to recommend us to a friend?”",
+    "Depends on the friend."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z101",
+   "title": "Research life",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Six months testing my idea.",
+    "Turns out I was wrong.",
+    "My supervisor said “Good, now we know.”",
+    "I wish someone had said that about my twenties."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z102",
+   "title": "Shared rent",
+   "cast": "Coco",
+   "mood": "Tender",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "My flatmate started cooking too much after I lost my job.",
+    "I got hired last week.",
+    "Tonight he made exactly one portion.",
+    "I washed every dish in the house."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z103",
+   "title": "First classroom",
+   "cast": "Leo",
+   "mood": "Soft pride",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[New teacher Leo writes his name carefully on the board.]",
+    "[Student] “Sir, your handwriting is just like my dad’s.”",
+    "[Leo turns to hide a grin] “He called me sir.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z104",
+   "title": "Wrong wave",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Frankie waves back. The person walks past to a friend.]",
+    "[He stretches the wave into a reach for a bus handle.]",
+    "[Wide shot. He’s still at the bus stop.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z105",
+   "title": "Wedding photographer",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Rocky] “Perfect. One last photo with the entire family.”",
+    "[Bride] “Why are you in it?”",
+    "[He sets the timer and joins the group.] “Your aunt said everyone.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z106",
+   "title": "Salon small talk",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Stylist] “Big plans tonight?” [Ginger] “No.”",
+    "[Stylist turns the chair away from the mirror and works quietly.]",
+    "[At checkout] “Can I book this exact conversation again?”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z107",
+   "title": "Old neighbourhood",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Pablo at his childhood shop] “You still have those orange sweets?”",
+    "[Shopkeeper counts out two.] “One for your brother.”",
+    "[Cut to two grown brothers in a parked car, unwrapping them.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z108",
+   "title": "First day off",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Coco wakes at 6. Checks the roster. No shift.]",
+    "[He closes the curtains and tucks himself back in.]",
+    "[Eyes open] “I could have breakfast twice.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z109",
+   "title": "Backup plan",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Picture",
+   "pose": "Leo, arms folded, quietly slides his crown onto his friend’s head.",
+   "parts": [
+    "We tied for first.",
+    "You tell your mum you beat me by one.",
+    "I’ll tell mine the same."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z110",
+   "title": "Text translation",
+   "cast": "Frankie",
+   "mood": "Vulnerable",
+   "fmt": "Picture",
+   "pose": "Frankie squints through a magnifying glass at a single full stop.",
+   "parts": [
+    "Quick question.",
+    "Are you mad at me",
+    "or did you just start using punctuation?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z111",
+   "title": "Emergency contact",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Picture",
+   "pose": "Rocky grins, phone at 1%, tangled in a charging cable.",
+   "parts": [
+    "Putting me as your emergency contact is so sweet.",
+    "Put a second person."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z112",
+   "title": "Best friend contract",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Picture",
+   "pose": "Ginger in reading glasses taps the fine print with a claw.",
+   "parts": [
+    "I said I’d support you through anything.",
+    "Your podcast has 94 episodes.",
+    "Let’s be reasonable."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z113",
+   "title": "Friend abroad",
+   "cast": "Pablo",
+   "mood": "Tender",
+   "fmt": "Picture",
+   "pose": "Pablo holds a phone up to a pink sky, scarf blowing over one eye.",
+   "parts": [
+    "I know you have sunsets there.",
+    "But this one happened on our walk."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z114",
+   "title": "Budget date",
+   "cast": "Coco",
+   "mood": "Relief",
+   "fmt": "Picture",
+   "pose": "Coco on a curb balances two cups of chai on one knee.",
+   "parts": [
+    "Be honest.",
+    "Do you want to go to that new café",
+    "or do you just want to sit next to me for ₹20?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z115",
+   "title": "Experienced hire",
+   "cast": "Leo",
+   "mood": "Proud",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "At 22 I made a folder called “Proof I’m good at this.”",
+    "At 29 I opened it before asking for a raise.",
+    "First screenshot was a senior saying “nice catch.”",
+    "Sent the same two words to our new joiner today."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z116",
+   "title": "Interview silence",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "They said “We’ll get back to you by Friday.”",
+    "It’s Friday, 5:58.",
+    "I’ve just checked Spam.",
+    "And, for reasons I can’t defend, Sent."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z117",
+   "title": "Moving out",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I rented a van because I was finally moving out.",
+    "The driver asked how many boxes.",
+    "“Four.”",
+    "I forgot to mention the mattress is still upstairs and my friends are still asleep."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z118",
+   "title": "Creative feedback",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“Can you make it pop?”",
+    "I send three versions with different colours.",
+    "“Love the new direction.”",
+    "That’s the invoice."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z119",
+   "title": "Being 27",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "At school I knew what my best friend had for lunch every day.",
+    "Yesterday I found out she changed careers in March.",
+    "It’s November.",
+    "I still know she picks the carrots out."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z120",
+   "title": "Lunch break",
+   "cast": "Coco",
+   "mood": "Tender",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "The new guy eats alone in his car.",
+    "I almost invited him to our loud table.",
+    "Then I remembered why I used to eat in mine.",
+    "Told him where we keep the spare spoons."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z121",
+   "title": "Sales call",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Leo] “Of course. Take the weekend to consider it.”",
+    "[Client] “Actually, let’s go ahead.”",
+    "[Leo mutes himself. Tiny squeal. Unmutes.] “As anticipated.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z122",
+   "title": "Pair programming",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Senior] “Show me what you tried.”",
+    "[Frankie scrolls past 19 tabs. Last one reads “am I smart enough to code.”]",
+    "[Senior] “I’ve got that one bookmarked.” [Pulls up a chair.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z123",
+   "title": "Food delivery",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Rocky texts] “I’m in the blue shirt by the gate.”",
+    "[Rider] “Same.”",
+    "[Six blue shirts emerge from a college fest. Rocky slowly raises a spoon.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z124",
+   "title": "Office birthday",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Team sings around Ginger. She stands motionless with a plastic knife.]",
+    "[Song ends. She inhales.]",
+    "[Someone starts “May God bless you…” Her paw drops.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z125",
+   "title": "Leaving a job",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Pablo returns his ID. Laptop. Charger.]",
+    "[Reception] “Anything else?”",
+    "[He turns back] “Can I say bye to the guy who makes my coffee?” [Cut to a hug at the tea stall.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z126",
+   "title": "Long-distance dinner",
+   "cast": "Coco",
+   "mood": "Tender",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Coco props up a video call against the salt. Two kitchens sizzle.]",
+    "[Mum] “Show me how much water you put in.”",
+    "[He tilts the phone. Both reach towards the same pot.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z127",
+   "title": "First apartment",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Picture",
+   "pose": "Leo and a single plastic chair in an otherwise empty living room.",
+   "parts": [
+    "Very exclusive housewarming. We’re currently at capacity."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z128",
+   "title": "Meeting the parents",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Picture",
+   "pose": "Frankie freezes between a handshake and a hug, carrying a cake.",
+   "parts": [
+    "I’ve called this man Uncle for three years online. Why did I just say “bro”?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z129",
+   "title": "Study break",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "fmt": "Picture",
+   "pose": "Rocky wears headphones, desk cleared, highlighters arranged by shade.",
+   "parts": [
+    "I made a study playlist so good I’m going to need a minute to enjoy it."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z130",
+   "title": "Wedding season",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Picture",
+   "pose": "Ginger shields her plate as an aunt points to a newly married couple.",
+   "parts": [
+    "Aunty, you also said “you’re next” at the buffet. I’m still waiting."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z131",
+   "title": "First grey hair",
+   "cast": "Pablo",
+   "mood": "Bittersweet",
+   "fmt": "Picture",
+   "pose": "Pablo studies a family photo beside the bathroom mirror.",
+   "parts": [
+    "I found a grey hair and called Mum. She sounded genuinely offended we were doing this together."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z132",
+   "title": "New parent",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "fmt": "Picture",
+   "pose": "Coco lies under a sleeping baby, cold toast balanced on one shoulder.",
+   "parts": [
+    "For the record, I did put him down. Then I missed him."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z133",
+   "title": "Sports bench",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Our coach told me I’d start today.",
+    "I replied “cool.”",
+    "Dad sent me a photo of the empty stands.",
+    "He got there before the groundsman."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z134",
+   "title": "School lunch",
+   "cast": "Frankie",
+   "mood": "Kindness",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Mum packed my favourite. I asked her to pack sandwiches tomorrow.",
+    "Someone said the whole classroom could smell it.",
+    "At lunch my friend asked, “Did you bring that again?”",
+    "I shook my head.",
+    "“Oh. I brought an extra spoon.”"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z135",
+   "title": "Household repairs",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "My flatmate asked if I knew how to put up a shelf.",
+    "“Obviously.”",
+    "We now have a very small desk."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z136",
+   "title": "Performance review",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "“You’re the only person who knows how to do this.”",
+    "“We’d be lost without you.”",
+    "“Unfortunately, there’s no room for a raise.”",
+    "How much room would there be if I left?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z137",
+   "title": "First-generation graduate",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "Dad asked me to explain my degree again.",
+    "I started from the beginning. Slowly. A little annoyed.",
+    "Then I heard him in the next room.",
+    "He was practising how to tell his friends."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z138",
+   "title": "Saving a seat",
+   "cast": "Coco",
+   "mood": "Tender",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "At every family dinner my sister takes the crispy potatoes before I sit down.",
+    "Tonight her chair was empty.",
+    "I reached for my plate.",
+    "So was the little pile she hides under my roti."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z139",
+   "title": "Learning to swim",
+   "cast": "Leo",
+   "mood": "Soft pride",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Adult Leo clings to the shallow end. A kid swims past.]",
+    "[Coach] “Ready to let go?” [Leo floats for two seconds.]",
+    "[Leo, to the kid] “You saw that, right?”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z140",
+   "title": "Coming back online",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Frankie opens a chat last active in April.] “Sorry, it’s been a weird week.”",
+    "[He checks the date. August.]",
+    "[He deletes “week.” Sends the rest.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z141",
+   "title": "Production audio",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Rocky records the perfect take. Editor points to a faint squeak.]",
+    "[He oils the chair. Squeak. Changes shoes. Squeak.]",
+    "[Close-up. His nose whistles on the inhale.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z142",
+   "title": "On-call developer",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Laptop alert wakes Ginger at 3:12. She sits up.]",
+    "[Green banner] “Resolved automatically.”",
+    "[3:58. Ginger stares at the ceiling.] “Lovely. Do me next.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z143",
+   "title": "School reunion",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Pablo and classmates squeeze onto an old bench.] “It’s so small.”",
+    "[They turn as footsteps approach.]",
+    "[Offscreen] “Who’s talking?” [All point at the same kid, now bearded.]"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z144",
+   "title": "Café regular",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "fmt": "Reel",
+   "pose": "",
+   "parts": [
+    "[Coco approaches the counter after a long absence.] “Can I get a…”",
+    "[Barista] “Less sugar, extra ice?”",
+    "[He puts his carefully rehearsed order away.] “Yeah. Hi.”"
+   ],
+   "kind": "reel",
+   "source": "bank"
+  },
+  {
+   "id": "Z145",
+   "title": "Friend promotion",
+   "cast": "Leo",
+   "mood": "Proud",
+   "fmt": "Picture",
+   "pose": "Leo stands on a chair applauding, eyes wet, crown slipping.",
+   "parts": [
+    "I’ll let you be humble on LinkedIn.",
+    "Give me the family group chat."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z146",
+   "title": "Weekend invite",
+   "cast": "Frankie",
+   "mood": "Vulnerable",
+   "fmt": "Picture",
+   "pose": "Frankie leans out of a blanket fort, phone in both paws.",
+   "parts": [
+    "Please keep inviting me.",
+    "I know my attendance looks bad.",
+    "I like being on the list."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z147",
+   "title": "Moving crew",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "fmt": "Picture",
+   "pose": "Rocky salutes with a roll of packing tape stuck to his ear.",
+   "parts": [
+    "Friendship package includes",
+    "one airport drop",
+    "two calls to get you out of plans",
+    "unlimited “bro, tilt it” while moving a sofa"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z148",
+   "title": "Emotional support",
+   "cast": "Ginger",
+   "mood": "Wry",
+   "fmt": "Picture",
+   "pose": "Ginger holds a mug halfway to her mouth, dead stare over the rim.",
+   "parts": [
+    "Do you want comfort, advice,",
+    "or the screenshot from March",
+    "where I predicted this word for word?"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z149",
+   "title": "Hard conversations",
+   "cast": "Pablo",
+   "mood": "Tender",
+   "fmt": "Picture",
+   "pose": "Pablo sits beside an empty swing, one flipper resting on its chain.",
+   "parts": [
+    "If “can we talk” is hard to send,",
+    "send me a dot.",
+    "I’ll be the one who calls."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z150",
+   "title": "No hosting required",
+   "cast": "Coco",
+   "mood": "Relief",
+   "fmt": "Picture",
+   "pose": "Coco appears at the doorstep in pyjamas carrying two bowls and a sponge.",
+   "parts": [
+    "Don’t clean up.",
+    "I know what your room looks like.",
+    "I’m coming over because I know what your room looks like."
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "S001",
+   "cast": "Ginger",
+   "twin": "Rocky",
+   "mood": "Dry",
+   "title": "Door policy",
+   "parts": [
+    "my brother came into my room, turned the light on, looked at me and left the door open"
+   ],
+   "pose": "Ginger under a blanket, Rocky already halfway down the hall.",
+   "aside": "A very productive visit.",
+   "fmt": "Siblings",
+   "partner": "Rocky",
+   "kind": "post",
+   "source": "siblings"
+  },
+  {
+   "id": "S002",
+   "cast": "Leo",
+   "twin": "Frankie",
+   "mood": "Pride",
+   "title": "The remote",
+   "parts": [
+    "being the oldest meant I got to pick what we watched until he learnt how to read “skip intro”"
+   ],
+   "pose": "Leo gripping the remote. Frankie pointing at the countdown.",
+   "aside": "I used to tell him it was an ad.",
+   "fmt": "Siblings",
+   "partner": "Frankie",
+   "kind": "post",
+   "source": "siblings"
+  },
+  {
+   "id": "S003",
+   "cast": "Coco",
+   "twin": "Ginger",
+   "mood": "Tender",
+   "title": "The apology",
+   "parts": [
+    "my sister and I haven’t spoken since lunch but she just slid a plate of cut mango through the door"
+   ],
+   "pose": "Coco on the floor. One paw and a plate visible through the gap.",
+   "aside": "She gave me the seed too.",
+   "fmt": "Siblings",
+   "partner": "Ginger",
+   "kind": "post",
+   "source": "siblings"
+  },
+  {
+   "id": "S004",
+   "cast": "Frankie",
+   "twin": "Rocky",
+   "mood": "Awkward",
+   "title": "The alibi",
+   "parts": [
+    "when Mum asks what time we got home and my brother starts with “which version did you hear”"
+   ],
+   "pose": "Frankie stares straight at Rocky. Rocky is still wearing one shoe.",
+   "aside": "We were four minutes late.",
+   "fmt": "Siblings",
+   "partner": "Rocky",
+   "kind": "post",
+   "source": "siblings"
+  },
+  {
+   "id": "S005",
+   "cast": "Pablo",
+   "twin": "Leo",
+   "mood": "Nostalgia",
+   "title": "Shared room",
+   "parts": [
+    "we spent 15 years asking for separate rooms and now he calls me to sit on the phone while he folds laundry"
+   ],
+   "pose": "Pablo beside an empty bunk. Leo on a video call holding a fitted sheet.",
+   "aside": "He still thinks I know how.",
+   "fmt": "Siblings",
+   "partner": "Leo",
+   "kind": "post",
+   "source": "siblings"
+  },
+  {
+   "id": "S006",
+   "cast": "Rocky",
+   "twin": "Coco",
+   "mood": "Chaos",
+   "title": "Emergency meeting",
+   "parts": [
+    "me and my brother silently agreeing the broken fridge shelf was like that when we got here"
+   ],
+   "pose": "Both hold the shelf perfectly level as Mum walks past.",
+   "aside": "Nobody move.",
+   "fmt": "Siblings",
+   "partner": "Coco",
+   "kind": "post",
+   "source": "siblings"
+  },
+  {
+   "id": "S007",
+   "cast": "Ginger",
+   "twin": "Leo",
+   "mood": "Wry",
+   "title": "Family IT",
+   "parts": [
+    "my brother works in cybersecurity and still texts me “what’s the wifi password at home”"
+   ],
+   "pose": "Ginger looks up from her mug. Leo stands next to the router.",
+   "aside": "It’s been his name since 2012.",
+   "fmt": "Siblings",
+   "partner": "Leo",
+   "kind": "post",
+   "source": "siblings"
+  },
+  {
+   "id": "S008",
+   "cast": "Coco",
+   "twin": "Rocky",
+   "mood": "Dry",
+   "title": "Equal halves",
+   "parts": [
+    "when your sibling cuts the last slice and suddenly remembers you get to pick first"
+   ],
+   "pose": "Rocky squints at a sliver of pizza. Coco waits with a ruler.",
+   "aside": "A brief introduction to fractions.",
+   "fmt": "Siblings",
+   "partner": "Rocky",
+   "kind": "post",
+   "source": "siblings"
+  },
+  {
+   "id": "S009",
+   "cast": "Frankie",
+   "partner": null,
+   "mood": "Relief",
+   "title": "Results day",
+   "parts": [
+    "[Frankie at the door] “Did Mum see my marks?”",
+    "[Ginger] “Yes. I showed her mine from that year.”",
+    "[Frankie exhales. Ginger] “You owe me a lot.”"
+   ],
+   "pose": "",
+   "aside": "Older sister insurance.",
+   "fmt": "Reel",
+   "kind": "reel",
+   "source": "siblings"
+  },
+  {
+   "id": "S010",
+   "cast": "Leo",
+   "partner": null,
+   "mood": "Awkward",
+   "title": "Family pickup",
+   "parts": [
+    "[Leo outside school] “Don’t do anything embarrassing.”",
+    "[Rocky nods. They walk past Leo’s friends in silence.]",
+    "[Rocky, loudly] “Was that normal enough?”"
+   ],
+   "pose": "",
+   "aside": "Almost.",
+   "fmt": "Reel",
+   "kind": "reel",
+   "source": "siblings"
+  },
+  {
+   "id": "S011",
+   "cast": "Pablo",
+   "partner": null,
+   "mood": "Tender",
+   "title": "The new address",
+   "parts": [
+    "[Pablo moves into his first flat. Coco texts] “Send address.”",
+    "[Doorbell. A single steel spoon arrives.]",
+    "[Text] “Now stop saying you left your favourite one at home.”"
+   ],
+   "pose": "",
+   "aside": "Check the drawer, top left.",
+   "fmt": "Reel",
+   "kind": "reel",
+   "source": "siblings"
+  },
+  {
+   "id": "S012",
+   "cast": "Ginger",
+   "partner": null,
+   "mood": "Chaos",
+   "title": "The charger",
+   "parts": [
+    "[Ginger] “Are you using my charger?” [Rocky] “No.”",
+    "[She pulls the cable. Rocky’s phone slides slowly across the sofa.]",
+    "[Rocky follows it without looking up] “I’m on 3%.”"
+   ],
+   "pose": "",
+   "aside": "The cable gave him away.",
+   "fmt": "Reel",
+   "kind": "reel",
+   "source": "siblings"
+  },
+  {
+   "cast": "Frankie",
+   "twin": "Ginger",
+   "mood": "Drained",
+   "title": "The long week",
+   "parts": [
+    "me and twin trying to remember if all that happened today or yesterday"
+   ],
+   "pose": "Both on a lakeside wall at dusk. Frankie still has his work badge on. Ginger watches a single duck.",
+   "aside": "It’s Tuesday.",
+   "fmt": "Me & Twin",
+   "id": "T001",
+   "partner": "Ginger",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Rocky",
+   "twin": "Leo",
+   "mood": "Chaos",
+   "title": "The shortcut",
+   "parts": [
+    "me and bro watching the bus we got off to take a shortcut go past us again"
+   ],
+   "pose": "Rocky holds a folded map. Leo stares through the bus window at their empty seats.",
+   "aside": "We waved.",
+   "fmt": "Me & Twin",
+   "id": "T002",
+   "partner": "Leo",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Pablo",
+   "twin": "Coco",
+   "mood": "Comfort",
+   "title": "The driveway",
+   "parts": [
+    "me and twin 47 minutes after “text me when you get home”"
+   ],
+   "pose": "Parked outside Coco’s house. Both still strapped in, porch light on, takeaway bag empty.",
+   "aside": "We live six minutes apart.",
+   "fmt": "Me & Twin",
+   "id": "T003",
+   "partner": "Coco",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Ginger",
+   "twin": "Frankie",
+   "mood": "Dry",
+   "title": "Code review",
+   "parts": [
+    "us waiting for the senior dev to finish trying everything we said we already tried"
+   ],
+   "pose": "Two blank faces reflected in a dark monitor. A third mug sits by the keyboard.",
+   "aside": "He’s restarting it now.",
+   "fmt": "Me & Twin",
+   "id": "T004",
+   "partner": "Frankie",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Leo",
+   "twin": "Rocky",
+   "mood": "Awkward",
+   "title": "The other section",
+   "parts": [
+    "me and twin after loudly explaining the answer to two different versions of the exam"
+   ],
+   "pose": "Two papers marked A and B. Leo looks straight ahead. Rocky quietly folds his in half.",
+   "aside": "We both got 17.",
+   "fmt": "Me & Twin",
+   "id": "T005",
+   "partner": "Rocky",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Coco",
+   "twin": "Pablo",
+   "mood": "Bittersweet",
+   "title": "Moving day",
+   "parts": [
+    "us taking a break from packing the flat we spent two years complaining about"
+   ],
+   "pose": "Both on bare tiles sharing noodles. Two pale rectangles on the wall where the posters were.",
+   "aside": "The upstairs guy is still moving furniture.",
+   "fmt": "Me & Twin",
+   "id": "T006",
+   "partner": "Pablo",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Frankie",
+   "twin": "Pablo",
+   "mood": "Tender",
+   "title": "Quiet call",
+   "parts": [
+    "me and twin on a two hour call with roughly four minutes of conversation"
+   ],
+   "pose": "Two desks in different cities, same moon. Pablo reads. Frankie quietly folds clothes.",
+   "aside": "Stay on while I finish this?",
+   "fmt": "Me & Twin",
+   "id": "T007",
+   "partner": "Pablo",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Ginger",
+   "twin": "Coco",
+   "mood": "Relief",
+   "title": "Closing time",
+   "parts": [
+    "me and my work bestie sitting outside after being nice to people for eight hours"
+   ],
+   "pose": "Two aprons on a bench. Ginger’s eyes shut. Coco holds a chip halfway to his mouth.",
+   "aside": "Nobody ask us anything.",
+   "fmt": "Me & Twin",
+   "id": "T008",
+   "partner": "Coco",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Rocky",
+   "twin": "Frankie",
+   "mood": "Mischief",
+   "title": "The voice note",
+   "parts": [
+    "us replaying the voice note to check how loud we said their name in the background"
+   ],
+   "pose": "Both lean into one phone at full volume. Frankie covers his mouth a second too late.",
+   "aside": "Crystal clear.",
+   "fmt": "Me & Twin",
+   "id": "T009",
+   "partner": "Frankie",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Leo",
+   "twin": "Ginger",
+   "mood": "Dry",
+   "title": "The handover",
+   "parts": [
+    "me and twin meeting the three people they hired to replace us"
+   ],
+   "pose": "Two cardboard boxes by the lift. Leo counts on his paw. Ginger waits for him to get it.",
+   "aside": "Interesting budget.",
+   "fmt": "Me & Twin",
+   "id": "T010",
+   "partner": "Ginger",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Pablo",
+   "twin": "Leo",
+   "mood": "Nostalgia",
+   "title": "School gate",
+   "parts": [
+    "me and bro outside school at 25 waiting for someone to tell us to tuck our shirts in"
+   ],
+   "pose": "Both stand at the old gate, automatically adjusting their shirts. Evening light.",
+   "aside": "Same watchman. Same whistle.",
+   "fmt": "Me & Twin",
+   "id": "T011",
+   "partner": "Leo",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "cast": "Coco",
+   "twin": "Rocky",
+   "mood": "Comfort",
+   "title": "Dinner",
+   "parts": [
+    "us after spending an hour deciding where to eat and going to the same guy again"
+   ],
+   "pose": "Two stools at a street stall. The cook already has their plates ready.",
+   "aside": "He didn’t even ask.",
+   "fmt": "Me & Twin",
+   "id": "T012",
+   "partner": "Rocky",
+   "kind": "post",
+   "source": "twins"
+  },
+  {
+   "id": "H001",
+   "fmt": "Picture",
+   "cast": "Leo",
+   "mood": "Courage",
+   "title": "Open mic",
+   "parts": [
+    "I wrote my name on the list before I could ask anyone if I was good enough."
+   ],
+   "aside": "There’s a little ink on my cuff.",
+   "pose": "At the edge of an outdoor stage, clutching the pen.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "H002",
+   "fmt": "Picture",
+   "cast": "Frankie",
+   "mood": "Hope",
+   "title": "Application",
+   "parts": [
+    "I sent it with my hands shaking. It went through just the same."
+   ],
+   "aside": "The confirmation email is staying starred.",
+   "pose": "Thumb hovering above the trackpad at dawn.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "H003",
+   "fmt": "Picture",
+   "cast": "Ginger",
+   "mood": "Relief",
+   "title": "Old hobby",
+   "parts": [
+    "I bought the paints again. This time nobody gets to grade me."
+   ],
+   "aside": "I started with the expensive blue.",
+   "pose": "Sunlit meadow, a streak of blue across her cheek.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "H004",
+   "fmt": "Picture",
+   "cast": "Pablo",
+   "mood": "Nostalgia",
+   "title": "Old notebook",
+   "parts": [
+    "I found a list of things I wanted at sixteen. Two of them are ordinary Tuesdays now."
+   ],
+   "aside": "A library card and my own key.",
+   "pose": "Old notebook open on a hillside.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "H005",
+   "fmt": "Picture",
+   "cast": "Rocky",
+   "mood": "Courage",
+   "title": "First rehearsal",
+   "parts": [
+    "I was terrible at it on Thursday. I booked next Thursday too."
+   ],
+   "aside": "Same room. Slightly less audience, hopefully.",
+   "pose": "One drumstick up, the other lost in the grass.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "H006",
+   "fmt": "Picture",
+   "cast": "Coco",
+   "mood": "Comfort",
+   "title": "A better day",
+   "parts": [
+    "Yesterday I ate over the sink. Today I set the table for one."
+   ],
+   "aside": "Even got the good plate out.",
+   "pose": "Small picnic in the last patch of sunlight.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "R001",
+   "fmt": "Picture",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "title": "Caught on camera",
+   "parts": [
+    "me asking “what video” so I know how much to admit"
+   ],
+   "aside": "Was there sound?",
+   "pose": "Eyes wide, one paw quietly covering a stain.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "R002",
+   "fmt": "Picture",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "title": "Sibling evidence",
+   "parts": [
+    "my face when my sister says “ask her” and I realise we did not agree on a story"
+   ],
+   "aside": "We had the whole car ride.",
+   "pose": "Stiff smile, pupils darting left.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "R003",
+   "fmt": "Picture",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "title": "Missed call",
+   "parts": [
+    "me calling back after one ring because I was already staring at their contact"
+   ],
+   "aside": "I let it ring twice in my head.",
+   "pose": "Phone against cheek, deeply unconvincing yawn.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "R004",
+   "fmt": "Picture",
+   "cast": "Leo",
+   "mood": "Pride",
+   "title": "Production bug",
+   "parts": [
+    "me asking who approved this and seeing my own little thumbs up"
+   ],
+   "aside": "Excellent question from the team.",
+   "pose": "One raised paw freezes beside a glowing monitor.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "R005",
+   "fmt": "Picture",
+   "cast": "Pablo",
+   "mood": "Awkward",
+   "title": "The search bar",
+   "parts": [
+    "me after typing their name in the group chat instead of the search bar"
+   ],
+   "aside": "Autocorrect would like to be left out of this.",
+   "pose": "Beak open, scarf pulled over the phone.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "R006",
+   "fmt": "Picture",
+   "cast": "Coco",
+   "mood": "Mischief",
+   "title": "Leftovers",
+   "parts": [
+    "me hearing “I was saving that” with the fork still in my mouth"
+   ],
+   "aside": "I can explain half of it.",
+   "pose": "Fork suspended, cheeks full, eyes locked on the doorway.",
+   "kind": "post",
+   "source": "visual-series"
+  },
+  {
+   "id": "P-20261213-01",
+   "kind": "post",
+   "title": "Zoo Rewind 2026",
+   "cast": "Ensemble",
+   "mood": "Wry",
+   "window": [
+    "2026-12-15",
+    "2026-12-31"
+   ],
+   "pin": "2026-12-30",
+   "spec": {
+    "cast": "Leo",
+    "slides": [
+     {
+      "title": "ZOO REWIND 2026",
+      "lines": [
+       "Your year. Six animals. Nobody asked."
+      ],
+      "portrait": "crew"
+     },
+     {
+      "title": "Leo",
+      "cast": "Leo",
+      "lines": [
+       "Times I was right: 365",
+       "Times someone agreed: 2",
+       "Top phrase: \"As I said earlier\""
+      ]
+     },
+     {
+      "title": "Frankie",
+      "cast": "Frankie",
+      "lines": [
+       "Drafts written: 1,204",
+       "Drafts sent: 37",
+       "Top phrase: \"no worries if not!!\""
+      ]
+     },
+     {
+      "title": "Rocky",
+      "cast": "Rocky",
+      "lines": [
+       "Plans made: 88",
+       "Plans completed: 1 (lunch)",
+       "Hobbies started: 9. Equipment bought: for all 9."
+      ]
+     },
+     {
+      "title": "Ginger",
+      "cast": "Ginger",
+      "lines": [
+       "Phone calls answered: 3",
+       "All three were to cancel something.",
+       "Top genre: sighs"
+      ]
+     },
+     {
+      "title": "Pablo",
+      "cast": "Pablo",
+      "lines": [
+       "Questions asked: 4,812",
+       "Answered: 0",
+       "Most replayed thought: \"Is a year long, or are we just slow?\""
+      ]
+     },
+     {
+      "title": "Coco",
+      "cast": "Coco",
+      "lines": [
+       "Naps: yes",
+       "Snacks: also yes",
+       "Personality: already lying down"
+      ]
+     },
+     {
+      "title": "See you in 2027.",
+      "lines": [
+       "Same nonsense. New calendar."
+      ],
+      "portrait": "crew"
+     }
+    ],
+    "caption": "Six animals. One year. Zero personal growth. Which slide was your 2026?",
+    "alt": "Eight-slide year-in-review carousel. Six cartoon animals each get a card of silly, made-up statistics. The first and last slides show all six together.",
+    "send_to": "the group chat, to argue about which slide is whose"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-02",
+   "kind": "post",
+   "title": "Zoo-maxxing",
+   "cast": "Ensemble",
+   "mood": "Mischief",
+   "window": [
+    "2026-12-14",
+    "2027-03-31"
+   ],
+   "spec": {
+    "cast": "Coco",
+    "slides": [
+     {
+      "title": "Everyone's maxxing something.",
+      "lines": [
+       "Six animals. Six routines."
+      ],
+      "portrait": "crew"
+     },
+     {
+      "title": "SLEEPMAXXING",
+      "cast": "Coco",
+      "lines": [
+       "Coco. Since before it had a name."
+      ]
+     },
+     {
+      "title": "BACKUP-PLAN-MAXXING",
+      "cast": "Frankie",
+      "lines": [
+       "Frankie. Plan B through Plan K, laminated."
+      ]
+     },
+     {
+      "title": "SIDE-QUEST-MAXXING",
+      "cast": "Rocky",
+      "lines": [
+       "Rocky. Went out for milk.",
+       "Came back with a kayak paddle.",
+       "No milk."
+      ]
+     },
+     {
+      "title": "SILENCE-MAXXING",
+      "cast": "Ginger",
+      "lines": [
+       "Ginger. Aeroplane mode. On the ground."
+      ]
+     },
+     {
+      "title": "FEEDBACK-MAXXING",
+      "cast": "Leo",
+      "lines": [
+       "Leo. Accepts all feedback.",
+       "Implements his own."
+      ]
+     },
+     {
+      "title": "WONDER-MAXXING",
+      "cast": "Pablo",
+      "lines": [
+       "Pablo. 8:01 AM.",
+       "Already questioning the toaster."
+      ]
+     }
+    ],
+    "caption": "Pick your maxxing. Coco says he got there first.",
+    "alt": "Seven-slide carousel. Each of six cartoon animals has a 'maxxing' habit, from Coco's sleepmaxxing to Pablo questioning the toaster at 8 AM.",
+    "send_to": "the friend whose whole personality is one of these"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-03",
+   "kind": "post",
+   "title": "Advice Animals: Leo",
+   "cast": "Leo",
+   "mood": "Pride",
+   "series": "advice",
+   "spec": {
+    "cast": "Leo",
+    "slides": [
+     {
+      "type": "macro",
+      "top": "Lost the argument",
+      "bottom": "Rephrased their point. Won it."
+     }
+    ],
+    "caption": "He'll be accepting congratulations in the comments.",
+    "alt": "Cartoon lion with crossed arms. Top text: lost the argument. Bottom text: rephrased their point, won it.",
+    "send_to": "the friend who wins arguments they were losing"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-04",
+   "kind": "post",
+   "title": "Advice Animals: Frankie",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "series": "advice",
+   "spec": {
+    "cast": "Frankie",
+    "slides": [
+     {
+      "type": "macro",
+      "top": "Gets \"can we talk later?\"",
+      "bottom": "Deep-cleans room in case it's a video call"
+     }
+    ],
+    "caption": "It was a text. It stayed a text. The room has never looked better.",
+    "alt": "Cartoon frog in a green hoodie. Top text: gets 'can we talk later?' Bottom text: deep-cleans room in case it's a video call.",
+    "send_to": "the friend who panics at 'can we talk?'"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-05",
+   "kind": "post",
+   "title": "Advice Animals: Rocky",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "series": "advice",
+   "spec": {
+    "cast": "Rocky",
+    "slides": [
+     {
+      "type": "macro",
+      "top": "Buys a plant to prove he can look after things",
+      "bottom": "Plant learns to look after itself"
+     }
+    ],
+    "caption": "Thriving. Without him.",
+    "alt": "Cartoon raccoon leaning back with a smug grin. Top text: buys a plant to prove he can look after things. Bottom text: plant learns to look after itself.",
+    "send_to": "the friend whose plant survives without them"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-06",
+   "kind": "post",
+   "title": "Advice Animals: Ginger",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "series": "advice",
+   "spec": {
+    "cast": "Ginger",
+    "slides": [
+     {
+      "type": "macro",
+      "top": "Ignores the group chat for three days",
+      "bottom": "Knows exactly who said what"
+     }
+    ],
+    "caption": "She has screenshots. She will never use them. She has them.",
+    "alt": "Orange tabby cat with a sideways glance. Top text: ignores the group chat for three days. Bottom text: knows exactly who said what.",
+    "send_to": "the friend who never replies but knows everything"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-07",
+   "kind": "post",
+   "title": "Advice Animals: Pablo",
+   "cast": "Pablo",
+   "mood": "Wry",
+   "series": "advice",
+   "spec": {
+    "cast": "Pablo",
+    "slides": [
+     {
+      "type": "macro",
+      "top": "Asked \"how are you?\"",
+      "bottom": "Still thinking"
+     }
+    ],
+    "caption": "Fine, probably. Define fine.",
+    "alt": "Cartoon penguin in a red scarf, deep in thought. Top text: asked 'how are you?' Bottom text: still thinking.",
+    "send_to": "the friend who answers 'how are you' with a TED talk, or never"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-08",
+   "kind": "post",
+   "title": "Advice Animals: Coco",
+   "cast": "Coco",
+   "mood": "Tender",
+   "series": "advice",
+   "spec": {
+    "cast": "Coco",
+    "slides": [
+     {
+      "type": "macro",
+      "top": "Friend says \"I'm fine\" in a not-fine voice",
+      "bottom": "Says nothing. Slides the fries over."
+     }
+    ],
+    "caption": "No follow-up questions. Just fries.",
+    "alt": "Relaxed brown bear with a burger. Top text: friend says 'I'm fine' in a not-fine voice. Bottom text: says nothing, slides the fries over.",
+    "send_to": "the friend who shows up without asking questions"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-09",
+   "kind": "post",
+   "title": "Leo's meeting phrases",
+   "cast": "Leo",
+   "mood": "Pride",
+   "spec": {
+    "cast": "Leo",
+    "slides": [
+     {
+      "title": "Leo's phrases for sounding confident in meetings",
+      "align": "l",
+      "lines": [
+       "1. \"Per my last thought.\"",
+       "2. \"Let's circle back to me.\"",
+       "3. \"I'll allow it.\"",
+       "4. \"Great question. Next.\"",
+       "5. \"I was about to say that.\""
+      ]
+     }
+    ],
+    "caption": "Leo is available for coaching. Leo has not been asked.",
+    "alt": "Cartoon lion under a list of five confident but terrible meeting phrases.",
+    "send_to": "the colleague who says 'let's take this offline'"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-10",
+   "kind": "post",
+   "title": "Frankie's canon events",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "spec": {
+    "cast": "Frankie",
+    "slides": [
+     {
+      "title": "Frankie's canon events",
+      "lines": [
+       "They were always going to happen."
+      ]
+     },
+     {
+      "lines": [
+       "Walking in step with a stranger for an entire corridor."
+      ]
+     },
+     {
+      "lines": [
+       "The waiter clears your plate while you're saving the best bite for last."
+      ]
+     },
+     {
+      "lines": [
+       "Arriving ten minutes early, so you walk round the block to arrive on time."
+      ]
+     },
+     {
+      "lines": [
+       "\"Mum: Did you eat?\" popping up while you share your screen."
+      ]
+     },
+     {
+      "lines": [
+       "Canon events. Not my fault.",
+       "Still replaying every one."
+      ]
+     }
+    ],
+    "caption": "The corridor one lasted 40 metres. He counted.",
+    "alt": "Six-slide carousel. A cartoon frog in a hoodie lists small unavoidable awkward moments, then admits he's still replaying them.",
+    "send_to": "the friend who still brings up the plate thing"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-11",
+   "kind": "post",
+   "title": "Every group chat has these six",
+   "cast": "Ensemble",
+   "mood": "Wry",
+   "pin": "2026-12-14",
+   "spec": {
+    "cast": "Leo",
+    "slides": [
+     {
+      "type": "chat",
+      "header": "EVERY GROUP CHAT HAS THESE SIX",
+      "chat": [
+       [
+        "Leo",
+        "made the group, mentions it weekly"
+       ],
+       [
+        "Frankie",
+        "\"is everyone okay?\" after four minutes of silence"
+       ],
+       [
+        "Rocky",
+        "\"trust me\" before every idea"
+       ],
+       [
+        "Ginger",
+        "reads everything, replies to nothing"
+       ],
+       [
+        "Pablo",
+        "sends a voice note about the meaning of brunch"
+       ],
+       [
+        "Coco",
+        "only types when food is mentioned"
+       ]
+      ]
+     }
+    ],
+    "caption": "Not saying who. You already know who.",
+    "alt": "Six cartoon animals listed like a group chat, each labelled with a role: the founder, the worrier, the 'trust me' one, the silent reader, the voice-note philosopher and the one who only appears for food.",
+    "send_to": "the group chat itself"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261213-12",
+   "kind": "post",
+   "title": "The hike",
+   "cast": "Ensemble",
+   "mood": "Chaos",
+   "spec": {
+    "cast": "Rocky",
+    "slides": [
+     {
+      "type": "chat",
+      "header": "the zoo (6)",
+      "chat": [
+       [
+        "Rocky",
+        "who wants to go on a hike saturday"
+       ],
+       [
+        "Frankie",
+        "how long is it"
+       ],
+       [
+        "Frankie",
+        "is there signal"
+       ],
+       [
+        "Frankie",
+        "what if it rains"
+       ],
+       [
+        "Frankie",
+        "I'm in"
+       ],
+       [
+        "Leo",
+        "I'll lead"
+       ]
+      ]
+     },
+     {
+      "type": "chat",
+      "header": "the zoo (6)",
+      "chat": [
+       [
+        "Ginger",
+        "I'll be ill"
+       ],
+       [
+        "Pablo",
+        "why do we walk in a circle to end up where we started"
+       ],
+       [
+        "Rocky",
+        "it's not a circle it's a loop"
+       ],
+       [
+        "Pablo",
+        "that's worse"
+       ]
+      ]
+     },
+     {
+      "type": "chat",
+      "header": "the zoo (6)",
+      "chat": [
+       [
+        "Coco",
+        "is there a snack stop"
+       ],
+       [
+        "Rocky",
+        "the hike is to the snack stop"
+       ],
+       [
+        "Coco",
+        "I'm in"
+       ],
+       [
+        "Ginger",
+        "I've recovered"
+       ]
+      ]
+     }
+    ],
+    "caption": "The hike was 400 metres. The snack stop was two hours.",
+    "alt": "Three screenshots of a cartoon group chat. Rocky proposes a hike, Frankie worries, Ginger says she'll be ill, Pablo questions loops, and everyone joins once there's a snack stop, including Ginger.",
+    "send_to": "whoever organises every plan in your group"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "R-20261213-01",
+   "kind": "reel",
+   "title": "Cart council",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "spec": {
+    "hook": "me deciding if I need a ₹2,999 cloud lamp",
+    "hook_until": 2.6,
+    "cover_text": "Do I need it?",
+    "cover_cast": [
+     "Rocky",
+     "Ginger",
+     "Coco"
+    ],
+    "beats": [
+     {
+      "start": 0,
+      "end": 1.6,
+      "cast": "Rocky",
+      "shot": "medium",
+      "motion": "pop",
+      "label": "₹2,999",
+      "line": "Add to cart.",
+      "speaker": "Rocky",
+      "sfx": "pop"
+     },
+     {
+      "start": 1.6,
+      "end": 3.8,
+      "cast": "Frankie",
+      "shot": "close",
+      "motion": "pop",
+      "line": "What if it doesn't match a room we don't have yet?",
+      "speaker": "Frankie",
+      "sfx": "tick"
+     },
+     {
+      "start": 3.8,
+      "end": 5.8,
+      "cast": "Leo",
+      "shot": "close",
+      "motion": "push",
+      "line": "A man of taste deserves good lighting.",
+      "speaker": "Leo",
+      "sfx": "tick"
+     },
+     {
+      "start": 5.8,
+      "end": 8.0,
+      "cast": "Pablo",
+      "shot": "close",
+      "motion": "push",
+      "line": "Is a lamp a purchase… or a mood you can switch off?",
+      "speaker": "Pablo",
+      "sfx": "tick"
+     },
+     {
+      "start": 8.0,
+      "end": 9.4,
+      "cast": "Ginger",
+      "shot": "close",
+      "motion": "still",
+      "line": "You have a lamp.",
+      "speaker": "Ginger",
+      "sfx": "thud"
+     },
+     {
+      "start": 9.4,
+      "end": 10.8,
+      "cast": "Coco",
+      "shot": "medium",
+      "motion": "still",
+      "board": "Coco is asleep under the lamp you already own.",
+      "sfx": "snore"
+     },
+     {
+      "start": 10.8,
+      "end": 12.8,
+      "cast": "Rocky",
+      "shot": "close",
+      "motion": "push",
+      "board": "Free delivery on orders above ₹3,000",
+      "sfx": "ding"
+     },
+     {
+      "start": 12.8,
+      "end": 14.6,
+      "cast": [
+       "Rocky",
+       "Ginger"
+      ],
+      "motion": "still",
+      "board": "Rocky added the matching cloud rug.",
+      "sfx": "chime"
+     }
+    ],
+    "caption": "He now owns a cloud lamp and a cloud rug. The room is still theoretical.",
+    "send_to": "the friend with forty things in their cart"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "R-20261213-02",
+   "kind": "reel",
+   "title": "You're late",
+   "cast": "Ensemble",
+   "mood": "Wry",
+   "pin": "2026-12-14",
+   "spec": {
+    "hook": "walking into the friend group 20 minutes late",
+    "hook_until": 2.4,
+    "cover_text": "you're late",
+    "cover_cast": [
+     "Leo",
+     "Frankie",
+     "Coco"
+    ],
+    "beats": [
+     {
+      "start": 0,
+      "end": 2.0,
+      "cast": "Leo",
+      "shot": "medium",
+      "motion": "pop",
+      "line": "You're late. I've ordered for you.",
+      "speaker": "Leo",
+      "sfx": "pop"
+     },
+     {
+      "start": 2.0,
+      "end": 4.0,
+      "cast": "Frankie",
+      "shot": "close",
+      "motion": "shake",
+      "board": "holding a MISSING poster",
+      "line": "Oh good. I'd started on the poster.",
+      "speaker": "Frankie",
+      "sfx": "whoosh"
+     },
+     {
+      "start": 4.0,
+      "end": 5.7,
+      "cast": "Rocky",
+      "shot": "close",
+      "motion": "push",
+      "line": "Perfect. You're the getaway driver.",
+      "speaker": "Rocky",
+      "sfx": "tick"
+     },
+     {
+      "start": 5.7,
+      "end": 7.2,
+      "cast": "Ginger",
+      "shot": "close",
+      "motion": "still",
+      "board": "Ginger has acknowledged you.",
+      "sfx": "none"
+     },
+     {
+      "start": 7.2,
+      "end": 9.0,
+      "cast": "Pablo",
+      "shot": "close",
+      "motion": "push",
+      "line": "Are you late… or were we early?",
+      "speaker": "Pablo",
+      "sfx": "tick"
+     },
+     {
+      "start": 9.0,
+      "end": 12.0,
+      "cast": "Coco",
+      "shot": "medium",
+      "motion": "push",
+      "board": "Coco moves his pillow off the seat he saved for you.",
+      "sfx": "pop",
+      "sfx_at": 0.8
+     }
+    ],
+    "caption": "Leo ordered you the soup. You don't like the soup. You're having the soup.",
+    "send_to": "the friend who is always late"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "R-20261213-03",
+   "kind": "reel",
+   "title": "One more",
+   "cast": "Pablo",
+   "partner": "Coco",
+   "mood": "Tender",
+   "spec": {
+    "hook": "\"one more reel\"",
+    "hook_until": 2.0,
+    "cover_text": "one more",
+    "cover_cast": [
+     "Pablo",
+     "Coco"
+    ],
+    "beats": [
+     {
+      "start": 0,
+      "end": 2.0,
+      "cast": "Pablo",
+      "shot": "close",
+      "motion": "push",
+      "bg": "night",
+      "label": "1:04 AM",
+      "line": "One more.",
+      "speaker": "Pablo",
+      "sfx": "tick"
+     },
+     {
+      "start": 2.0,
+      "end": 4.0,
+      "cast": "Pablo",
+      "shot": "close",
+      "motion": "push",
+      "bg": "night",
+      "label": "1:37 AM",
+      "line": "One more.",
+      "speaker": "Pablo",
+      "sfx": "tick"
+     },
+     {
+      "start": 4.0,
+      "end": 6.0,
+      "cast": "Pablo",
+      "shot": "close",
+      "motion": "push",
+      "bg": "night",
+      "label": "2:12 AM",
+      "line": "One more… then what?",
+      "speaker": "Pablo",
+      "sfx": "tick"
+     },
+     {
+      "start": 6.0,
+      "end": 8.6,
+      "cast": "Coco",
+      "shot": "medium",
+      "motion": "still",
+      "bg": "night",
+      "board": "Coco turns the phone face down. Pillow in its place.",
+      "sfx": "thud"
+     },
+     {
+      "start": 8.6,
+      "end": 10.4,
+      "cast": "Pablo",
+      "shot": "close",
+      "motion": "still",
+      "bg": "night",
+      "line": "What if I miss something?",
+      "speaker": "Pablo",
+      "sfx": "none"
+     },
+     {
+      "start": 10.4,
+      "end": 12.4,
+      "cast": "Coco",
+      "shot": "close",
+      "motion": "still",
+      "bg": "night",
+      "line": "You will. Goodnight.",
+      "speaker": "Coco",
+      "sfx": "none"
+     },
+     {
+      "start": 12.4,
+      "end": 13.2,
+      "bg": "black",
+      "sfx": "click"
+     },
+     {
+      "start": 13.2,
+      "end": 15.4,
+      "bg": "black",
+      "card": "This was your one more.",
+      "sfx": "snore"
+     }
+    ],
+    "caption": "Pablo has questions. Coco has a bedtime.",
+    "send_to": "the friend who is up at 2 AM"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "R-20261213-04",
+   "kind": "reel",
+   "title": "Three steps",
+   "cast": "Leo",
+   "partner": "Frankie",
+   "mood": "Pride",
+   "spec": {
+    "hook": "Leo's 3-step guide to never being wrong",
+    "hook_until": 2.4,
+    "cover_text": "never wrong",
+    "cover_cast": [
+     "Leo"
+    ],
+    "beats": [
+     {
+      "start": 0,
+      "end": 1.8,
+      "cast": "Leo",
+      "shot": "medium",
+      "motion": "pop",
+      "sfx": "pop"
+     },
+     {
+      "start": 1.8,
+      "end": 3.8,
+      "cast": "Leo",
+      "shot": "medium",
+      "motion": "push",
+      "board": "Step 1: Have an opinion.",
+      "sfx": "marker"
+     },
+     {
+      "start": 3.8,
+      "end": 5.8,
+      "cast": "Leo",
+      "shot": "close",
+      "motion": "still",
+      "board": "Step 2: Wait for someone else to be right.",
+      "sfx": "marker"
+     },
+     {
+      "start": 5.8,
+      "end": 7.8,
+      "cast": "Leo",
+      "shot": "close",
+      "motion": "push",
+      "board": "Step 3: Say \"that's what I said.\"",
+      "sfx": "marker"
+     },
+     {
+      "start": 7.8,
+      "end": 9.8,
+      "cast": "Frankie",
+      "shot": "close",
+      "motion": "pop",
+      "line": "You said the opposite.",
+      "speaker": "Frankie",
+      "sfx": "pop"
+     },
+     {
+      "start": 9.8,
+      "end": 12.2,
+      "cast": [
+       "Leo",
+       "Frankie"
+      ],
+      "motion": "still",
+      "board": "Step 4: Leave.",
+      "sfx": "whoosh",
+      "sfx_at": 0.6
+     }
+    ],
+    "caption": "Leo will be taking no questions. Leo has left.",
+    "send_to": "the friend who is never wrong"
+   },
+   "source": "trend-remixes"
+  },
+  {
+   "id": "R-20261213-05",
+   "kind": "reel",
+   "title": "Resolutions, day 3",
+   "cast": "Ensemble",
+   "mood": "Relief",
+   "window": [
+    "2027-01-01",
+    "2027-01-05"
+   ],
+   "pin": "2027-01-03",
+   "spec": {
+    "hook": "New Year's resolutions: day 3",
+    "hook_until": 2.2,
+    "cover_text": "day 3",
+    "cover_cast": [
+     "Coco"
+    ],
+    "beats": [
+     {
+      "start": 0,
+      "end": 2.2,
+      "cast": "Leo",
+      "shot": "close",
+      "motion": "pop",
+      "board": "Resolution: listen more.\nDay 3: one finger already raised.",
+      "sfx": "whoosh"
+     },
+     {
+      "start": 2.2,
+      "end": 4.4,
+      "cast": "Frankie",
+      "shot": "close",
+      "motion": "pop",
+      "board": "Resolution: reply faster.\nDay 3: typing since 1 January.",
+      "sfx": "whoosh"
+     },
+     {
+      "start": 4.4,
+      "end": 6.6,
+      "cast": "Rocky",
+      "shot": "close",
+      "motion": "pop",
+      "board": "Resolution: read 52 books.\nDay 3: bought 52 books. Reading the receipt.",
+      "sfx": "whoosh"
+     },
+     {
+      "start": 6.6,
+      "end": 8.8,
+      "cast": "Ginger",
+      "shot": "close",
+      "motion": "pop",
+      "board": "Resolution: be more social.\nDay 3: replied \"lol\" once. Lying down.",
+      "sfx": "whoosh"
+     },
+     {
+      "start": 8.8,
+      "end": 11.0,
+      "cast": "Pablo",
+      "shot": "close",
+      "motion": "pop",
+      "board": "Resolution: live in the moment.\nDay 3: still choosing which one.",
+      "sfx": "whoosh"
+     },
+     {
+      "start": 11.0,
+      "end": 14.2,
+      "cast": "Coco",
+      "shot": "close",
+      "motion": "push",
+      "board": "Resolution: none.\nDay 3: thriving.",
+      "sfx": "chime"
+     }
+    ],
+    "caption": "Coco peaked on 1 January and has stayed there.",
+    "send_to": "the group chat, on 3 January"
+   },
+   "source": "trend-remixes"
+  }
+ ]
+}
