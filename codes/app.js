@@ -28,8 +28,8 @@ function defaults(x){
 }
 function filtered(){
   const q=$('query').value.toLowerCase().trim()
-  return ideas.filter(x=>['fmt','cast','mood'].every(k=>!$(k).value||x[k]===$(k).value||(k==='cast'&&x.twin===$(k).value))
-    && [x.id,x.title,x.parts.join(' '),db[x.id]?.copy].join(' ').toLowerCase().includes(q))
+  return ideas.filter(x=>['fmt','cast','mood'].every(k=>!$(k).value||x[k]===$(k).value||(k==='cast'&&(x.twin||x.partner)===$(k).value))
+    && [x.id,x.id.startsWith('S')?'siblings':'',x.title,x.parts.join(' '),db[x.id]?.copy].join(' ').toLowerCase().includes(q))
 }
 function list(){
   const hits=filtered()
@@ -176,10 +176,10 @@ function plan(){
 }
 function promptText(x=current,topic=$('topic').value,old=$('copy').value){
   return ['Write one original English Instagram '+x.fmt+' for The Unfiltered Zoo. Audience roughly 12–32, centered on 22.',
-    voices[x.cast],x.twin?voices[x.twin]:'', 'Mood: '+x.mood+'. Situation: '+(topic||x.title),
+    voices[x.cast],(x.twin||x.partner)?voices[x.twin||x.partner]:'',x.id.startsWith('S')?'Sibling POV skit. Keep both characters in the scene. No permanent family lore.':'', 'Mood: '+x.mood+'. Situation: '+(topic||x.title),
     'Use one telling physical detail and one thought someone might text a friend but avoid saying out loud. No generic motivation, engagement bait, private names or copied memes. Let tender moments stay tender. Try three angles silently, return the strongest.',
     'Avoid repeating this draft: '+old.slice(0,1200),
-    {'Me & Twin':'One brief lowercase line starting with me and twin or us. Let their silent reaction finish the joke. Describe both in one scene with logo in the header.',Picture:'1–5 short lines, 32 words total maximum, one surprising last line.',Carousel:'3–5 slides, one line per slide, change the meaning on the final swipe.',Reel:'Exactly 3 beats. Include [action] and spoken lines. Open, turn, hold.'}[x.fmt],
+    {Siblings:'One short sibling POV caption. Let the shared reaction finish the joke.', 'Me & Twin':'One brief lowercase line starting with me and twin or us. Let their silent reaction finish the joke. Describe both in one scene with logo in the header.',Picture:'1–5 short lines, 32 words total maximum, one surprising last line.',Carousel:'3–5 slides, one line per slide, change the meaning on the final swipe.',Reel:'Exactly 3 beats. Include [action] and spoken lines. Open, turn, hold.'}[x.fmt],
     'Return ONLY JSON with keys "parts" (array of strings), "pose" (expression, gesture, prop, logo clear at top), "caption" (one fresh English aside plus up to three relevant hashtags).'].join('\n')
 }
 function validDraft(d){
@@ -253,7 +253,7 @@ async function pack(){
 }
 async function init(){
   const bank=await (await fetch('/library')).json()
-  ideas=bank.ideas.concat(twinIdeas); voices=bank.voices
+  ideas=bank.ideas.concat(twinIdeas,siblingIdeas); voices=bank.voices
   for(const k of ['fmt','cast','mood']){
     for(const s of [...new Set(ideas.map(x=>x[k]))].sort())$(k).add(new Option(s,s))
     $(k).onchange=list
@@ -289,7 +289,173 @@ async function init(){
   openIdea(ideas.find(x=>x.id==='Z076')||ideas[0])
   window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=true}})
 }
-function pairName(x){return x.twin?x.cast+' + '+x.twin:x.cast}
+function pairName(x){return (x.twin||x.partner)?x.cast+' + '+(x.twin||x.partner):x.cast}
+const siblingIdeas=[
+  {
+    "id": "S001",
+    "cast": "Ginger",
+    "twin": "Rocky",
+    "mood": "Dry",
+    "title": "Door policy",
+    "parts": [
+      "my brother came into my room, turned the light on, looked at me and left the door open"
+    ],
+    "pose": "Ginger under a blanket, Rocky already halfway down the hall.",
+    "aside": "A very productive visit.",
+    "fmt": "Siblings"
+  },
+  {
+    "id": "S002",
+    "cast": "Leo",
+    "twin": "Frankie",
+    "mood": "Pride",
+    "title": "The remote",
+    "parts": [
+      "being the oldest meant I got to pick what we watched until he learnt how to read “skip intro”"
+    ],
+    "pose": "Leo gripping the remote. Frankie pointing at the countdown.",
+    "aside": "I used to tell him it was an ad.",
+    "fmt": "Siblings"
+  },
+  {
+    "id": "S003",
+    "cast": "Coco",
+    "twin": "Ginger",
+    "mood": "Tender",
+    "title": "The apology",
+    "parts": [
+      "my sister and I haven’t spoken since lunch but she just slid a plate of cut mango through the door"
+    ],
+    "pose": "Coco on the floor. One paw and a plate visible through the gap.",
+    "aside": "She gave me the seed too.",
+    "fmt": "Siblings"
+  },
+  {
+    "id": "S004",
+    "cast": "Frankie",
+    "twin": "Rocky",
+    "mood": "Awkward",
+    "title": "The alibi",
+    "parts": [
+      "when Mum asks what time we got home and my brother starts with “which version did you hear”"
+    ],
+    "pose": "Frankie stares straight at Rocky. Rocky is still wearing one shoe.",
+    "aside": "We were four minutes late.",
+    "fmt": "Siblings"
+  },
+  {
+    "id": "S005",
+    "cast": "Pablo",
+    "twin": "Leo",
+    "mood": "Nostalgia",
+    "title": "Shared room",
+    "parts": [
+      "we spent 15 years asking for separate rooms and now he calls me to sit on the phone while he folds laundry"
+    ],
+    "pose": "Pablo beside an empty bunk. Leo on a video call holding a fitted sheet.",
+    "aside": "He still thinks I know how.",
+    "fmt": "Siblings"
+  },
+  {
+    "id": "S006",
+    "cast": "Rocky",
+    "twin": "Coco",
+    "mood": "Chaos",
+    "title": "Emergency meeting",
+    "parts": [
+      "me and my brother silently agreeing the broken fridge shelf was like that when we got here"
+    ],
+    "pose": "Both hold the shelf perfectly level as Mum walks past.",
+    "aside": "Nobody move.",
+    "fmt": "Siblings"
+  },
+  {
+    "id": "S007",
+    "cast": "Ginger",
+    "twin": "Leo",
+    "mood": "Wry",
+    "title": "Family IT",
+    "parts": [
+      "my brother works in cybersecurity and still texts me “what’s the wifi password at home”"
+    ],
+    "pose": "Ginger looks up from her mug. Leo stands next to the router.",
+    "aside": "It’s been his name since 2012.",
+    "fmt": "Siblings"
+  },
+  {
+    "id": "S008",
+    "cast": "Coco",
+    "twin": "Rocky",
+    "mood": "Dry",
+    "title": "Equal halves",
+    "parts": [
+      "when your sibling cuts the last slice and suddenly remembers you get to pick first"
+    ],
+    "pose": "Rocky squints at a sliver of pizza. Coco waits with a ruler.",
+    "aside": "A brief introduction to fractions.",
+    "fmt": "Siblings"
+  },
+  {
+    "id": "S009",
+    "cast": "Frankie",
+    "partner": "Ginger",
+    "mood": "Relief",
+    "title": "Results day",
+    "parts": [
+      "[Frankie at the door] “Did Mum see my marks?”",
+      "[Ginger] “Yes. I showed her mine from that year.”",
+      "[Frankie exhales. Ginger] “You owe me a lot.”"
+    ],
+    "pose": "",
+    "aside": "Older sister insurance.",
+    "fmt": "Reel"
+  },
+  {
+    "id": "S010",
+    "cast": "Leo",
+    "partner": "Rocky",
+    "mood": "Awkward",
+    "title": "Family pickup",
+    "parts": [
+      "[Leo outside school] “Don’t do anything embarrassing.”",
+      "[Rocky nods. They walk past Leo’s friends in silence.]",
+      "[Rocky, loudly] “Was that normal enough?”"
+    ],
+    "pose": "",
+    "aside": "Almost.",
+    "fmt": "Reel"
+  },
+  {
+    "id": "S011",
+    "cast": "Pablo",
+    "partner": "Coco",
+    "mood": "Tender",
+    "title": "The new address",
+    "parts": [
+      "[Pablo moves into his first flat. Coco texts] “Send address.”",
+      "[Doorbell. A single steel spoon arrives.]",
+      "[Text] “Now stop saying you left your favourite one at home.”"
+    ],
+    "pose": "",
+    "aside": "Check the drawer, top left.",
+    "fmt": "Reel"
+  },
+  {
+    "id": "S012",
+    "cast": "Ginger",
+    "partner": "Rocky",
+    "mood": "Chaos",
+    "title": "The charger",
+    "parts": [
+      "[Ginger] “Are you using my charger?” [Rocky] “No.”",
+      "[She pulls the cable. Rocky’s phone slides slowly across the sofa.]",
+      "[Rocky follows it without looking up] “I’m on 3%.”"
+    ],
+    "pose": "",
+    "aside": "The cable gave him away.",
+    "fmt": "Reel"
+  }
+]
 const twinIdeas=[
   {
     "cast": "Frankie",

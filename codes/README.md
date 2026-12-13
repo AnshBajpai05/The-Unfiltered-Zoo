@@ -28,8 +28,10 @@ Search or filter first. **Plan 7 days** uses up to seven unused matches, one per
 
 - **ChatGPT** — Expand Write a fresh take. Optionally enter a new situation, copy the prompt, paste it in ChatGPT, then paste the JSON response back and click Review draft. This shares the selected voice brief and copy with ChatGPT only if you paste them. Free usage limits may apply.
 - **Optional local generation** — Install [Ollama](https://ollama.com/) and run `ollama pull qwen2.5:3b` once. Keep Ollama running on its default loopback port. This model requires a multi-GB download and adequate RAM. Use local AI for a suggestion or draft up to seven untouched planned items from the queue. Batch uses the earliest eligible items across all filters, skips similar copy and never approves. The model is separate from ChatGPT. Review wording, English, claims, slide count and text fit yourself. Similarity checks use word overlap and can miss paraphrases.
-- Without a model, the 162 English drafts, planning, manual editing and export work offline. Edits stay attached to the source ID. Restart for changes to the repository library. The source Markdown is never rewritten.
+- Without a model, the 174 English drafts, planning, manual editing and export work offline. Edits stay attached to the source ID. Restart for changes to the repository library. The source Markdown is never rewritten.
 
 ## Development
 
 Keep the server on loopback. Only listed files and the local model endpoint are served. For the optional smoke test, run the server first, install Playwright and Chromium in a development environment, then run `python check.py`. The test uses an isolated browser profile and mocks batch generation.
+
+Search **siblings** for eight paired pictures and four Reel scripts. Edit the siblingIdeas array in app.js and the [series guide](../06_Content_Bank/03_Sibling_Memes/README.md) together.

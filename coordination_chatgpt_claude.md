@@ -15,6 +15,10 @@ Start each session by reading the latest version of this file on the shared bran
 
 If a Reel needs stills, Claude sends ChatGPT the cast, framing, expressions, continuity details, transparent background needs and shot IDs. ChatGPT returns the file paths and revision. Claude checks them against the cut. For a post adapted into a Reel, keep the original post intact and give the Reel its own linked ID and a new payoff.
 
+## Sibling memes
+
+Use the [sibling series](06_Content_Bank/03_Sibling_Memes/README.md). ChatGPT owns S001–S008 pictures and Claude owns S009–S012 Reels. Treat the characters as actors in sibling POV sketches. Claim individual IDs below when work starts.
+
 ## Work log
 
 Suggested first collaboration, pending the creator’s go-ahead. No assets have been produced for these entries.
