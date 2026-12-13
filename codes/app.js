@@ -24,18 +24,18 @@ function similarity(a,b){
 }
 function defaults(x){
   const tag={Picture:'',Carousel:'Swipe through →',Reel:''}[x.fmt]
-  return {...x,copy:x.parts.join('\n'),caption:x.title+'. '+tag+'\n\n#TheUnfilteredZoo #'+x.cast,date:'',status:'Draft'}
+  return {...x,copy:x.parts.join('\n'),caption:(x.aside||x.title+'. '+tag)+'\n\n#TheUnfilteredZoo #'+x.cast,date:'',status:'Draft'}
 }
 function filtered(){
   const q=$('query').value.toLowerCase().trim()
-  return ideas.filter(x=>['fmt','cast','mood'].every(k=>!$(k).value||x[k]===$(k).value)
+  return ideas.filter(x=>['fmt','cast','mood'].every(k=>!$(k).value||x[k]===$(k).value||(k==='cast'&&x.twin===$(k).value))
     && [x.id,x.title,x.parts.join(' '),db[x.id]?.copy].join(' ').toLowerCase().includes(q))
 }
 function list(){
   const hits=filtered()
   $('results').replaceChildren()
   $('total').textContent=hits.length+' ideas'
-  for(const x of hits)button(x.id+' · '+x.title+'\n'+x.cast+' / '+x.fmt,()=>openIdea(x),'results',x===current?'selected':'')
+  for(const x of hits)button(x.id+' · '+x.title+'\n'+pairName(x)+' / '+x.fmt,()=>openIdea(x),'results',x===current?'selected':'')
 }
 function openIdea(x){
   if(dirty&&!confirm('Discard unsaved changes?'))return
@@ -46,15 +46,21 @@ function openIdea(x){
   for(const k of ['portrait','topic','reply'])$(k).value=''
   const data=db[x.id]||defaults(x)
   for(const k of fields)$(k).value=data[k]
+  $('layout').parentElement.hidden=x.fmt!=='Picture'
+  $('layout').parentElement.style.display=x.fmt==='Picture'?'block':'none'
+  $('layout').value=data.layout||'card'
   $('title').textContent=x.title
-  $('label').textContent=x.id+' / '+x.cast+' / '+x.mood+' / '+x.fmt
-  $('note').textContent=x.fmt==='Reel'?'Script and caption only. Record or edit the video separately.':'1080 × 1350 PNG. Check the portrait against the art direction.'
+  $('label').textContent=x.id+' / '+pairName(x)+' / '+x.mood+' / '+x.fmt
+  $('portrait').parentElement.firstChild.textContent=x.twin?'Shared scene · landscape or square':'Replace portrait · square image for this session'
+  $('note').textContent=x.twin?'Upload a scene with both characters. Default preview pairs their poster portraits.':x.fmt==='Reel'?'Script and caption only. Record or edit the video separately.':'1080 × 1350 PNG. Check the portrait against the art direction.'
   message('')
   list()
   refresh()
 }
 function paint(index){
   const canvas=$('art'),c=canvas.getContext('2d'),x=current
+  if(x.fmt==='Picture'&&$('layout').value==='overlay')return overlay(c,x)
+  if(x.twin)return twinFrame(c,x)
   const shade={Ginger:'#ffc57a',Coco:'#f4bf87',Rocky:'#e3b895',Pablo:'#efad9c',Leo:'#ffd66d',Frankie:'#c7d78a'}[x.cast]
   const g=c.createLinearGradient(0,0,350,1350)
   g.addColorStop(0,'#ffe9ce');g.addColorStop(1,shade)
@@ -97,7 +103,7 @@ function paint(index){
 }
 function refresh(){
   const n=parts().length,fmt=current.fmt
-  const count=fmt==='Picture'?1:n
+  const count=current.twin||fmt==='Picture'?1:n
   slide=Math.max(0,Math.min(slide,count-1))
   $('pager').replaceChildren()
   let fits=true
@@ -120,7 +126,7 @@ function refresh(){
   $('export').disabled=invalid||!['Approved','Posted'].includes(status)
   $('posted').disabled=status!=='Approved'
   $('approve').disabled=invalid||status==='Posted'
-  for(const k of [...fields,'portrait','apply','save','ai'])$(k).disabled=status==='Posted'
+  for(const k of [...fields,'layout','portrait','apply','save','ai'])$(k).disabled=status==='Posted'
 }
 function persist(){
   localStorage.setItem(key,JSON.stringify(db))
@@ -128,7 +134,7 @@ function persist(){
 }
 function save(status){
   if(status!=='Draft'&&invalid)return
-  db[current.id]={...current,...Object.fromEntries(fields.map(k=>[k,$(k).value])),status,custom:!!custom}
+  db[current.id]={...current,...Object.fromEntries(fields.map(k=>[k,$(k).value])),status,layout:$('layout').value,custom:!!custom}
   if(custom)portraits[current.id]=custom
   dirty=false
   persist();refresh()
@@ -170,10 +176,10 @@ function plan(){
 }
 function promptText(x=current,topic=$('topic').value,old=$('copy').value){
   return ['Write one original English Instagram '+x.fmt+' for The Unfiltered Zoo. Audience roughly 12–32, centered on 22.',
-    voices[x.cast], 'Mood: '+x.mood+'. Situation: '+(topic||x.title),
+    voices[x.cast],x.twin?voices[x.twin]:'', 'Mood: '+x.mood+'. Situation: '+(topic||x.title),
     'Use one telling physical detail and one thought someone might text a friend but avoid saying out loud. No generic motivation, engagement bait, private names or copied memes. Let tender moments stay tender. Try three angles silently, return the strongest.',
     'Avoid repeating this draft: '+old.slice(0,1200),
-    {Picture:'1–5 short lines, 32 words total maximum, one surprising last line.',Carousel:'3–5 slides, one line per slide, change the meaning on the final swipe.',Reel:'Exactly 3 beats. Include [action] and spoken lines. Open, turn, hold.'}[x.fmt],
+    {'Me & Twin':'One brief lowercase line starting with me and twin or us. Let their silent reaction finish the joke. Describe both in one scene with logo in the header.',Picture:'1–5 short lines, 32 words total maximum, one surprising last line.',Carousel:'3–5 slides, one line per slide, change the meaning on the final swipe.',Reel:'Exactly 3 beats. Include [action] and spoken lines. Open, turn, hold.'}[x.fmt],
     'Return ONLY JSON with keys "parts" (array of strings), "pose" (expression, gesture, prop, logo clear at top), "caption" (one fresh English aside plus up to three relevant hashtags).'].join('\n')
 }
 function validDraft(d){
@@ -233,13 +239,13 @@ async function pack(){
   const x=current,imgs=[]
   try{
     if(x.fmt!=='Reel'){
-      for(let i=0;i<(x.fmt==='Picture'?1:parts().length);i++){
+      for(let i=0;i<(x.twin||x.fmt==='Picture'?1:parts().length);i++){
         if(!paint(i))throw Error()
         imgs.push($('art').toDataURL().split(',')[1])
       }
       paint(slide)
     }
-    const r=await post('/pack',{images:imgs,brief:[x.id,x.cast,x.fmt,$('date').value,$('pose').value,...parts()].join('\n'),caption:$('caption').value})
+    const r=await post('/pack',{images:imgs,brief:[x.id,pairName(x),x.fmt,$('date').value,$('pose').value,...parts()].join('\n'),caption:$('caption').value})
     const link=document.createElement('a')
     link.href=URL.createObjectURL(await r.blob());link.download=x.id+'-'+x.fmt+'.zip'
     link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
@@ -247,7 +253,7 @@ async function pack(){
 }
 async function init(){
   const bank=await (await fetch('/library')).json()
-  ideas=bank.ideas; voices=bank.voices
+  ideas=bank.ideas.concat(twinIdeas); voices=bank.voices
   for(const k of ['fmt','cast','mood']){
     for(const s of [...new Set(ideas.map(x=>x[k]))].sort())$(k).add(new Option(s,s))
     $(k).onchange=list
@@ -275,10 +281,266 @@ async function init(){
     catch{$('reply').value=promptText();message('Copy the prompt from the box.')}
   }
   $('ai').onclick=generate;$('apply').onclick=apply
+  $('layout').onchange=()=>{dirty=true;refresh()}
+  $('weeklyPrompt').onclick=copyWeek
+  $('importBatch').onclick=importWeek
   $('batch').onclick=batch;$('week').onclick=plan;$('export').onclick=pack
   queue();setInterval(queue,60000)
   openIdea(ideas.find(x=>x.id==='Z076')||ideas[0])
   window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=true}})
 }
+function pairName(x){return x.twin?x.cast+' + '+x.twin:x.cast}
+const twinIdeas=[
+  {
+    "cast": "Frankie",
+    "twin": "Ginger",
+    "mood": "Drained",
+    "title": "The long week",
+    "parts": [
+      "me and twin trying to remember if all that happened today or yesterday"
+    ],
+    "pose": "Both on a lakeside wall at dusk. Frankie still has his work badge on. Ginger watches a single duck.",
+    "aside": "It’s Tuesday.",
+    "fmt": "Me & Twin",
+    "id": "T001"
+  },
+  {
+    "cast": "Rocky",
+    "twin": "Leo",
+    "mood": "Chaos",
+    "title": "The shortcut",
+    "parts": [
+      "me and bro watching the bus we got off to take a shortcut go past us again"
+    ],
+    "pose": "Rocky holds a folded map. Leo stares through the bus window at their empty seats.",
+    "aside": "We waved.",
+    "fmt": "Me & Twin",
+    "id": "T002"
+  },
+  {
+    "cast": "Pablo",
+    "twin": "Coco",
+    "mood": "Comfort",
+    "title": "The driveway",
+    "parts": [
+      "me and twin 47 minutes after “text me when you get home”"
+    ],
+    "pose": "Parked outside Coco’s house. Both still strapped in, porch light on, takeaway bag empty.",
+    "aside": "We live six minutes apart.",
+    "fmt": "Me & Twin",
+    "id": "T003"
+  },
+  {
+    "cast": "Ginger",
+    "twin": "Frankie",
+    "mood": "Dry",
+    "title": "Code review",
+    "parts": [
+      "us waiting for the senior dev to finish trying everything we said we already tried"
+    ],
+    "pose": "Two blank faces reflected in a dark monitor. A third mug sits by the keyboard.",
+    "aside": "He’s restarting it now.",
+    "fmt": "Me & Twin",
+    "id": "T004"
+  },
+  {
+    "cast": "Leo",
+    "twin": "Rocky",
+    "mood": "Awkward",
+    "title": "The other section",
+    "parts": [
+      "me and twin after loudly explaining the answer to two different versions of the exam"
+    ],
+    "pose": "Two papers marked A and B. Leo looks straight ahead. Rocky quietly folds his in half.",
+    "aside": "We both got 17.",
+    "fmt": "Me & Twin",
+    "id": "T005"
+  },
+  {
+    "cast": "Coco",
+    "twin": "Pablo",
+    "mood": "Bittersweet",
+    "title": "Moving day",
+    "parts": [
+      "us taking a break from packing the flat we spent two years complaining about"
+    ],
+    "pose": "Both on bare tiles sharing noodles. Two pale rectangles on the wall where the posters were.",
+    "aside": "The upstairs guy is still moving furniture.",
+    "fmt": "Me & Twin",
+    "id": "T006"
+  },
+  {
+    "cast": "Frankie",
+    "twin": "Pablo",
+    "mood": "Tender",
+    "title": "Quiet call",
+    "parts": [
+      "me and twin on a two hour call with roughly four minutes of conversation"
+    ],
+    "pose": "Two desks in different cities, same moon. Pablo reads. Frankie quietly folds clothes.",
+    "aside": "Stay on while I finish this?",
+    "fmt": "Me & Twin",
+    "id": "T007"
+  },
+  {
+    "cast": "Ginger",
+    "twin": "Coco",
+    "mood": "Relief",
+    "title": "Closing time",
+    "parts": [
+      "me and my work bestie sitting outside after being nice to people for eight hours"
+    ],
+    "pose": "Two aprons on a bench. Ginger’s eyes shut. Coco holds a chip halfway to his mouth.",
+    "aside": "Nobody ask us anything.",
+    "fmt": "Me & Twin",
+    "id": "T008"
+  },
+  {
+    "cast": "Rocky",
+    "twin": "Frankie",
+    "mood": "Mischief",
+    "title": "The voice note",
+    "parts": [
+      "us replaying the voice note to check how loud we said their name in the background"
+    ],
+    "pose": "Both lean into one phone at full volume. Frankie covers his mouth a second too late.",
+    "aside": "Crystal clear.",
+    "fmt": "Me & Twin",
+    "id": "T009"
+  },
+  {
+    "cast": "Leo",
+    "twin": "Ginger",
+    "mood": "Dry",
+    "title": "The handover",
+    "parts": [
+      "me and twin meeting the three people they hired to replace us"
+    ],
+    "pose": "Two cardboard boxes by the lift. Leo counts on his paw. Ginger waits for him to get it.",
+    "aside": "Interesting budget.",
+    "fmt": "Me & Twin",
+    "id": "T010"
+  },
+  {
+    "cast": "Pablo",
+    "twin": "Leo",
+    "mood": "Nostalgia",
+    "title": "School gate",
+    "parts": [
+      "me and bro outside school at 25 waiting for someone to tell us to tuck our shirts in"
+    ],
+    "pose": "Both stand at the old gate, automatically adjusting their shirts. Evening light.",
+    "aside": "Same watchman. Same whistle.",
+    "fmt": "Me & Twin",
+    "id": "T011"
+  },
+  {
+    "cast": "Coco",
+    "twin": "Rocky",
+    "mood": "Comfort",
+    "title": "Dinner",
+    "parts": [
+      "us after spending an hour deciding where to eat and going to the same guy again"
+    ],
+    "pose": "Two stools at a street stall. The cook already has their plates ready.",
+    "aside": "He didn’t even ask.",
+    "fmt": "Me & Twin",
+    "id": "T012"
+  }
+]
 init().catch(()=>message('Could not load the studio. Check the repository assets and local server.'))
 
+
+function twinFrame(c,x){
+  c.fillStyle='#172323'
+  c.fillRect(0,0,1080,1350)
+  c.drawImage(logo,740,30,280,69)
+  c.fillStyle='#fff7e9'
+  c.textBaseline='middle'
+  c.textAlign='left'
+  let rows=[],size=69
+  for(;size>=40;size-=2){
+    c.font='italic bold '+size+'px Georgia'
+    rows=[]
+    for(const line of parts()){
+      let row=''
+      for(const word of line.split(/\s+/)){
+        if(row&&c.measureText(row+' '+word).width>960){rows.push(row);row=''}
+        row+=(row?' ':'')+word
+      }
+      rows.push(row)
+    }
+    if(rows.length*size*1.18<=290&&rows.every(r=>c.measureText(r).width<=960))break
+  }
+  if(size<40)return false
+  const top=Math.round(152+rows.length*size*1.18),h=1350-top
+  rows.forEach((r,i)=>c.fillText(r,60,120+size*(.59+i*1.18)))
+  if(custom){
+    const scale=Math.max(1080/custom.width,h/custom.height)
+    const w=1080/scale,sh=h/scale
+    c.drawImage(custom,(custom.width-w)/2,(custom.height-sh)/2,w,sh,0,top,1080,h)
+  }else{
+    for(const [i,name] of [x.cast,x.twin].entries()){
+      const im=images[name],sh=im.width*.49,sw=sh*540/h
+      const cy=im.height*(name==='Coco'?.37:.342)
+      c.drawImage(im,im.width*(name==='Coco'?.4:.47)-sw/2,cy-sh/2,sw,sh,i*540,top,540,h)
+    }
+  }
+  return true
+}
+
+function overlay(c,x){
+  const im=custom||images[x.cast]
+  const sh=custom?Math.min(im.height,im.width*1.25):im.height*.265
+  const sw=sh*.8
+  const cy=custom?im.height/2:im.height*(x.cast==='Coco'?.37:.342)
+  c.drawImage(im,im.width/2-sw/2,cy-sh/2,sw,sh,0,0,1080,1350)
+  c.drawImage(logo,720,42,308,76)
+  c.textBaseline='middle';c.textAlign='center'
+  c.lineJoin='round';c.strokeStyle='#151414';c.fillStyle='white'
+  for(let size=86;size>=42;size-=2){
+    c.font='bold '+size+'px Arial'
+    const rows=[]
+    for(const p of parts()){
+      let row=''
+      for(const word of p.split(/\s+/)){
+        if(row&&c.measureText(row+' '+word).width>960){rows.push(row);row=''}
+        row+=(row?' ':'')+word
+      }
+      rows.push(row)
+    }
+    if(rows.length*size*1.16>580||rows.some(r=>c.measureText(r).width>960))continue
+    c.lineWidth=size*.14
+    rows.forEach((r,i)=>{
+      const y=1290-(rows.length-i-.5)*size*1.16
+      c.strokeText(r,540,y);c.fillText(r,540,y)
+    })
+    return true
+  }
+  return false
+}
+function planned(){
+  return Object.values(db).filter(x=>x.fresh&&x.status==='Draft'&&x.date)
+    .sort((a,b)=>a.date.localeCompare(b.date)).slice(0,7)
+}
+async function copyWeek(){
+  const items=planned(), report=$('progress')
+  if(!items.length){report.textContent='Plan seven days first. Only untouched planned drafts qualify.';return}
+  const prompt='Write fresh English posts for each brief below. Return one JSON array only. Each object needs the original id, parts, pose and caption. No Markdown fences. Keep the same ID and format.\n'+items.map(x=>x.id+'\n'+promptText(x,x.title,x.copy)).join('\n\n')
+  try{await navigator.clipboard.writeText(prompt);report.textContent='Paste into ChatGPT. Bring the JSON array back to Import ChatGPT drafts.'}
+  catch{$('weeklyReply').parentElement.open=true;$('weeklyReply').value=prompt;report.textContent='Copy the prompt from the box, then replace it with the reply.'}
+}
+function importWeek(){
+  const report=$('progress')
+  if(dirty){report.textContent='Save the active edit first.';return}
+  try{
+    const rows=JSON.parse($('weeklyReply').value.trim().replace(/^\x60{3}(json)?\s*/,'').replace(/\x60{3}$/,''))
+    const valid=planned()
+    if(!Array.isArray(rows)||!rows.length||rows.length>7||new Set(rows.map(r=>r.id)).size!==rows.length||
+      !rows.every(r=>valid.some(x=>x.id===r.id)&&validDraft(r)))throw Error()
+    for(const r of rows)db[r.id]={...db[r.id],copy:r.parts.join('\n'),pose:r.pose,caption:r.caption,fresh:false}
+    persist();openIdea(ideas.find(x=>x.id===rows[0].id))
+    $('weeklyReply').value=''
+    report.textContent=rows.length+' drafts imported. Review each before approving.'
+  }catch{report.textContent='Check the JSON array and IDs. Only untouched planned drafts are eligible.'}
+}
