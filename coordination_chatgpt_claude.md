@@ -103,3 +103,7 @@ Write the thought someone almost sent. Aim around age 22 with room for school, c
 [Master instructions](00_Master_Instructions/Master_Instructions.md) · [Visual style](01_Brand_Identity/Visual_Style_Guide.md) · [Character dynamics](03_Universe_and_Lore/Character_Dynamics.md) · [Audience](04_Content_Strategy/Content_and_Target_Audience.md) · [Reel guide](05_Production_Guidelines/Reels_and_Animation_Guide.md) · [Voice and audio](05_Production_Guidelines/Voice_and_Audio_Guide.md) · [Quality checks](05_Production_Guidelines/Quality_Control_Checklist.md) · [Studio setup](codes/README.md)
 
 Studio currently exports Reel briefs and captions. Claude handles the video separately. Use existing subscriptions and free tools. No paid API, automated account login or publishing is needed.
+
+## Art direction handoff
+
+Studio includes its visual brief in **Copy handoff** and exported brief.txt. Preserve the narrative prop when adapting formats. If the tab label carries a developer joke, show it sharp long enough to read. If the reaction carries it, keep the eyes clear and soften the edges. Test at phone width. Place Reel subtitles around the action and Instagram controls instead of directly reusing a 4:5 layout. Return a timestamp if an edit hides the reveal. See [Studio art direction](codes/README.md#art-direction).

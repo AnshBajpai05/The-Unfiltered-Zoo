@@ -48,6 +48,7 @@ function openIdea(x){
   $('layout').parentElement.hidden=x.fmt!=='Picture'
   $('layout').parentElement.style.display=x.fmt==='Picture'?'block':'none'
   $('layout').value=data.layout||x.style||'card'
+  setArt(data)
   $('title').textContent=x.title
   $('label').textContent=x.id+' / '+pairName(x)+' / '+x.mood+' / '+x.fmt
   $('portrait').parentElement.firstChild.textContent=x.twin?'Shared scene · landscape or square':'Replace portrait · square image for this session'
@@ -59,38 +60,14 @@ function openIdea(x){
 }
 function paint(index){
   const canvas=$('art'),c=canvas.getContext('2d'),x=current
+  canvas.dataset.position=''
+  const a=styleFor()
   if(x.fmt==='Picture'&&$('layout').value==='horizon')return horizon(c,x)
   if(x.fmt==='Picture'&&['overlay','reaction'].includes($('layout').value))return overlay(c,x)
   if(x.twin)return twinFrame(c,x)
-  const shade={Ginger:'#ffc57a',Coco:'#f4bf87',Rocky:'#e3b895',Pablo:'#efad9c',Leo:'#ffd66d',Frankie:'#c7d78a'}[x.cast]
-  const g=c.createLinearGradient(0,0,350,1350)
-  g.addColorStop(0,'#ffe9ce');g.addColorStop(1,shade)
-  c.fillStyle=g;c.fillRect(0,0,1080,1350)
-  c.drawImage(logo,340,40,400,98)
-  c.fillStyle='#311b12';c.textAlign='center';c.textBaseline='middle'
-  let lines=x.fmt==='Picture'?parts():[parts()[index]||'']
-  let size=88,rows=[],height=0
-  for(;size>=34;size-=2){
-    c.font='bold '+size+'px Arial'
-    rows=[]
-    for(const line of lines){
-      let row=''
-      for(const word of line.split(/\s+/)){
-        if(row&&c.measureText(row+' '+word).width>924){rows.push(row);row=''}
-        row+=(row?' ':'')+word
-      }
-      rows.push(row,'')
-    }
-    rows.pop()
-    height=rows.reduce((s,r)=>s+size*(r?1.15:.34),0)
-    if(height<=635&&rows.every(r=>c.measureText(r).width<=924))break
-  }
-  if(size<34)return false
-  let y=490-height/2
-  for(const row of rows){
-    if(row)c.fillText(row,540,y+size*.58)
-    y+=size*(row?1.15:.34)
-  }
+  background(c,a)
+  c.drawImage(logo,360,40,360,88)
+  if(!cardCopy(c,x,index,a))return false
   const img=custom||images[x.cast]
   const ratio=custom?Math.min(img.width,img.height):img.width*.49
   const cx=custom?img.width/2:img.width*({Rocky:.44,Leo:.45,Coco:.43}[x.cast]||.47)
@@ -113,6 +90,7 @@ function refresh(){
     if(count>1)button(String(i+1),()=>{slide=i;refresh()},'pager',slide===i?'selected':'')
   }
   paint(slide)
+  explainArt()
   const issues=[]
   if(!n||n>8||(fmt==='Carousel'&&n<2)||(fmt==='Reel'&&n!==3))issues.push('Use 1–8 lines, at least two for carousels and exactly three for Reels.')
   if(!fits)issues.push('Shorten the text to fit the frame.')
@@ -136,7 +114,7 @@ function persist(){
 }
 function save(status){
   if(status!=='Draft'&&invalid)return
-  db[current.id]={...current,...Object.fromEntries(fields.map(k=>[k,$(k).value])),status,layout:$('layout').value,custom:!!custom}
+  db[current.id]={...current,...Object.fromEntries(fields.map(k=>[k,$(k).value])),status,design:Object.fromEntries(controls.map(k=>[k,$(k).value])),layout:$('layout').value,custom:!!custom}
   if(custom)portraits[current.id]=custom
   dirty=false
   persist();refresh()
@@ -179,7 +157,7 @@ function plan(){
 function promptText(x=current,topic=$('topic').value,old=$('copy').value,route=''){
   const style=x===current?$('layout').value:(x.layout||x.style)
   return ['Write one original English Instagram '+x.fmt+' for The Unfiltered Zoo. Audience roughly 12–32, centered on 22.',
-    brief(x,route),style==='horizon'?'Quiet hope, grounded in a tiny action. No slogans. Avoid forcing a punchline.':style==='reaction'?'First person, one unflattering confession. The expression must contradict the excuse.':'',
+    brief(x,route),x===current?visualBrief():artPlan(x,old,style).backdrop+' '+artPlan(x,old,style).writing,style==='horizon'?'Quiet hope, grounded in a tiny action. No slogans. Avoid forcing a punchline.':style==='reaction'?'First person, one unflattering confession. The expression must contradict the excuse.':'',
     voices[x.cast],(x.twin||x.partner)?voices[x.twin||x.partner]:'',x.id.startsWith('S')?'Sibling POV skit. Keep both characters in the scene. No permanent family lore.':'', 'Mood: '+x.mood+'. Situation: '+(topic||x.title),
     'Use one telling physical detail and one thought someone might text a friend but avoid saying out loud. No generic motivation, engagement bait, private names or copied memes. Let tender moments stay tender. Try three angles silently, return the strongest.',
     'Avoid repeating this draft: '+old.slice(0,1200),
@@ -250,7 +228,7 @@ async function pack(){
       }
       paint(slide)
     }
-    const r=await post('/pack',{images:imgs,brief:[x.id,pairName(x),x.fmt,$('date').value,$('pose').value,...parts()].join('\n'),caption:$('caption').value})
+    const r=await post('/pack',{images:imgs,brief:[x.id,pairName(x),x.fmt,visualBrief(),$('date').value,$('pose').value,...parts()].join('\n'),caption:$('caption').value})
     const link=document.createElement('a')
     link.href=URL.createObjectURL(await r.blob());link.download=x.id+'-'+x.fmt+'.zip'
     link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
@@ -267,6 +245,7 @@ async function init(){
     const img=new Image();img.src='/'+name;images[name]=img
   }
   await Promise.all([logo,...Object.values(images)].map(i=>i.decode()))
+  setupArt()
   writersRoom()
   $('series').onchange=list
   $('query').oninput=list
@@ -883,7 +862,7 @@ function handoff(){
   const d=snapshot()
   return ['The Unfiltered Zoo · '+current.id+' · '+current.title,
     'Owner: '+(current.fmt==='Reel'?'Claude':'ChatGPT')+' / '+$('status').textContent,
-    brief(current),'Current draft:',...d.parts,'Art: '+d.pose,'Caption: '+d.caption,
+    brief(current),'Current draft:',...d.parts,visualBrief(),'Art: '+d.pose,'Caption: '+d.caption,
     'Editorial checks: '+$('feedback').textContent,
     'Request: Preserve the observed detail. Identify one predictable beat and propose one precise replacement. Return the ID, revised copy, visual change and any missing asset. Follow coordination_chatgpt_claude.md. No publication.'].join('\n')
 }
@@ -936,6 +915,7 @@ function horizon(c,x){
     c.lineTo(u+rnd()*40-17,v-rnd()*(v-640)*.1);c.stroke()
   }
   c.fillStyle='#11233355';c.fillRect(0,0,1080,1350)
+  softLayer(c,styleFor().blur)
   c.drawImage(logo,395,38,290,71)
   const im=custom||images[x.cast],s=custom?Math.min(im.width,im.height):im.width*.47
   c.save();c.beginPath();c.arc(540,1195,110,0,Math.PI*2)
@@ -944,7 +924,7 @@ function horizon(c,x){
   c.restore()
   c.textAlign='center';c.textBaseline='middle'
   for(let size=95;size>=42;size-=2){
-    c.font='bold '+size+'px "Trebuchet MS",sans-serif'
+    c.font=styleFor().font(size)
     const rows=[]
     for(const line of parts()){
       let row=''
@@ -976,24 +956,18 @@ init().catch(()=>message('Could not load the studio. Check the repository assets
 
 
 function twinFrame(c,x){
-  c.fillStyle='#172323'
+  const a=styleFor()
+  c.fillStyle=a.colors[1]
   c.fillRect(0,0,1080,1350)
   c.drawImage(logo,740,30,280,69)
-  c.fillStyle='#fff7e9'
+  c.fillStyle=a.colors[3]
   c.textBaseline='middle'
   c.textAlign='left'
   let rows=[],size=69
   for(;size>=40;size-=2){
-    c.font='italic bold '+size+'px Georgia'
+    c.font=a.font(size)
     rows=[]
-    for(const line of parts()){
-      let row=''
-      for(const word of line.split(/\s+/)){
-        if(row&&c.measureText(row+' '+word).width>960){rows.push(row);row=''}
-        row+=(row?' ':'')+word
-      }
-      rows.push(row)
-    }
+    rows=wrapLines(c,parts(),960)
     if(rows.length*size*1.18<=290&&rows.every(r=>c.measureText(r).width<=960))break
   }
   if(size<40)return false
@@ -1010,6 +984,7 @@ function twinFrame(c,x){
       c.drawImage(im,im.width*(name==='Coco'?.4:.47)-sw/2,cy-sh/2,sw,sh,i*540,top,540,h)
     }
   }
+  softenScene(c,a,top)
   return true
 }
 
@@ -1019,29 +994,11 @@ function overlay(c,x){
   const sw=sh*.8
   const cy=custom?im.height/2:im.height*(x.cast==='Coco'?.37:.342)
   c.drawImage(im,im.width/2-sw/2,cy-sh/2,sw,sh,0,0,1080,1350)
+  const a=styleFor()
+  softenScene(c,a)
+  const fits=photoCopy(c,a)
   c.drawImage(logo,720,42,308,76)
-  c.textBaseline='middle';c.textAlign='center'
-  c.lineJoin='round';c.strokeStyle='#151414';c.fillStyle='white'
-  for(let size=86;size>=42;size-=2){
-    c.font='bold '+size+'px Arial'
-    const rows=[]
-    for(const p of parts()){
-      let row=''
-      for(const word of p.split(/\s+/)){
-        if(row&&c.measureText(row+' '+word).width>960){rows.push(row);row=''}
-        row+=(row?' ':'')+word
-      }
-      rows.push(row)
-    }
-    if(rows.length*size*1.16>580||rows.some(r=>c.measureText(r).width>960))continue
-    c.lineWidth=size*.14
-    rows.forEach((r,i)=>{
-      const y=$('layout').value==='reaction'?842+(i-(rows.length-1)/2)*size*1.16:1290-(rows.length-i-.5)*size*1.16
-      c.strokeText(r,540,y);c.fillText(r,540,y)
-    })
-    return true
-  }
-  return false
+  return fits
 }
 function planned(){
   return Object.values(db).filter(x=>x.fresh&&x.status==='Draft'&&x.date)

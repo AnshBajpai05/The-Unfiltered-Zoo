@@ -7,7 +7,7 @@ from urllib.request import build_opener, ProxyHandler, HTTPRedirectHandler, Requ
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 ORIGIN = 'http://127.0.0.1:8765'
-FILES = {'/': HERE/'index.html', '/app.js': HERE/'app.js', '/style.css': HERE/'style.css',
+FILES = {'/director.js': HERE/'director.js', '/': HERE/'index.html', '/app.js': HERE/'app.js', '/style.css': HERE/'style.css',
          '/logo.jpeg': ROOT/'01_Brand_Identity/Mandatory_Logo.jpeg'}
 VOICES = {}
 for folder in (ROOT/'02_Characters').iterdir():

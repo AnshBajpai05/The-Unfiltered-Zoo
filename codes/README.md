@@ -45,3 +45,12 @@ Use **Copy 3-take prompt**, paste into ChatGPT and paste the JSON reply under **
 The editor looks for stock phrases, repeated captions, similar wording and missing visual cues. These are suggestions. Exact wording overlap is easier to catch than a repeated premise. Check the last few posts yourself.
 
 Try **Small victories** or **Caught in the act** in the collection filter. Both are Picture layouts. The landscape uses a procedural background and a portrait inset. Close-ups use a centre crop. Replace the portrait to match the expression. Existing saved drafts retain their caption.
+
+## Art direction
+
+Open Z076 for an itemised bill, Z083 for a developer carousel, Z002 for a notebook, H003 for textured hills or R001 for a close-up. The suggestions use local rules for format, keywords and mood. They update when the copy changes. Manual selections override them. **Reset styling** restores automatic controls inside the chosen layout.
+
+- Choose the palette, type and blur strength beneath the preview. Each new line is a separate beat on cards and a new slide on carousels. Use the writing hint to decide where to cut. A single palette carries across the carousel.
+- On a close-up, move the focus controls to protect the eyes or an important prop. The circular mask softens the outside. Text placement samples brightness and detail across horizontal strips, avoids the focus height when possible and adds a contrast wash. Check the overlap warning and move the text if needed. The logo remains fixed. This uses geometry, not face detection.
+- Duo cards keep text above the scene. Landscapes and cards blur only the backdrop. Uploaded artwork is temporary. Save the draft to remember styling, and export before closing the tab.
+- **Copy art prompt** supplies a text-free illustration brief for ChatGPT. Attach the approved references. The posture and setting are suggestions until you supply a matching image. Studio draws the type and logo. The ZIP includes design notes in brief.txt.

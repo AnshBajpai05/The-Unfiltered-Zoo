@@ -30,10 +30,20 @@
 </section>
 <section><small>03 &nbsp; PREVIEW</small><h2 id="status">Draft</h2>
 <label>Picture layout<select id="layout"><option value="horizon">Small victories · landscape</option><option value="reaction">Caught in the act · close-up</option><option value="card">Studio card</option><option value="overlay">Full image · outlined text</option></select></label><canvas width="1080" height="1350" id="art"></canvas>
-<div id="pager"></div><label>Replace portrait · square image for this session<input type="file" accept="image/png,image/jpeg,image/webp" id="portrait"></label>
+<div id="pager"></div>
+<div class="desk"><small>ART DIRECTION</small><p id="applied"></p><p id="advice"></p><p id="writing"></p>
+<div class="choices"><label id="toneBox">Palette<select id="palette"><option value="">Automatic</option></select></label>
+<label>Lettering<select id="lettering"><option value="">Automatic</option><option value="sans">Bold sans</option><option value="mono">Typewriter</option><option value="book">Book serif</option><option value="note">Italic note</option></select></label></div>
+<label>Blur<select id="softness"><option value="">Automatic</option><option value="0">Sharp</option><option value="4">Subtle · 4 px</option><option value="10">Soft · 10 px</option><option value="20">Dreamy · 20 px</option></select></label>
+<div id="focusBox"><label id="anchorBox">Text position<select id="placement"><option value="">Find clear space</option><option value="top">Top</option><option value="center">Middle</option><option value="bottom">Bottom</option></select></label>
+<label>Focus · left to right<input id="focusX" type="range" min="0" max="100"></label>
+<label>Focus · top to bottom<input id="focusY" type="range" min="0" max="100"></label>
+<label>Sharp area<input id="focus" type="range" min="8" max="65"></label></div>
+<button id="resetArt">Reset styling</button><button id="artPrompt">Copy art prompt</button>
+<textarea hidden readonly rows="5" id="artText" aria-label="Art prompt"></textarea></div><label>Replace portrait · square image for this session<input type="file" accept="image/png,image/jpeg,image/webp" id="portrait"></label>
 <button class="primary" id="export">Export ZIP</button><button id="posted">Mark posted</button>
 <p id="note"></p></section>
 </main>
 <footer><small>04 &nbsp; LOCAL QUEUE</small><h2>Posting plan</h2><p>Open a card to review. Reminders appear here while Studio is open. Upload manually in Instagram.</p><button id="weeklyPrompt">Copy ChatGPT batch prompt</button><details><summary>Import ChatGPT drafts</summary><textarea id="weeklyReply" aria-label="Batch reply" placeholder="Paste the JSON array here"></textarea><button id="importBatch">Import for review</button></details><details><summary>Optional local model</summary><button id="batch">Draft with Ollama</button></details><p id="progress" role="status"></p><div id="queue"></div></footer>
-<script src="/app.js"></script></html>
+<script src="/director.js"></script><script src="/app.js"></script></html>
 

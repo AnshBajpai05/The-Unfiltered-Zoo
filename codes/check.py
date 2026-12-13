@@ -70,4 +70,25 @@ with sync_playwright() as w:
     p.evaluate("dirty=false; openIdea(ideas.find(x=>x.id==='R001'))")
     assert p.input_value('#layout')=='reaction'
     assert p.evaluate('ideas.length===186 && ideas.every(x=>defaults(x).caption.length>0)')
+    assert 'text at' in p.inner_text('#applied')
+    p.select_option('#softness','20')
+    p.select_option('#placement','top')
+    p.select_option('#lettering','book')
+    p.click('#save')
+    p.reload()
+    p.wait_for_selector('#results button')
+    p.evaluate("openIdea(ideas.find(x=>x.id==='R001'))")
+    assert p.input_value('#softness')=='20' and p.input_value('#placement')=='top'
+    assert p.input_value('#lettering')=='book'
+    p.click('#resetArt')
+    assert p.input_value('#softness')==''
+    p.click('#approve')
+    with p.expect_download(timeout=5000) as event:
+        p.click('#export')
+    with ZipFile(event.value.path()) as z:
+        assert b'px blur' in z.read('brief.txt')
+        import struct
+        assert struct.unpack('>II',z.read('01.png')[16:24])==(1080,1350)
+    assert p.evaluate("artPlan(ideas[0],'code review','card').palette")== 'night'
+    assert p.evaluate("artPlan(ideas[0],'receipt $20','card').palette")== 'receipt'
     b.close()

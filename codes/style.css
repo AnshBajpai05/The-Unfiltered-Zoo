@@ -6,3 +6,7 @@
 #feedback{font-style:italic}
 .take{width:100%;text-align:left;white-space:pre-line;background:#fff3d5;line-height:1.65}
 [hidden]{display:none!important}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.choices label{min-width:0;margin:0}
+input[type=range]{accent-color:#245641;padding:0}
+#applied{font-weight:700}
