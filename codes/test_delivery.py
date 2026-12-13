@@ -18,7 +18,8 @@ class DeliveryTest(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         root = Path(temp.name)
         folder = root / 'days' / self.date
-        shutil.copytree(ig.AUTO / 'days' / self.date, folder, ignore=shutil.ignore_patterns('out'))
+        # A frozen copy of the original 14 Dec day (2 Reels, 2 posts), so live schedule changes can't break the tests.
+        shutil.copytree(Path(__file__).parent / 'fixtures' / 'days' / self.date, folder, ignore=shutil.ignore_patterns('out'))
         self.root = root
         self.plan = folder / 'publish_plan.json'
         for mod in (ig, daily):

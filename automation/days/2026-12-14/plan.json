@@ -2,114 +2,6 @@
  "date": "2026-12-14",
  "items": [
   {
-   "slot": "reel_1.json",
-   "id": "R-20261213-02",
-   "kind": "reel",
-   "source": {
-    "id": "R-20261213-02",
-    "kind": "reel",
-    "title": "You're late",
-    "cast": "Ensemble",
-    "mood": "Wry",
-    "pin": "2026-12-14",
-    "spec": {
-     "hook": "walking into the friend group 20 minutes late",
-     "hook_until": 2.4,
-     "cover_text": "you're late",
-     "cover_cast": [
-      "Leo",
-      "Frankie",
-      "Coco"
-     ],
-     "beats": [
-      {
-       "start": 0,
-       "end": 2.0,
-       "cast": "Leo",
-       "shot": "medium",
-       "motion": "pop",
-       "line": "You're late. I've ordered for you.",
-       "speaker": "Leo",
-       "sfx": "pop"
-      },
-      {
-       "start": 2.0,
-       "end": 4.0,
-       "cast": "Frankie",
-       "shot": "close",
-       "motion": "shake",
-       "board": "holding a MISSING poster",
-       "line": "Oh good. I'd started on the poster.",
-       "speaker": "Frankie",
-       "sfx": "whoosh"
-      },
-      {
-       "start": 4.0,
-       "end": 5.7,
-       "cast": "Rocky",
-       "shot": "close",
-       "motion": "push",
-       "line": "Perfect. You're the getaway driver.",
-       "speaker": "Rocky",
-       "sfx": "tick"
-      },
-      {
-       "start": 5.7,
-       "end": 7.2,
-       "cast": "Ginger",
-       "shot": "close",
-       "motion": "still",
-       "board": "Ginger has acknowledged you.",
-       "sfx": "none"
-      },
-      {
-       "start": 7.2,
-       "end": 9.0,
-       "cast": "Pablo",
-       "shot": "close",
-       "motion": "push",
-       "line": "Are you late… or were we early?",
-       "speaker": "Pablo",
-       "sfx": "tick"
-      },
-      {
-       "start": 9.0,
-       "end": 12.0,
-       "cast": "Coco",
-       "shot": "medium",
-       "motion": "push",
-       "board": "Coco moves his pillow off the seat he saved for you.",
-       "sfx": "pop",
-       "sfx_at": 0.8
-      }
-     ],
-     "caption": "Leo ordered you the soup. You don't like the soup. You're having the soup.",
-     "send_to": "the friend who is always late"
-    },
-    "source": "trend-remixes"
-   }
-  },
-  {
-   "slot": "reel_2.json",
-   "id": "Z122",
-   "kind": "reel",
-   "source": {
-    "id": "Z122",
-    "title": "Pair programming",
-    "cast": "Frankie",
-    "mood": "Awkward",
-    "fmt": "Reel",
-    "pose": "",
-    "parts": [
-     "[Senior] “Show me what you tried.”",
-     "[Frankie scrolls past 19 tabs. Last one reads “am I smart enough to code.”]",
-     "[Senior] “I’ve got that one bookmarked.” [Pulls up a chair.]"
-    ],
-    "kind": "reel",
-    "source": "bank"
-   }
-  },
-  {
    "slot": "post_1.json",
    "id": "P-20261213-11",
    "kind": "post",
@@ -163,23 +55,134 @@
   },
   {
    "slot": "post_2.json",
-   "id": "Z076",
+   "id": "Z076+P-20261213-09",
+   "kind": "post",
+   "bundle": [
+    "Z076",
+    "P-20261213-09"
+   ],
+   "source": [
+    {
+     "id": "Z076",
+     "title": "Friendship rates",
+     "cast": "Ginger",
+     "mood": "Dry",
+     "fmt": "Picture",
+     "pose": "Ginger leans back with a calculator and one raised brow.",
+     "parts": [
+      "Vent to me anytime.",
+      "Listening ₹0",
+      "Hating them with you ₹0",
+      "Acting surprised when you get back together ₹499"
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "P-20261213-09",
+     "kind": "post",
+     "title": "Leo's meeting phrases",
+     "cast": "Leo",
+     "mood": "Pride",
+     "spec": {
+      "cast": "Leo",
+      "slides": [
+       {
+        "title": "Leo's phrases for sounding confident in meetings",
+        "align": "l",
+        "lines": [
+         "1. \"Per my last thought.\"",
+         "2. \"Let's circle back to me.\"",
+         "3. \"I'll allow it.\"",
+         "4. \"Great question. Next.\"",
+         "5. \"I was about to say that.\""
+        ]
+       }
+      ],
+      "caption": "Leo is available for coaching. Leo has not been asked.",
+      "alt": "Cartoon lion under a list of five confident but terrible meeting phrases.",
+      "send_to": "the colleague who says 'let's take this offline'"
+     },
+     "source": "trend-remixes"
+    }
+   ]
+  },
+  {
+   "slot": "post_3.json",
+   "id": "P-20261213-02",
    "kind": "post",
    "source": {
-    "id": "Z076",
-    "title": "Friendship rates",
-    "cast": "Ginger",
-    "mood": "Dry",
-    "fmt": "Picture",
-    "pose": "Ginger leans back with a calculator and one raised brow.",
-    "parts": [
-     "Vent to me anytime.",
-     "Listening ₹0",
-     "Hating them with you ₹0",
-     "Acting surprised when you get back together ₹499"
-    ],
+    "id": "P-20261213-02",
     "kind": "post",
-    "source": "bank"
+    "title": "Zoo-maxxing",
+    "cast": "Ensemble",
+    "mood": "Mischief",
+    "window": [
+     "2026-12-14",
+     "2027-03-31"
+    ],
+    "spec": {
+     "cast": "Coco",
+     "slides": [
+      {
+       "title": "Everyone's maxxing something.",
+       "lines": [
+        "Six animals. Six routines."
+       ],
+       "portrait": "crew"
+      },
+      {
+       "title": "SLEEPMAXXING",
+       "cast": "Coco",
+       "lines": [
+        "Coco. Since before it had a name."
+       ]
+      },
+      {
+       "title": "BACKUP-PLAN-MAXXING",
+       "cast": "Frankie",
+       "lines": [
+        "Frankie. Plan B through Plan K, laminated."
+       ]
+      },
+      {
+       "title": "SIDE-QUEST-MAXXING",
+       "cast": "Rocky",
+       "lines": [
+        "Rocky. Went out for milk.",
+        "Came back with a kayak paddle.",
+        "No milk."
+       ]
+      },
+      {
+       "title": "SILENCE-MAXXING",
+       "cast": "Ginger",
+       "lines": [
+        "Ginger. Aeroplane mode. On the ground."
+       ]
+      },
+      {
+       "title": "FEEDBACK-MAXXING",
+       "cast": "Leo",
+       "lines": [
+        "Leo. Accepts all feedback.",
+        "Implements his own."
+       ]
+      },
+      {
+       "title": "WONDER-MAXXING",
+       "cast": "Pablo",
+       "lines": [
+        "Pablo. 8:01 AM.",
+        "Already questioning the toaster."
+       ]
+      }
+     ],
+     "caption": "Pick your maxxing. Coco says he got there first.",
+     "alt": "Seven-slide carousel. Each of six cartoon animals has a 'maxxing' habit, from Coco's sleepmaxxing to Pablo questioning the toaster at 8 AM.",
+     "send_to": "the friend whose whole personality is one of these"
+    },
+    "source": "trend-remixes"
    }
   }
  ]

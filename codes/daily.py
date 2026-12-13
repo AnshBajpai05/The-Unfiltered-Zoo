@@ -30,10 +30,15 @@ POSTS_FIRST = ['P-20261213-11', 'Z076', 'P-20261213-02', 'Z134', 'P-20261213-09'
                'P-20261213-10', 'Z021', 'P-20261213-12']
 SERIES_GAP = 3  # days between two items of the same series
 # Post shapes shuffle by date: a solo image, a 2-slide pair or a 5-slide cluster (creator request, 13 Dec 2026).
-SHAPES = [1, 1, 1, 1, 2, 2, 2, 5, 5, 5]
-SLOT_TIMES = ['12:15', '16:15', '19:15', '22:15']  # India time; must match the publisher's cron
+SHAPES = [1, 1, 1, 2, 2, 3, 3, 4, 5, 5]  # overridden by automation/plan.json
+SLOT_TIMES = ['12:15', '17:15', '21:15']  # India time; must match the publisher's cron
 MEDIA_REPO = 'https://github.com/AnshBajpai05/unfiltered-zoo-media.git'
 MEDIA_URL = 'https://anshbajpai05.github.io/unfiltered-zoo-media'
+
+
+def safe_id(ident):
+    """Filenames become public URLs: keep them to letters, digits, '-' and '_'."""
+    return re.sub(r'[^A-Za-z0-9_-]+', '_', str(ident))
 
 
 def flat(entries):
@@ -48,8 +53,23 @@ def single(x):
     return x.get('fmt') in ('Picture', 'Siblings', 'Me & Twin')
 
 
+def plan_config():
+    return load(AUTO / 'plan.json', {'default': {'reels': 2, 'posts': 2}})
+
+
+def counts_for(day):
+    """How many Reels and posts a day gets, from automation/plan.json."""
+    cfg = plan_config()
+    for phase in cfg.get('phases', []):
+        if phase['from'] <= day <= phase['to']:
+            return {'reel': phase['reels'], 'post': phase['posts']}
+    d = cfg.get('default', {'reels': 2, 'posts': 2})
+    return {'reel': d['reels'], 'post': d['posts']}
+
+
 def shape_for(day, slot):
-    return SHAPES[int(hashlib.md5(f'{day}/{slot}'.encode()).hexdigest(), 16) % len(SHAPES)]
+    shapes = plan_config().get('shapes', SHAPES)
+    return shapes[int(hashlib.md5(f'{day}/{slot}'.encode()).hexdigest(), 16) % len(shapes)]
 
 
 def today():
@@ -77,10 +97,19 @@ def app_arrays():
     return out
 
 
+def bank_library():
+    """The 150 bank scenes, parsed by codes/studio.py. Loaded by path because codes/studio/ is now a package."""
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location('zoo_studio_app', HERE / 'studio.py')
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.library()
+
+
 def build():
-    import studio
     items = []
-    for x in studio.library():
+    for x in bank_library():
         items.append(dict(x, kind='reel' if x['fmt'] == 'Reel' else 'post', source='bank'))
     arrays = app_arrays()
     for x in arrays['siblingIdeas']:
@@ -145,17 +174,18 @@ def schedule(start=None):
              for k in ('reel', 'post')}
     days, last_series = dict(kept), {}
     day = dt.date.fromisoformat(start)
-    while pools['post'] or pools['reel'] or any(p >= day.isoformat() for p in pinned):
+    while len(days) < 400:
         d = day.isoformat()
+        want = counts_for(d)
         plan, leads, ensemble = {'reels': [], 'posts': []}, set(), False
         for kind, key in (('reel', 'reels'), ('post', 'posts')):
             for x in pinned.get(d, []):
-                if x['kind'] == kind and len(plan[key]) < 2:
+                if x['kind'] == kind and len(plan[key]) < want[kind]:
                     plan[key].append(x['id'])
                     leads.add(x['cast'])
             pool = pools[kind]
             pool[:] = [x for x in pool if not x.get('window') or x['window'][1] >= d]
-            while len(plan[key]) < 2:
+            while len(plan[key]) < want[kind]:
                 def ok(x, strict):
                     if not in_window(x, d):
                         return False
@@ -190,13 +220,15 @@ def schedule(start=None):
                 ensemble |= pick['cast'] == 'Ensemble'
                 if pick.get('series'):
                     last_series[pick['series']] = day
-        if not plan['posts'] and not pools['reel'] and not any(p > d for p in pinned):
+        if not plan['posts'] and (not want['reel'] or not pools['reel']) and not any(p > d for p in pinned):
             break
         days[d] = plan
         day += dt.timedelta(days=1)
     save(AUTO / 'schedule.json', {'start': min(days) if days else start, 'days': days})
     new_from = next((d for d, v in sorted(days.items()) if 'NEW' in v['reels']), None)
-    print(f'{len(days)} days planned to {max(days)}. Bank reels run out on {new_from or "never"}; after that Claude writes new ones daily.')
+    reel_days = sum(1 for v in days.values() if v['reels'])
+    print(f'{len(days)} days planned to {max(days)}; {reel_days} with Reels. '
+          f'Bank Reels run out on {new_from or "n/a"}; after the bank runs dry Claude writes new ideas daily.')
 
 
 # ---------------------------------------------------------------- scaffold
@@ -287,7 +319,8 @@ def scaffold(date, force=False):
     folder = AUTO / 'days' / date
     sched = load(AUTO / 'schedule.json', {'days': {}})
     queue = {x['id']: x for x in (load(AUTO / 'queue.json') or {'items': build()})['items']}
-    plan = sched['days'].get(date, {'reels': ['NEW', 'NEW'], 'posts': ['NEW', 'NEW']})
+    want = counts_for(date)
+    plan = sched['days'].get(date, {'reels': ['NEW'] * want['reel'], 'posts': ['NEW'] * want['post']})
     items = []
     for kind, key in (('reel', 'reels'), ('post', 'posts')):
         for i, ident in enumerate(plan[key], 1):
@@ -368,7 +401,7 @@ def render(date):
         if s.get('TODO'):
             problems.append(f'{f.name}: TODO, not rendered')
             continue
-        stem = f'{date}_{f.stem}_{s.get("id", "NEW")}'
+        stem = f'{date}_{f.stem}_{safe_id(s.get("id", "NEW"))}'
         if f.name.startswith('reel'):
             files, p, qc = zr.render_reel(s, out, stem)
             files.append(qc)
@@ -466,8 +499,9 @@ def deliver(date):
     existing = load(folder / 'publish_plan.json', {})
     if any(item.get('published') for item in existing.get('items', [])):
         raise SystemExit('This date already has published items. Refusing to reset publication records.')
-    if not check(date) or {p.stem for p in specs(folder)} != {'post_1','post_2','reel_1','reel_2'}:
-        raise SystemExit('Expected four finished specs.')
+    planned = {x['slot'].removesuffix('.json') for x in load(folder / 'plan.json', {'items': []})['items']}
+    if not check(date) or not planned or {p.stem for p in specs(folder)} != planned:
+        raise SystemExit(f'Expected exactly the planned specs: {sorted(planned)}.')
     from studio.delivery import ready
     ready(folder, specs(folder))
     try:
@@ -483,7 +517,7 @@ def deliver(date):
     items, out = [], folder / 'out'
     for i, slot in enumerate(order):
         s = load(folder / f'{slot}.json')
-        stem = f'{date}_{slot}_{s.get("id", "NEW")}'
+        stem = f'{date}_{slot}_{safe_id(s.get("id", "NEW"))}'
         is_reel = slot.startswith('reel')
         media = [stem + '.mp4'] if is_reel else [stem + f'_{j:02}.jpg' for j in range(1, len(s['slides']) + 1)]
         item = {'slot': slot, 'id': s.get('id', 'NEW'), 'title': s.get('title', ''), 'type': 'reel' if is_reel else 'post',

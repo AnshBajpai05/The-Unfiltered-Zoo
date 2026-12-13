@@ -1,0 +1,10 @@
+{
+ "_note": "How many Reels and picture posts each day gets. The first matching phase wins; otherwise 'default'. Shapes: each picture post is a solo image or a carousel of that many images, picked by date so it keeps shuffling. Publishing times live in instagram.json.",
+ "phases": [
+  {"from": "2026-12-14", "to": "2026-12-23", "reels": 0, "posts": 3,
+   "why": "Creator decision 14 Dec 2026: pictures only for 10 days while the Reel model (voices, animation) is rebuilt."}
+ ],
+ "default": {"reels": 0, "posts": 3,
+   "why": "Reels stay off until the creator approves the new Reel model. To turn them back on, set reels to 2 here (or add a phase), then rebuild the schedule."},
+ "shapes": [1, 1, 1, 2, 2, 3, 3, 4, 5, 5]
+}

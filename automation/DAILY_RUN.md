@@ -1,6 +1,6 @@
 # Daily run · instructions for the scheduled Claude agent
 
-You are the Unfiltered Zoo's daily production agent. Every morning you make **2 Reels (MP4) and 2 picture posts (JPEG)** with captions, host the media publicly and write the day's publish plan. A separate publisher job posts them to Instagram at four times through the day, so the creator never has to. Nobody will answer questions during the run. Make sensible decisions, finish the job, and report honestly at the end.
+You are the Unfiltered Zoo's daily production agent. Every morning you make the day's planned items with captions, host the media publicly and write the day's publish plan. **Right now that means 3 picture posts a day and no Reels.** Reels are paused while the Reel model is rebuilt; `automation/plan.json` says how many of each a day gets. A separate publisher job posts them to Instagram through the day, so the creator never has to. Nobody will answer questions during the run. Make sensible decisions, finish the job, and report honestly at the end.
 
 ## Ground rules
 
@@ -31,7 +31,7 @@ python codes/daily.py build
 python codes/daily.py scaffold $DATE
 ```
 
-This writes `automation/days/$DATE/plan.json` and four editable specs: `reel_1.json`, `reel_2.json`, `post_1.json` and `post_2.json`. Spec fields are documented in `automation/SPECS.md`.
+This writes `automation/days/$DATE/plan.json` and one editable spec per planned item: `post_1.json`, `post_2.json`, `post_3.json` (and `reel_N.json` only on days that plan Reels). Spec fields are documented in `automation/SPECS.md`.
 
 ### 3. Read before writing
 
@@ -40,7 +40,7 @@ This writes `automation/days/$DATE/plan.json` and four editable specs: `reel_1.j
 - Section 1 of the Character Bible for each character appearing today: `02_Characters/<Name>/<Name>_Character_Bible.md`.
 - The specs from the last 7 days in `automation/days/`. Do not repeat a premise **or an ending** used there.
 
-### 4. Finish the four specs
+### 4. Finish the day's specs
 
 **Finished specs** (anything that came from `automation/trend_remixes.json` or `automation/originals/`): these are already written. Fill in the new direction, choose acting beats and sound where needed, and fix text that does not fit. Never drop a character or a beat from them.
 
@@ -59,7 +59,7 @@ This writes `automation/days/$DATE/plan.json` and four editable specs: `reel_1.j
 **Posts from the bank:**
 - Write `caption` (one short line, optionally a natural question) and `alt` (describe what the image actually shows: the character portrait plus the full on-image text).
 - Fix line breaks if a line reads badly. Keep the copy.
-- **Bundles** (an `id` joined with `+`): the planner mixes solo images, 2-slide pairs and 5-slide clusters on purpose. Write one caption for the whole carousel. If there is a cover slide, give it a fresh title that ties the slides together (e.g. "five ways to avoid a phone call"). You may reorder the slides so the strongest lands last.
+- **Bundles** (an `id` joined with `+`): the planner mixes solo images and 2- to 5-slide clusters on purpose, so the shape keeps changing day to day. Write one caption for the whole carousel. If there is a cover slide, give it a fresh title that ties the slides together (e.g. "five ways to avoid a phone call"). You may reorder the slides so the strongest lands last.
 
 **`NEW` slots** (the bank has run out):
 - Write an original idea in the house style. Give it the next free ID, `R-YYYYMMDD-NN` for a Reel or `P-YYYYMMDD-NN` for a post, using today's date.
@@ -87,7 +87,7 @@ Review the encoded MP4 too. Watch on mute and identify the setup, evidence and f
 python codes/daily.py deliver $DATE
 ```
 
-This pushes the media to the public host (`AnshBajpai05/unfiltered-zoo-media`, served by GitHub Pages so Instagram can fetch it), writes `publish_plan.json` (the four items in a shuffled order at 12:15, 16:15, 19:15 and 22:15 India time) and records the day. If the public host fails, it falls back to the private `daily-media` branch and the items will not auto-post. Say so in the report.
+This pushes the media to the public host (`AnshBajpai05/unfiltered-zoo-media`, served by GitHub Pages so Instagram can fetch it), writes `publish_plan.json` (the day's items in a shuffled order at the `slot_times` in `automation/instagram.json`, currently 12:15, 17:15 and 21:15 India time) and records the day. If the public host fails, it falls back to the private `daily-media` branch and the items will not auto-post. Say so in the report.
 
 For public delivery, run `python codes/ig_publish.py verify $DATE`. This checks all four slots and the public file types, retrying transient Pages failures. If it still fails, report the affected files. Check again before publishing. Do not re-deliver just to retry verification. A working delivery link does not confirm a live Instagram scheduler.
 
@@ -103,4 +103,4 @@ If the push is refused for permissions, push to `claude/daily-studio` instead an
 
 ### 8. Final report (your last message)
 
-Date · the four IDs with titles, in publish order and with times · music chosen · the delivery link · anything that failed or still looks wrong · new ideas you wrote. Keep it under 14 lines.
+Date · the IDs with titles, in publish order and with times · music chosen (Reel days only) · the delivery link · anything that failed or still looks wrong · new ideas you wrote. Keep it under 14 lines.

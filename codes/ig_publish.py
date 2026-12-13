@@ -227,10 +227,12 @@ def verify(date):
         raise IGError('Expected YYYY-MM-DD')
     plan = load(plan_for(date), {})
     items = plan.get('items', [])
-    expected = {'post_1', 'post_2', 'reel_1', 'reel_2'}
-    if (plan.get('date') != date or len(items) != 4 or
+    folder = plan_for(date).parent
+    expected = {p.stem for p in folder.glob('*.json') if re.fullmatch(r'(reel|post)_\d+', p.stem)}
+    ats = [it.get('at', '') for it in items]
+    if (plan.get('date') != date or not items or len(items) != len(expected) or
             {it.get('slot') for it in items} != expected or
-            sorted(it.get('at', '') for it in items) != sorted(CONFIG['slot_times'])):
+            len(set(ats)) != len(ats) or not all(re.fullmatch(r'([01]\d|2[0-3]):[0-5]\d', a) for a in ats)):
         raise IGError('Plan is missing or has incorrect slots or times')
     root = f'https://anshbajpai05.github.io/unfiltered-zoo-media/{date}/'
     urls = []
@@ -242,7 +244,7 @@ def verify(date):
                 it.get('type') != slot.split('_')[0] or
                 not it.get('caption', '').strip() or it['caption'] != spec.get('caption')):
             raise IGError('Check ID, caption and format for ' + slot)
-        stem = root + date + '_' + slot + '_' + it['id']
+        stem = root + date + '_' + slot + '_' + re.sub(r'[^A-Za-z0-9_-]+', '_', it['id'])
         media = ([stem + '.mp4'] if reel else
                  [stem + f'_{i:02}.jpg' for i in range(1, len(spec.get('slides', [])) + 1)])
         if not media or it.get('media') != media or (reel and it.get('cover') != stem + '_cover.jpg'):

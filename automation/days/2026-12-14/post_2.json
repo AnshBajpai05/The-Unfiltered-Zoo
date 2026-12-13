@@ -1,4 +1,7 @@
 {
+ "id": "Z076+P-20261213-09",
+ "title": "Friendship rates / Leo's meeting phrases",
+ "lead": "Ginger",
  "cast": "Ginger",
  "slides": [
   {
@@ -8,14 +11,24 @@
     "Hating them with you ₹0",
     "Acting surprised when you get back together ₹499"
    ],
-   "portrait": "close"
+   "portrait": "close",
+   "cast": "Ginger"
+  },
+  {
+   "title": "Leo's phrases for sounding confident in meetings",
+   "align": "l",
+   "lines": [
+    "1. \"Per my last thought.\"",
+    "2. \"Let's circle back to me.\"",
+    "3. \"I'll allow it.\"",
+    "4. \"Great question. Next.\"",
+    "5. \"I was about to say that.\""
+   ],
+   "cast": "Leo"
   }
  ],
- "caption": "No refunds on 'I told you so'.",
- "alt": "An orange tabby cartoon cat with a sideways glance, with the text: Vent to me anytime. / Listening ₹0 / Hating them with you ₹0 / Acting surprised when you get back together ₹499",
- "id": "Z076",
- "title": "Friendship rates",
- "lead": "Ginger",
- "pose_note": "Ginger leans back with a calculator and one raised brow.",
- "send_to": "the friend who keeps going back"
+ "caption": "Ginger has rates. Leo has phrases. Neither is negotiable.",
+ "alt": "2-slide carousel. An orange tabby cartoon cat with a sideways glance, with the text: Vent to me anytime. / Listening ₹0 / Hating them with you ₹0 / Acting surprised when you get back together ₹499 Next: Cartoon lion under a list of five confident but terrible meeting phrases.",
+ "bundle_note": "Write one caption for the whole carousel and a cover title if there is a cover slide.",
+ "send_to": "the friend you vent to, and the colleague who says 'per my last email'"
 }

@@ -3,57 +3,49 @@
  "host": "public media repo",
  "items": [
   {
-   "slot": "post_2",
-   "id": "Z076",
-   "title": "Friendship rates",
-   "type": "post",
-   "at": "12:15",
-   "caption": "No refunds on 'I told you so'.",
-   "alt": "An orange tabby cartoon cat with a sideways glance, with the text: Vent to me anytime. / Listening ₹0 / Hating them with you ₹0 / Acting surprised when you get back together ₹499",
-   "hashtags": "#TheUnfilteredZoo #RelatableHumour #AnimalComics",
-   "media": [
-    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_2_Z076_01.jpg"
-   ]
-  },
-  {
-   "slot": "reel_2",
-   "id": "Z122",
-   "title": "Pair programming",
-   "type": "reel",
-   "at": "16:15",
-   "caption": "Tab 20 is 'how to ask for help without dying'. He'll find it eventually.",
-   "alt": "",
-   "hashtags": "#TheUnfilteredZoo #RelatableHumour #AnimalComics #CartoonComedy",
-   "media": [
-    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_reel_2_Z122.mp4"
-   ],
-   "cover": "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_reel_2_Z122_cover.jpg"
-  },
-  {
-   "slot": "reel_1",
-   "id": "R-20261213-02",
-   "title": "You're late",
-   "type": "reel",
-   "at": "19:15",
-   "caption": "Leo ordered you the soup. You don't like the soup. You're having the soup.",
-   "alt": "",
-   "hashtags": "#TheUnfilteredZoo #RelatableHumour #AnimalComics #CartoonComedy",
-   "media": [
-    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_reel_1_R-20261213-02.mp4"
-   ],
-   "cover": "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_reel_1_R-20261213-02_cover.jpg"
-  },
-  {
    "slot": "post_1",
    "id": "P-20261213-11",
    "title": "Every group chat has these six",
    "type": "post",
-   "at": "22:15",
+   "at": "12:15",
    "caption": "Not saying who. You already know who.",
    "alt": "Six cartoon animals listed like a group chat, each labelled with a role: the founder, the worrier, the 'trust me' one, the silent reader, the voice-note philosopher and the one who only appears for food.",
    "hashtags": "#TheUnfilteredZoo #RelatableHumour #AnimalComics",
    "media": [
     "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_1_P-20261213-11_01.jpg"
+   ]
+  },
+  {
+   "slot": "post_2",
+   "id": "Z076+P-20261213-09",
+   "title": "Friendship rates / Leo's meeting phrases",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Ginger has rates. Leo has phrases. Neither is negotiable.",
+   "alt": "2-slide carousel. An orange tabby cartoon cat with a sideways glance, with the text: Vent to me anytime. / Listening ₹0 / Hating them with you ₹0 / Acting surprised when you get back together ₹499 Next: Cartoon lion under a list of five confident but terrible meeting phrases.",
+   "hashtags": "#TheUnfilteredZoo #RelatableHumour #AnimalComics",
+   "media": [
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_2_Z076_P-20261213-09_01.jpg",
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_2_Z076_P-20261213-09_02.jpg"
+   ]
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261213-02",
+   "title": "Zoo-maxxing",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Pick your maxxing. Coco says he got there first.",
+   "alt": "Seven-slide carousel. Each of six cartoon animals has a 'maxxing' habit, from Coco's sleepmaxxing to Pablo questioning the toaster at 8 AM.",
+   "hashtags": "#TheUnfilteredZoo #RelatableHumour #AnimalComics",
+   "media": [
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_3_P-20261213-02_01.jpg",
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_3_P-20261213-02_02.jpg",
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_3_P-20261213-02_03.jpg",
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_3_P-20261213-02_04.jpg",
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_3_P-20261213-02_05.jpg",
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_3_P-20261213-02_06.jpg",
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-14/2026-12-14_post_3_P-20261213-02_07.jpg"
    ]
   }
  ]

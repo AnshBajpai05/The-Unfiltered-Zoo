@@ -1,6 +1,7 @@
 """Preflight for new batches. Nothing in this module uploads media."""
 
 import json
+import re
 
 from PIL import Image
 
@@ -55,7 +56,7 @@ def outputs(folder, paths):
     files = []
     for path in paths:
         spec = json.loads(path.read_text(encoding="utf-8"))
-        stem = f"{folder.name}_{path.stem}_{spec['id']}"
+        stem = f"{folder.name}_{path.stem}_{re.sub(r'[^A-Za-z0-9_-]+', '_', str(spec['id']))}"
         suffixes = (
             [".mp4", "_cover.jpg"]
             if path.stem.startswith("reel")
