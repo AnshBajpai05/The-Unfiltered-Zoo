@@ -1,0 +1,25 @@
+{
+  "file": "unplugged_v4.mp4",
+  "sha256": "6553956e8dd9a663eec5f79d5164fc3ac7f1a29fc09ba8ef1387294323e9f032",
+  "frames": 300,
+  "fps": 30,
+  "audio_seconds": 10.005,
+  "longest_hold_seconds": 0.033,
+  "lufs": -16.2,
+  "true_peak_dbtp": -5.3,
+  "encoded_matches": {
+    "frankie_snicker": 1.0,
+    "frankie_gasp": 1.0,
+    "frankie_busy": 1.0,
+    "leo_question": 1.0,
+    "frankie_gulp": 1.0,
+    "frankie_mhm": 1.0,
+    "leo_sigh": 0.999,
+    "typing.burst": 0.999,
+    "typing.return": 0.999
+  },
+  "key_hits": 41,
+  "voice_cues": 7,
+  "music_return": true,
+  "room_in_pause": true
+}

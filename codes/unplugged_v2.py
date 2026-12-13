@@ -191,7 +191,6 @@ if __name__=='__main__':
  play(.86,'wood_knock',.27,.32)
  play(1.37,'wood_knock',.38,.24)
 
- mix[int(3.16*rate):]=0
  play(2.58,'cable_connect',.45,.23)
  play(3.31,'question_chirp',.42,.2)
  play(4.88,'eye_blink',.17)

@@ -310,6 +310,9 @@ def scaffold(date, force=False):
                 spec.update(id=ident, title=src.get('title', ''), lead=src['cast'])
                 if src.get('pose'):
                     spec['pose_note'] = src['pose']
+            if kind == 'reel':
+                from studio.delivery import DIRECTION
+                spec.setdefault('direction', dict.fromkeys(DIRECTION, ''))
             save(folder / name, spec)
     save(folder / 'plan.json', {'date': date, 'items': items})
     print('scaffolded', folder)
@@ -331,6 +334,14 @@ def check(date):
             bad.append(f'{f.name}: caption is empty')
         if f.name.startswith('post') and not str(s.get('alt', '')).strip():
             bad.append(f'{f.name}: alt text is empty')
+        if f.name.startswith('reel'):
+            import zoo_render
+            from studio.delivery import creative
+            try:
+                zoo_render.validate_reel(s)
+                creative(s)
+            except (ValueError,TypeError,IndexError,KeyError) as exc:
+                bad.append(f'{f.name}: {exc}')
         if f.name.startswith('reel') and not s.get('hook'):
             bad.append(f'{f.name}: hook text is empty')
     for b in bad:
@@ -344,6 +355,10 @@ def check(date):
 def render(date):
     import zoo_render as zr
     folder = AUTO / 'days' / date
+    from studio.delivery import seal
+    (folder/'render_check.json').unlink(missing_ok=True)
+    if not check(date):
+        return False
     out = folder / 'out'
     out.mkdir(parents=True, exist_ok=True)
     notes = [f'THE UNFILTERED ZOO · {date}', 'Auto-posted at the times in publish_plan.json. To stop one, add HOLD: <ID> to automation/feedback.md.', '']
@@ -371,6 +386,8 @@ def render(date):
     (out / f'{date}_captions.txt').write_text('\n'.join(notes), encoding='utf8')
     for p in problems:
         print('WARNING', p)
+    if not problems:
+        seal(folder,specs(folder))
     print('rendered to', out)
     return not problems
 
@@ -395,7 +412,8 @@ def media_branch(date, branch='daily-media'):
     """Fallback delivery: commit the day's media to a separate media-only branch without touching the working tree."""
     import os, subprocess, tempfile
     out = AUTO / 'days' / date / 'out'
-    files = sorted(x for x in out.glob('*') if not x.name.endswith('_qc.png'))
+    from studio.delivery import ready
+    files = ready(out.parent, specs(out.parent))
     if not files:
         raise SystemExit('nothing rendered for ' + date)
 
@@ -425,19 +443,8 @@ def media_push(date):
     """Copy the day's media to the public media repo (GitHub Pages) so Instagram can fetch it. Returns the base URL."""
     import shutil, subprocess, tempfile
     out = AUTO / 'days' / date / 'out'
-    files = []
-    for path in specs(out.parent):
-        spec = load(path)
-        stem = f'{date}_{path.stem}_{spec["id"]}'
-        suffixes = (['.mp4', '_cover.jpg'] if path.stem.startswith('reel') else
-                    [f'_{i:02}.jpg' for i in range(1, len(spec.get('slides', [])) + 1)])
-        if not suffixes:
-            raise SystemExit('Missing slides for ' + path.stem)
-        for suffix in suffixes:
-            file = out / (stem + suffix)
-            if file.parent != out or file.is_symlink() or not file.is_file() or not file.stat().st_size:
-                raise SystemExit('Missing or invalid render: ' + file.name)
-            files.append(file)
+    from studio.delivery import ready
+    files = ready(out.parent, specs(out.parent))
     with tempfile.TemporaryDirectory() as tmp:
         repo = Path(tmp) / 'media'
         run = lambda *c: subprocess.run(['git', *c], cwd=repo, capture_output=True, text=True, check=True)
@@ -461,6 +468,8 @@ def deliver(date):
         raise SystemExit('This date already has published items. Refusing to reset publication records.')
     if not check(date) or {p.stem for p in specs(folder)} != {'post_1','post_2','reel_1','reel_2'}:
         raise SystemExit('Expected four finished specs.')
+    from studio.delivery import ready
+    ready(folder, specs(folder))
     try:
         base, where = media_push(date), 'public media repo'
     except Exception as e:  # keep the day deliverable even if the public host is unavailable

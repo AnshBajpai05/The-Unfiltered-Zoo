@@ -190,5 +190,71 @@
     "file": "screen/window_open.mp3",
     "seconds": 0.366,
     "source": "kenney_interfaceSounds/Audio/open_003.ogg"
+  },
+  {
+    "id": "coco_content",
+    "file": "voices/coco_content.mp3",
+    "seconds": 0.73,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "frankie_busy",
+    "file": "voices/frankie_busy.mp3",
+    "seconds": 0.45,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "frankie_gasp",
+    "file": "voices/frankie_gasp.mp3",
+    "seconds": 0.285,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "frankie_gulp",
+    "file": "voices/frankie_gulp.mp3",
+    "seconds": 0.385,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "frankie_mhm",
+    "file": "voices/frankie_mhm.mp3",
+    "seconds": 0.582,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "frankie_snicker",
+    "file": "voices/frankie_snicker.mp3",
+    "seconds": 0.6,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "ginger_scoff",
+    "file": "voices/ginger_scoff.mp3",
+    "seconds": 0.405,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "leo_question",
+    "file": "voices/leo_question.mp3",
+    "seconds": 0.66,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "leo_sigh",
+    "file": "voices/leo_sigh.mp3",
+    "seconds": 1.006,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "pablo_puzzled",
+    "file": "voices/pablo_puzzled.mp3",
+    "seconds": 0.68,
+    "source": "Zoo original \u2022 studio/voices.py"
+  },
+  {
+    "id": "rocky_chuckle",
+    "file": "voices/rocky_chuckle.mp3",
+    "seconds": 0.53,
+    "source": "Zoo original \u2022 studio/voices.py"
   }
 ]

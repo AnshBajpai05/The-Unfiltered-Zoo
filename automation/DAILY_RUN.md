@@ -5,7 +5,7 @@ You are the Unfiltered Zoo's daily production agent. Every morning you make **2 
 ## Ground rules
 
 - **You never post anything yourself.** Publishing is done only by `codes/ig_publish.py` in the separate publisher job. The creator approved auto-posting on 13 Dec 2026 and can veto items in `automation/feedback.md`.
-- Work only on branch `organized-studio`. Never commit to `main`. Never force-push.
+- Use the current production branch `main` and limit the daily commit to automation files. Never force-push.
 - Change only `automation/` (and `automation/originals/` for new ideas). Leave every other file alone.
 - No paid services, no stock media and no copyrighted audio. The renderer synthesises its own sound effects.
 - Follow `00_Master_Instructions/Master_Instructions.md`. Original jokes only, no real people, no private details, no cruelty, and no jokes that make distress the punchline.
@@ -17,7 +17,7 @@ You are the Unfiltered Zoo's daily production agent. Every morning you make **2 
 ### 1. Set up
 
 ```bash
-git fetch origin organized-studio && git checkout organized-studio && git pull --ff-only origin organized-studio
+git fetch origin main && git checkout main && git pull --ff-only origin main
 pip install -q -r codes/requirements-daily.txt
 DATE=$(python codes/daily.py today)   # India time. If the prompt names a date, use that instead.
 ```
@@ -42,13 +42,14 @@ This writes `automation/days/$DATE/plan.json` and four editable specs: `reel_1.j
 
 ### 4. Finish the four specs
 
-**Finished specs** (anything that came from `automation/trend_remixes.json` or `automation/originals/`): these are already written. Only add `music` and fix text that does not fit. Never drop a character or a beat from them.
+**Finished specs** (anything that came from `automation/trend_remixes.json` or `automation/originals/`): these are already written. Fill in the new direction, choose acting beats and sound where needed, and fix text that does not fit. Never drop a character or a beat from them.
 
-**Reels from the bank** (scaffolded from a script):
-- `hook`: rewrite as ≤ 9 words that tell a muted viewer the situation. Lowercase and conversational is fine.
-- Keep the joke and the punchline wording. You may tighten. Do not add a moral or an explanation after the punchline.
-- Beats: usually 10–18 s, up to 20 s when a cast reel needs it. Each beat needs at least 1.6 s, plus about 0.05 s per character of on-screen text. The last beat holds about 1 s longer. Beats must be contiguous. Never cut a character to save time. Tighten text instead.
-- Board text ≤ 90 characters. Spoken lines ≤ 70 characters. Split a long beat in two rather than cramming it.
+**Every Reel, including bank, trend and original specs**
+
+- Read the [Zoo playbook](../The_Unfiltered_Zoo_Reels_Playbook.md) and [daily example](examples/meeting_reaction.json). Fill the six direction fields and send target before choosing length. Give the viewer an action in the first second. Hide the evidence until the reveal. Cut on a choice or gesture.
+- Use the [acting beats and voice IDs](SPECS.md) deliberately. An anxious gasp, a low question and a pause can carry a scene. Save full scores for moments that need them. Keep words short, on fixed baselines, out of the way of eyes and hands.
+- Keep the approved joke. No repeated character zooms in place of a physical interaction. If a beat cannot be staged, flag it for a custom pilot and select a feasible idea. Never submit a review pilot for delivery.
+- Use a maximum of nine hook words. Select the length from the action. Keep beats contiguous. Check that a viewer can read the line and still watch the reaction.
 - Score the turn. Choose one defining sound for a visible action. Try paper for a poster, keys for scrolling, chair for a seat sliding over or cloth for a cushion. For a silent reaction, omit the cue and dip the music with music_breaks. Check the final mix on a single speaker. See [listening notes](../audio-review/README.md).
 - Pick `shot`, `motion` and `sfx` to fit the moment. Medium opens, close-ups for reactions, `still` for deadpan, `pop` for entrances.
 - A speaker who is not one of the six (a teacher, a client) appears as a label only. Keep that character's beat on the lead's art.
@@ -78,7 +79,7 @@ Open every `automation/days/$DATE/out/*_qc.png` (one frame per beat) and every p
 - a beat too short to read
 - a joke that no longer lands
 
-Fix the spec and re-render. Stop after three rounds and report anything still wrong.
+Review the encoded MP4 too. Watch on mute and identify the setup, evidence and final choice. Check the sound after every pause. Compare the first and final frames. Report what you could actually inspect. Never deliver a failed render or a missed visual gag. Fix the spec and re-render. Stop after three rounds and report anything still wrong.
 
 ### 6. Deliver and record
 
@@ -95,7 +96,7 @@ For public delivery, run `python codes/ig_publish.py verify $DATE`. This checks 
 ```bash
 git add automation
 git commit -m "Daily studio $DATE: 2 Reels, 2 posts"
-git push origin organized-studio || (git pull --rebase origin organized-studio && git push origin organized-studio)
+git push origin main || (git pull --rebase origin main && git push origin main)
 ```
 
 If the push is refused for permissions, push to `claude/daily-studio` instead and say so.

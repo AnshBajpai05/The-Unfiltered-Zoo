@@ -150,7 +150,7 @@ def fit(blocks, face, max_w, max_h, start, low, spacing=1.18, gap=0.55):
         n = sum(len(w) for w in wrapped)
         h = visual(face, size, n, spacing, max(0, len(blocks) - 1) * gap)
         if (h <= max_h and all(width(l, face, size) <= max_w for w in wrapped for l in w)) or size <= low:
-            return size, wrapped, h, h <= max_h
+            return size, wrapped, h, h <= max_h and all(width(l, face, size) <= max_w for w in wrapped for l in w)
         size -= 2
 
 
@@ -364,6 +364,18 @@ def ease_out_back(t):
 
 def reel_frame(spec, beat, t, show_hook):
     """t is seconds since the beat started."""
+    if 'act' in beat:
+        from studio.reactions import expression_frame
+        img = expression_frame(beat,t,spec.get('voices', []))
+        d = ImageDraw.Draw(img)
+        put_logo(img, 178, 150, 245, pill=True)
+        ok = True
+        # Keep captions in fixed bands as the face moves.
+        if show_hook and spec.get('hook'):
+            ok &= text_block(d,[clean(spec['hook'])],'bold',(74,241,970,407),PAPER,68,43,stroke=5,stroke_fill=INK)
+        if beat.get('line'):
+            ok &= text_block(d,[clean(beat['line'])],'bold',(74,1285,948,1450),PAPER,68,43,stroke=5,stroke_fill=INK)
+        return img,ok
     dur = beat['end'] - beat['start']
     p = min(1.0, t / dur) if dur else 1.0
     bg = beat.get('bg', 'cream')
@@ -505,8 +517,17 @@ def ffmpeg_bin():
 
 
 def validate_reel(spec):
+    import zoo_music
     beats = spec['beats']
+    if not beats:
+        raise ValueError('no beats')
+    zoo_music.cues_for(spec, beats[-1]['end'])
     for i, b in enumerate(beats):
+        if 'act' in b:
+            from studio.reactions import validate
+            validate(b)
+        if not all(math.isfinite(b[k]) for k in ('start','end')):
+            raise ValueError('nonfinite beat time')
         if b['end'] <= b['start']:
             raise ValueError(f'beat {i + 1}: end must be after start')
         if i and abs(b['start'] - beats[i - 1]['end']) > 1e-6:
@@ -538,6 +559,7 @@ def render_reel(spec, out_dir, stem):
         local = t - b['start']
         hook = t < hook_until
         still = b.get('motion', 'push') in ('still', 'none') or b.get('card') or b.get('bg') == 'black'
+        still = still and "act" not in b
         key = (bi, hook)
         if still and key in cache:
             frame = cache[key]
@@ -557,6 +579,16 @@ def render_reel(spec, out_dir, stem):
     proc.stdin.close()
     if proc.wait():
         raise SystemExit('ffmpeg failed')
+    # Compare the final AAC to the pre-encode waveform, including late cues.
+    import zoo_music
+    import numpy as np
+    from studio.review import audit
+    with wave.open(str(audio),'rb') as w:
+        ref = np.frombuffer(w.readframes(w.getnframes()),'<i2').reshape(-1,2)/32768
+    windows = [(f'cue_{i}', c['t'], min(total,c['t']+.23))
+               for i,c in enumerate(zoo_music.cues_for(spec,total))]
+    audit(video,total,FPS,ffmpeg_bin(),reference=ref,windows=windows,
+          allow_silent=spec.get('music','none')=='none' and not windows)
     audio.unlink()
     cov, ok = cover(spec)
     cov_file = out_dir / f'{stem}_cover.jpg'

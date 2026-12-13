@@ -167,29 +167,54 @@ def effect(name,seed=''):
         y=band(hiss,low,high)*np.sin(np.pi*t/t[-1])**2
         if name in ('paper','marker'):y*=.7+.3*np.cos(TAU*12*t)
         if name=='chair':y+=.125*np.sin(TAU*(198*t-76*t*t))*envelope(t,.032,.18)
-    else:return np.zeros(0)
+    else:raise ValueError(f'unknown sound effect {name!r}')
     return y*(.115/max(.001,np.max(abs(y))))
 
+def cues_for(spec,total):
+    """Resolve taps and dialogue before mixing so an invalid action never becomes a quiet no-op."""
+    from studio.voices import LINES,speak
+    cues=list(spec.get('sfx',[]))
+    for b in spec.get('beats',[]):
+        if b.get('sfx') and b['sfx']!='none':
+            at=b['start']+b.get('sfx_at',0)
+            if not b['start']<=at<b.get('end',total):raise ValueError('SFX outside beat')
+            cues.append({'t':at,'sfx':b['sfx']})
+    for v in spec.get('voices',[]):
+        if v.get('voice') not in LINES:raise ValueError('Unknown or missing animal voice')
+        if v['t']+len(speak(v['voice']))/SR>total:raise ValueError('voice cut off by end')
+        cues.append(v)
+    for cue in cues:
+        if not 0<=cue['t']<total or not 0<cue.get('gain',1)<=3 or not -1<=cue.get('pan',0)<=1:
+            raise ValueError('invalid sound timing, gain or pan')
+        if 'voice' not in cue and not len(effect(cue['sfx'],cue['t'])):
+            raise ValueError('empty sound cue')
+    for a,b in spec.get('music_breaks',[]):
+        if not 0<=a<b<=total:raise ValueError('invalid music break')
+    return cues
+
 def mix(spec,total):
+    from studio.voices import speak
     song=music(spec.get('music','none'),total,spec.get('id',''))
     fx=np.zeros_like(song)
+    dialogue=np.zeros_like(song)
     t=clock(total)
     gain=np.ones(len(t))
     for start,end in spec.get('music_breaks',[]):
         gain*=1-.97*np.clip(np.minimum((t-start+.09)/.09,(end+.13-t)/.13),0,1)
-    cues=list(spec.get('sfx',[]))
-    for beat in spec.get('beats',[]):
-        if beat.get('sfx') and beat['sfx']!='none':
-            cues.append({'t':beat['start']+beat.get('sfx_at',0),'sfx':beat['sfx']})
-    for cue in cues:
+    for cue in cues_for(spec,total):
         at=cue['t']
-        sound=effect(cue['sfx'],at)
-        if len(sound):
-            add(fx,at,sound,cue.get('gain',1),np.clip(cue.get('pan',0),-.8,.8))
+        pan=np.clip(cue.get('pan',0),-.8,.8)
+        if 'voice' in cue:
+            sound=speak(cue['voice'])
+            add(dialogue,at,sound,.34*cue.get('gain',1),pan)
+            gain*=np.interp(t-at,[-.08,0,len(sound)/SR,len(sound)/SR+.14],[1,.34,.34,1])
+        else:
+            sound=effect(cue['sfx'],at)
+            add(fx,at,sound,cue.get('gain',1),pan)
             gain*=1-.21*np.clip(np.minimum((t-at+.035)/.035,(at+.32-t)/.25),0,1)
-    if spec.get('room_tone',True) and (np.any(song) or np.any(fx)):
+    if spec.get('room_tone',True) and (np.any(song) or np.any(fx) or np.any(dialogue)):
         fx+=band(rng(5).normal(size=fx.shape),160,3200)*.001
-    out=band(song*gain[:,None]*spec.get('music_gain',1)+room(fx,41,.08),42,16100)
+    out=band(song*gain[:,None]*spec.get('music_gain',1)+room(fx,41,.08)+dialogue,42,16100)
     out*=np.minimum(1,np.minimum(t/.005,(t[-1]-t)/.032))[:,None]
     return .82*np.tanh(2.35*out)
 

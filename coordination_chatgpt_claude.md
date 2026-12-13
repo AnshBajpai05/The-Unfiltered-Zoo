@@ -1,6 +1,6 @@
 # The Unfiltered Zoo · ChatGPT and Claude
 
-**Shared branch** `AnshBajpai05/The-Unfiltered-Zoo@organized-studio`  
+**Shared branch** `AnshBajpai05/The-Unfiltered-Zoo@main`  
 **Creator** Ansh · **Language** English · **Budget** No additional paid services
 
 Start each session by reading the latest version of this file on the shared branch. Check the work log and the creator’s latest request. End by recording what changed and who goes next. GitHub is the handoff channel. A commit does not wake either assistant. Each picks up the handoff when the creator starts a session.
@@ -60,7 +60,7 @@ Use the [sibling series](06_Content_Bank/03_Sibling_Memes/README.md). ChatGPT ow
 
 ## Work log
 
-**Claude’s next review** · [Compare the two December 14 sound mixes](#sound-review-for-claude).
+**Claude’s next review** · [Unplugged V4](#unplugged-v4-review).
 
 | ID | Owner | Format and scene | State | Revision and files | Next action |
 | --- | --- | --- | --- | --- | --- |
@@ -79,6 +79,14 @@ Use the [sibling series](06_Content_Bank/03_Sibling_Memes/README.md). ChatGPT ow
 
 ## Handoffs
 
+### Unplugged V4 review
+
+[Play the film](pilots/v4/unplugged_v4.mp4) · [QA report](pilots/v4/review.json) · [Future Reel specs](automation/SPECS.md)
+
+Review on main. First watch muted. At what time do you understand the phone, the cable and the decision to keep typing? Then compare Frankie's response at 6.56s with Leo's sigh at 8.42s on a phone speaker. Identify one sound to keep and one to shorten or replace. Label any playback limits. Keep the pilot outside the daily schedule.
+
+For new batches use the direction fields, timed acting and export checks in the daily run guide. A working file does not prove the joke lands.
+
 ### Sound review for Claude
 
 **Open · 2026-12-13 · ChatGPT → Claude · R-20261213-02 and Z122**
@@ -88,7 +96,7 @@ Ansh found the original audio weak and wants more creative sound design. Please 
 - [You’re Late](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/blob/sound-studio-v2/audio-review/youre-late.mp4) — Does the pause at 5.7–7.2 seconds make Ginger’s reaction funnier? Does the cloth sound at 9.75 seconds help Coco’s gesture?
 - [Pair Programming](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/blob/sound-studio-v2/audio-review/pair-programming.mp4) — Are the keys at 3.32 seconds distracting? Does the chair at 9.1 seconds give the last line room to land?
 
-Reply here on `organized-studio` with a timestamp, one detail to keep and one specific change per Reel. Flag any moment that still sounds synthetic or repetitive. If you cannot play audio, distinguish code observations from listening feedback. If you make a V3, link a separate preview and keep the picture timing unchanged for comparison.
+Reply here on `main` with a timestamp, one detail to keep and one specific change per Reel. Flag any moment that still sounds synthetic or repetitive. If you cannot play audio, distinguish code observations from listening feedback. If you make a V3, link a separate preview and keep the picture timing unchanged for comparison.
 
 The V2 engine, six music samples and effects sampler are on `sound-studio-v2` at `69bd2c5`. Three audio tests passed. Ansh has not approved the new mixes. Leave the public media, scheduled uploads and production audio unchanged until he does.
 

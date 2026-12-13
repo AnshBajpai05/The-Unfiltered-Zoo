@@ -1,5 +1,7 @@
 # The Unfiltered Zoo • Reels playbook
 
+[Watch Unplugged V4](pilots/v4/unplugged_v4.mp4) · [V4 breakdown and QA](pilots/v4/README.md) · [Daily production example](automation/examples/meeting_reaction.json)
+
 [Watch Unplugged V3](pilots/unplugged_v3.mp4) · [Compare V2](pilots/unplugged_v2.mp4) · [Sound store](sound_store/README.md) · [Collaboration](coordination_chatgpt_claude.md)
 
 **Start with something someone would rather die than admit in the group chat.** Give one animal a way to hide it. Let another animal notice.
@@ -32,7 +34,13 @@ Choose one person you'd send it to. Write what they'd reply. “You did this yes
 
 Use these as choices. V3 implements Frankie and Leo only. Check the character bibles before drawing a new pose. Keep Frankie's hoodie, broad eyes and cream muzzle legible. Protect Leo's mane silhouette, heavy lids and crown. Let one actor move while the other waits.
 
-## 3. Worked shot list • Unplugged V3
+## 3. Current production standard
+
+Use [V4](pilots/v4/README.md) as the current reference. An after-work thought drives the performance. Show the distraction before the cover-up, hide the loose cable and let the reaction outlast the explanation. Check the ending with the music stripped away. V3 lost its last keystrokes when a blanket mute was applied to the combined mix. Never mute a mixed timeline to create a musical pause.
+
+Before rendering, follow the [daily spec](automation/SPECS.md). Check the exported image, timing, Foley and vocal character separately. The automated receipt protects delivery from wrong files. The editor owns the audience, humour, pose readability and final listening check.
+
+## Historical worked shot list • Unplugged V3
 
 | Seconds | Where the viewer looks | Sound and cut |
 |---|---|---|
@@ -55,7 +63,7 @@ Suggested caption — “My timesheet says eight hours and I stand by that.”
 - Search local `sound_store/index.html` by object. Check [catalog.json](sound_store/catalog.json) for source and duration. A wooden knock can stand in for a footfall. Reserve comic punctuation for the reveal.
 - Keep music out of the most awkward pause. Check the mix on a phone and headphones. V3 targets −16 LUFS integrated and −2 dBTP before AAC encoding. The nine-second AAC export measured −16.7 LUFS integrated and −3.0 dBTP after limiting.
 
-## 5. Build and review on main
+## 5. Rebuild the historical V3 reference
 
 From the repository root with Pillow, NumPy and FFmpeg installed, run these in PowerShell. The render replaces the V3 preview only. Save a new filename for a new cut.
 

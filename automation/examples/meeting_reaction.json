@@ -1,0 +1,52 @@
+{
+  "id": "V4test",
+  "title": "The standup",
+  "cover_text": "five minutes",
+  "cover_cast": [
+    "Frankie"
+  ],
+  "hook": "when the meeting gets extended",
+  "hook_until": 1.1,
+  "caption": "How did a quick sync become a trilogy?",
+  "send_to": "the teammate reaching for Leave",
+  "direction": {
+    "private_thought": "I already had my shoes on",
+    "opening_action": "Frankie jolts at another ping",
+    "evidence": "the meeting has been extended",
+    "reaction": "Leo covers his eyes",
+    "last_image": "his hand over his face",
+    "sound_choice": "gasp and a long sigh separated by silence"
+  },
+  "beats": [
+    {
+      "cast": "Frankie",
+      "start": 0,
+      "end": 1.1,
+      "act": "startle",
+      "sfx": "click"
+    },
+    {
+      "cast": "Leo",
+      "act": "facepalm",
+      "start": 1.1,
+      "end": 2.6
+    }
+  ],
+  "voices": [
+    {
+      "t": 0.3,
+      "voice": "frankie_gasp"
+    },
+    {
+      "t": 1.49,
+      "voice": "leo_sigh"
+    }
+  ],
+  "music": "sneaky",
+  "music_breaks": [
+    [
+      0.6,
+      1.55
+    ]
+  ]
+}

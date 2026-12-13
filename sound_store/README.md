@@ -4,7 +4,7 @@ Open index.html locally to search, play and save clips offline. Each name starts
 
 ## Sources and reuse
 
-[Rubberduck • 100 CC0 SFX](https://opengameart.org/content/100-cc0-sfx) and [Kenney • Interface Sounds](https://opengameart.org/content/interface-sounds) are [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed, level adjusted and encoded at 44.1 kHz mono. Object names indicate suggested uses. Keyboard sequences combine varied pitches and timing from switch sounds. The catalog records each source. The CC0 designation applies to sounds only.
+[Rubberduck • 100 CC0 SFX](https://opengameart.org/content/100-cc0-sfx) and [Kenney • Interface Sounds](https://opengameart.org/content/interface-sounds) are [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed, level adjusted and encoded at 44.1 kHz mono. Object names indicate suggested uses. Keyboard sequences combine varied pitches and timing from switch sounds. The catalog records each source. The CC0 designation applies to the two source packs. The animal voices are original procedural sounds created for this project.
 
 ## Browse by object
 
@@ -40,3 +40,20 @@ Open index.html locally to search, play and save clips offline. Each name starts
 - [screen/phone_alert.mp3](screen/phone_alert.mp3) · 0.549s
 - [screen/window_close.mp3](screen/window_close.mp3) · 0.183s
 - [screen/window_open.mp3](screen/window_open.mp3) · 0.366s
+
+
+## Wordless voices
+
+Use the ID without the extension in Reel specs. Run `python codes/export_voices.py` from the root after changing the synth to update the offline player and MP3s.
+
+- [coco_content](voices/coco_content.mp3)
+- [frankie_busy](voices/frankie_busy.mp3)
+- [frankie_gasp](voices/frankie_gasp.mp3)
+- [frankie_gulp](voices/frankie_gulp.mp3)
+- [frankie_mhm](voices/frankie_mhm.mp3)
+- [frankie_snicker](voices/frankie_snicker.mp3)
+- [ginger_scoff](voices/ginger_scoff.mp3)
+- [leo_question](voices/leo_question.mp3)
+- [leo_sigh](voices/leo_sigh.mp3)
+- [pablo_puzzled](voices/pablo_puzzled.mp3)
+- [rocky_chuckle](voices/rocky_chuckle.mp3)
