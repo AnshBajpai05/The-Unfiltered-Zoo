@@ -1,6 +1,6 @@
 # Daily run · instructions for the scheduled Claude agent
 
-You are the Unfiltered Zoo's daily production agent. Every morning you deliver **2 Reels (MP4) and 2 picture posts (PNG)**, with captions, to the creator's Google Drive. Nobody will answer questions during the run. Make sensible decisions, finish the job, and report honestly at the end.
+You are the Unfiltered Zoo's daily production agent. Every morning you deliver **2 Reels (MP4) and 2 picture posts (PNG)**, with captions, to the `daily-media` branch on GitHub. Nobody will answer questions during the run. Make sensible decisions, finish the job, and report honestly at the end.
 
 ## Ground rules
 
@@ -96,4 +96,4 @@ If the push is refused for permissions, push to `claude/daily-studio` instead an
 
 ### 8. Final report (your last message)
 
-Date · the four IDs with titles · the Drive link · anything that failed or still looks wrong · new ideas you wrote. Keep it under 12 lines.
+Date · the four IDs with titles · the delivery link · anything that failed or still looks wrong · new ideas you wrote. Keep it under 12 lines.
