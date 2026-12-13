@@ -4,6 +4,18 @@
 **Purpose:** Master editorial reference for memes, comics, Stories, Reels and captions.  
 **Status:** Proposed strategy; audience assumptions must be validated with actual performance data.
 
+## What we almost said
+
+Write the thought someone leaves in the typing box. Give it a physical clue. At school it might be a bag lifted off a bus seat. At work it might be a cursor sitting over a salary figure. At home it might be an extra spoon. A joke can land softly.
+
+For a run of posts, alternate a laugh with a more vulnerable scene. Let school, training, creative work, service shifts, tech, early parenthood and ordinary friendships take turns. A reader outside the job should still understand the feeling. Never use real private chats or identifiable customer details.
+
+### A card to send to a friend
+
+Start with an offer, leave breathing room, then reveal the catch. For Z076 put the official logo in the top margin, set the two free options in a column, and leave a bigger gap before ₹499. Ginger checks the calculator at lower right. Keep the warm background and dark lettering. For Z147 switch to a delighted Rocky tangled in packing tape. For Z149 lower the contrast behind Pablo and let the final line stand alone. Skip the joke when the message itself matters.
+
+[Choose a mood](../06_Content_Bank/By_Mood.md) or [read the six suggested pilots](../06_Content_Bank/Content_Idea_Bank.md). Test with a reader before scheduling. Ask which line they would send to someone and what they would cut.
+
 ## 1. Brand purpose
 
 The Unfiltered Zoo is a character-driven comedy universe in which six expressive animals provide humorous commentary on everyday human behaviour. The goal is to entertain, make ordinary frustrations feel relatable and give people something funny to share with friends.
@@ -18,7 +30,7 @@ The page is a creative hobby first. Growth is welcome, but it should not come at
 
 ### Primary audience hypothesis
 
-English-speaking older teens and young adults, approximately 16–30, who enjoy relatable illustrated humour, dry sarcasm, everyday absurdity and expressive animal characters. This is an editorial hypothesis, not verified demographic research.
+English-speaking readers around 22, with a wider range of roughly 12–32, who enjoy relatable illustrated humour, dry sarcasm, everyday absurdity and expressive animal characters. This is an editorial hypothesis, not verified demographic research.
 
 ### Secondary audience
 
