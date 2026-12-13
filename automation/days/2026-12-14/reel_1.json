@@ -1,0 +1,57 @@
+{
+ "hook": "walking into the friend group 20 minutes late",
+ "hook_until": 2.4,
+ "cover_text": "you're late",
+ "cover_cast": [
+  "Leo",
+  "Frankie",
+  "Coco"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 3.8,
+   "cast": "Leo",
+   "shot": "medium",
+   "motion": "pop",
+   "line": "You're late. I ordered for you.",
+   "speaker": "Leo",
+   "sfx": "pop"
+  },
+  {
+   "start": 3.8,
+   "end": 7.1,
+   "cast": "Frankie",
+   "shot": "close",
+   "motion": "shake",
+   "line": "I'd started the poster.",
+   "speaker": "Frankie",
+   "label": "MISSING",
+   "sfx": "whoosh"
+  },
+  {
+   "start": 7.1,
+   "end": 10.7,
+   "cast": "Ginger",
+   "shot": "close",
+   "motion": "still",
+   "board": "Ginger has acknowledged you.",
+   "sfx": "none"
+  },
+  {
+   "start": 10.7,
+   "end": 15.6,
+   "cast": "Coco",
+   "shot": "medium",
+   "motion": "push",
+   "board": "Coco moves his pillow off your seat.",
+   "sfx": "pop",
+   "sfx_at": 0.8
+  }
+ ],
+ "caption": "Leo ordered you the soup. You don't like the soup. You're having the soup.",
+ "send_to": "the friend who is always late",
+ "id": "R-20261213-02",
+ "title": "You're late",
+ "lead": "Ensemble"
+}
