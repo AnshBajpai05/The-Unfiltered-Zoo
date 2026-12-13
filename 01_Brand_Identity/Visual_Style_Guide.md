@@ -17,5 +17,7 @@ Use the supplied two-line handwritten The Unfiltered Zoo wordmark with curved un
 | Highlight | 1080×1920 | Face centred in circular crop |
 
 The profile grid crops every post to 3:4, so a 1080×1350 post loses about 34 px on each side. Keep faces and punchlines out of the outer 40 px. A carousel's first slide becomes its grid tile. See [Viral Reference Notes](../04_Content_Strategy/Viral_Reference_Notes.md). Use generous margins; avoid tiny captions. Use a licensed rounded handwritten font or custom lettering; no exact font has been approved. Export PNG for static art, MP4 for motion. Inspect at phone size and check spelling.
+## Variety rule (creator decision, 14 Dec 2026)
+Never reuse the same picture of a character. Expression, stance and gaze direction change with the words, and wild expressions are welcome when the joke calls for them. Place the character where the layout breathes, facing the text: corner peek, side panel, top banner, big face or small bottom portrait. Don't use one fixed circle every time. New poses go in `02_Characters/<Name>/poses/` ([Pose library brief](../05_Production_Guidelines/Pose_Library_Brief.md)).
 ## Negative prompt
 No photorealism, neon palette, extra limbs, duplicate characters, species swaps, inconsistent scarf/hoodie, distorted lettering, watermarks, busy backgrounds, or unnecessary props. No imitation of another creator's distinctive character designs.

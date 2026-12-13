@@ -280,14 +280,16 @@ def reel_from_bank(x):
 
 def post_from_bank(x):
     cast, partner = x['cast'], x.get('partner')
-    portrait = 'pair' if partner else 'close'
+    portrait = 'pair' if partner else 'auto'  # auto: expression, pose and layout chosen from the words (post_art.py)
     if x['fmt'] == 'Carousel':
         slides = [{'lines': [p], 'portrait': portrait} for p in x['parts']]
     else:
         slides = [{'lines': x['parts'], 'portrait': portrait}]
     who = SPECIES.get(cast, 'the zoo crew') + (f' and {SPECIES[partner]}' if partner in SPECIES else '')
     alt = f'{who[0].upper() + who[1:]}, with the text: ' + ' / '.join(x['parts'])
-    spec = {'cast': cast, 'slides': slides, 'caption': x.get('aside', ''), 'alt': alt[:480]}
+    for sl in slides:
+        sl['mood'] = x.get('mood')
+    spec = {'cast': cast, 'mood': x.get('mood'), 'slides': slides, 'caption': x.get('aside', ''), 'alt': alt[:480]}
     if partner:
         spec['pair'] = [cast, partner]
     return spec
@@ -301,6 +303,7 @@ def bundle_spec(srcs):
         for sl in spec['slides']:
             sl = dict(sl)
             sl.setdefault('cast', x['cast'] if x['cast'] in CAST else spec.get('cast'))
+            sl.setdefault('mood', x.get('mood'))
             if spec.get('pair'):
                 sl.setdefault('pair', spec['pair'])
             slides.append(sl)
@@ -396,6 +399,9 @@ def render(date):
     out.mkdir(parents=True, exist_ok=True)
     notes = [f'THE UNFILTERED ZOO · {date}', 'Auto-posted at the times in publish_plan.json. To stop one, add HOLD: <ID> to automation/feedback.md.', '']
     problems = []
+    import post_art
+    art_log = AUTO / 'art_history.json'
+    history = post_art.load_history(art_log, skip_prefix=f'{date}_')
     for f in specs(folder):
         s = load(f)
         if s.get('TODO'):
@@ -406,7 +412,7 @@ def render(date):
             files, p, qc = zr.render_reel(s, out, stem)
             files.append(qc)
         else:
-            files, p = zr.render_post(s, out, stem)
+            files, p = zr.render_post(s, out, stem, history)
         problems += [f'{f.name}: {x}' for x in p]
         tags = s.get('hashtags') or (HASHTAGS + (' #CartoonComedy' if f.name.startswith('reel') else ''))
         notes += [f'== {f.stem.upper().replace("_", " ")} · {s.get("id")} · {s.get("title", "")}',
@@ -417,6 +423,7 @@ def render(date):
         if s.get('send_to'):
             notes += [f'Send target: {s["send_to"]}', '']
     (out / f'{date}_captions.txt').write_text('\n'.join(notes), encoding='utf8')
+    post_art.save_history(history, art_log)
     for p in problems:
         print('WARNING', p)
     if not problems:

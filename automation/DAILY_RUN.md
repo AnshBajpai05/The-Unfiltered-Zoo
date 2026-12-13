@@ -56,6 +56,8 @@ This writes `automation/days/$DATE/plan.json` and one editable spec per planned 
 - `cover_text`: 1–3 words. `caption`: one extra beat of joke, not a repeat of the on-screen text. `send_to`: who a viewer would forward it to.
 - `music`: choose one of `playful`, `sneaky`, `bouncy`, `dreamy`, `lofi`, `tender` or `none`. It is original music generated in code, under the sound effects. Use `none` for bone-dry deadpan (Ginger often), `dreamy` or `tender` for night and sincere moments, `sneaky` for schemes and awkwardness, `bouncy` for chaos, `lofi` for comfort, `playful` for everything else. Vary it day to day. Check `automation/feedback.md` for the creator's sound notes.
 
+**Art direction, every post:** never the same picture of a character twice. The renderer picks expression, pose, crop, facing and layout from the words and the mood, and avoids each character's recent looks (`automation/art_history.json`). Where its pick wouldn't suit the line, set `"pose"` on the slide to one of: smug, shocked, panicked, deadpan, side_eye, laughing, crying, cringe, scheming, sleepy, proud, confused, delighted, wistful, facepalm, furious, melting, soft_smile. Go wild when the joke wants it. Leave `"portrait"` unset (or `"auto"`) so the variety system runs.
+
 **Posts from the bank:**
 - Write `caption` (one short line, optionally a natural question) and `alt` (describe what the image actually shows: the character portrait plus the full on-image text).
 - Fix line breaks if a line reads badly. Keep the copy.

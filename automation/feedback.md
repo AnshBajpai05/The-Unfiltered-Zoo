@@ -15,7 +15,8 @@ Write either line anywhere in this file, at the start of a line.
 
 ## Standing notes
 
-- (none yet) Examples: "More Ginger and Pablo this week." "Skip Z045." "Hooks are too long." "No more food endings for Coco this week." "Make Monday's Reels about office life."
+- **Never reuse the same picture of a character** (14 Dec 2026). Expression, stance and gaze direction must change with the words. Wild expressions are welcome when the joke wants them. Use the space smartly: put the character where the text breathes, facing the text. In each post spec, set `"pose": "<expression>"` on any slide where the automatic choice wouldn't fit the line. Check the last 3 days' looks in `automation/art_history.json` before overriding. See `05_Production_Guidelines/Pose_Library_Brief.md`.
+- Examples of other notes: "More Ginger and Pablo this week." "Skip Z045." "Hooks are too long." "No more food endings for Coco this week." "Make Monday's Reels about office life."
 
 ## Posted and how it did (optional)
 

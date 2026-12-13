@@ -8,7 +8,7 @@ Spec formats are documented in automation/SPECS.md. Music comes from zoo_music.p
 """
 import array, functools, json, math, random, re, shutil, subprocess, sys, wave
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageEnhance, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -197,6 +197,12 @@ def crop(name, kind='wide'):
         s = w * .49
         cx, cy = w * CLOSE_X.get(name, .47), h * CLOSE_Y.get(name, .345)
         return im.crop((int(cx - s / 2), int(cy - s / 2), int(cx + s / 2), int(cy + s / 2)))
+    cx, cy = w * CLOSE_X.get(name, .47), h * CLOSE_Y.get(name, .345)
+    if kind == 'face':  # tight on the face: eyes and mouth do the acting
+        s = w * .34
+        return im.crop((int(cx - s / 2), int(cy - s * .58), int(cx + s / 2), int(cy + s * .42)))
+    if kind == 'body':  # head and shoulders with a little of the desk
+        return im.crop((int(cx - w * .36), int(cy - h * .13), int(cx + w * .36), int(cy + h * .135)))
     x0, y0, x1, y1 = WIDE[name]
     return im.crop((int(w * x0), int(h * y0), int(w * x1), int(h * y1)))
 
@@ -272,7 +278,78 @@ W, H = 1080, 1350
 SAFE = 64  # the 3:4 profile grid trims ~34 px per side; stay well inside
 
 
-def post_slide(spec, slide, index, total):
+def art_for(cast, choice, toward=None):
+    """The picture for a choice: a pose cut-out (RGBA) or a poster crop (RGB), turned to face `toward` (L/R)."""
+    if choice['kind'] == 'pose':
+        im = Image.open(choice['path']).convert('RGBA')
+        if toward and choice['facing'] != toward:
+            im = ImageOps.mirror(im)
+        return im
+    im = crop(cast, choice['crop'])
+    return ImageOps.mirror(im) if choice.get('flip') else im
+
+
+def cutout(img, art, box):
+    """Paste a transparent pose into box (contain, bottom-aligned) with a soft ground shadow."""
+    x0, y0, x1, y1 = box
+    scale = min((x1 - x0) / art.width, (y1 - y0) / art.height)
+    a = art.resize((max(1, int(art.width * scale)), max(1, int(art.height * scale))), Image.LANCZOS)
+    x = int((x0 + x1 - a.width) / 2)
+    y = int(y1 - a.height)
+    shadow = Image.new('L', img.size, 0)
+    ImageDraw.Draw(shadow).ellipse((x + a.width * .15, y1 - 26, x + a.width * .85, y1 + 14), fill=90)
+    img.paste(Image.new('RGB', img.size, INK), (0, 0), shadow.filter(ImageFilter.GaussianBlur(14)))
+    img.paste(a, (x, y), a)
+
+
+def place_art(img, cast, choice, layout, title=False):
+    """Draw the art for a layout and return the box left for text."""
+    top = 170
+    pose = choice['kind'] == 'pose'
+    side = 'L' if (hash_side(choice) == 0) else 'R'
+    if layout == 'side':
+        toward = 'R' if side == 'L' else 'L'
+        art = art_for(cast, choice, toward)
+        if side == 'L':
+            box, text = (SAFE + 6, 470, 520, 984), (566, top + 20, W - SAFE - 10, 1230)
+        else:
+            box, text = (W - SAFE - 514, 470, W - SAFE - 6, 984), (SAFE + 10, top + 20, W - SAFE - 514 - 50, 1230)
+        cutout(img, art, (box[0] - 20, box[1] - 120, box[2] + 20, box[3] + 160)) if pose else card(img, art, box, radius=44)
+        return text, 'l'
+    if layout == 'peek':
+        art = art_for(cast, choice, 'L')
+        if pose:
+            cutout(img, art, (500, 640, 1120, 1350))
+        else:
+            card(img, art, (575, 790, 1135, 1350), circle=True)
+        return (SAFE + 10, top + 20, 700, 760), 'l'
+    if layout == 'banner' and not title:
+        art = art_for(cast, choice)
+        if pose:
+            cutout(img, art, (SAFE, top, W - SAFE, 660))
+        else:
+            card(img, art, (SAFE + 14, top + 10, W - SAFE - 14, 640), radius=40)
+        return (SAFE + 26, 700, W - SAFE - 26, 1245), 'm'
+    if layout == 'big' and not title:
+        art = art_for(cast, choice)
+        if pose:
+            cutout(img, art, (120, top, 960, 975))
+        else:
+            card(img, art, (170, top + 16, 910, 950), radius=60)
+        return (SAFE + 26, 1000, W - SAFE - 26, 1262), 'm'
+    art = art_for(cast, choice)  # bottom
+    if pose:
+        cutout(img, art, (290, 800, 790, 1300))
+    else:
+        card(img, art, (330, 855, 750, 1275), circle=True)
+    return (SAFE + 26, top, W - SAFE - 26, 790), 'm'
+
+
+def hash_side(choice):
+    return sum(map(ord, choice['art'])) % 2
+
+
+def post_slide(spec, slide, index, total, history=None, key='', prev=None):
     img = paper(W, H).copy()
     d = ImageDraw.Draw(img)
     put_logo(img, W / 2, 40, 360)
@@ -281,11 +358,35 @@ def post_slide(spec, slide, index, total):
     pair = slide.get('pair', spec.get('pair'))
     ok = True
     if kind == 'macro':
-        card(img, crop(cast, 'close'), (215, 395, 865, 1045), radius=60)
+        import post_art
+        hist = history if history is not None else {}
+        ch = post_art.choose(cast, ' '.join([slide.get('top', ''), slide.get('bottom', ''), spec.get('caption', '')]),
+                             slide.get('mood', spec.get('mood')), key, hist, previous_layout=prev, explicit=slide.get('pose'))
+        if ch['kind'] == 'poster' and ch['crop'] == 'wide':
+            ch = dict(ch, crop='close')
+        art = art_for(cast, ch)
+        cutout(img, art, (175, 360, 905, 1080)) if ch['kind'] == 'pose' else card(img, art, (215, 395, 865, 1045), radius=60)
         ok &= text_block(d, [clean(slide.get('top', '')).upper()], 'head', (SAFE, 160, W - SAFE, 350), INK, 76, 40, spacing=1.08)
         ok &= text_block(d, [clean(slide.get('bottom', '')).upper()], 'head', (SAFE, 1095, W - SAFE, 1290), INK, 76, 40, spacing=1.08)
     elif kind == 'chat':
         ok &= chat(img, d, slide)
+    elif slide.get('portrait', 'auto') == 'auto' and cast in CAST:
+        import post_art
+        hist = history if history is not None else {}
+        lines = [clean(x) for x in slide.get('lines', [])]
+        words = ' '.join(lines + [spec.get('caption', '')])
+        ch = post_art.choose(cast, words, slide.get('mood', spec.get('mood')), key, hist, previous_layout=prev, explicit=slide.get('pose'))
+        y = 170
+        if slide.get('title'):
+            bottom, fits = banner(d, clean(slide['title']), 'head', W - 2 * SAFE - 20, 170, 64, 38, W / 2, y, pad=24)
+            y = bottom + 36
+            ok &= fits
+            if ch['layout'] in ('banner', 'big'):
+                ch['layout'] = 'bottom'
+        (x0, ty0, x1, ty1), align = place_art(img, cast, ch, ch['layout'], title=bool(slide.get('title')))
+        align = slide.get('align', align)
+        ok &= text_block(d, lines, 'hand', (x0, max(ty0, y), x1, ty1), INK, 84, 40, align=align, gap=0.45)
+        slide['_art'] = {k: ch[k] for k in ('layout', 'art', 'expr')}
     else:
         portrait = slide.get('portrait', 'close')
         text_bottom = 790 if portrait != 'none' else 1220
@@ -308,7 +409,10 @@ def post_slide(spec, slide, index, total):
             card(img, crop(pair[0], 'close'), (170, 880, 520, 1230), circle=True)
             card(img, crop(pair[1], 'close'), (560, 880, 910, 1230), circle=True)
     if total > 1:
-        draw_line(d, W - SAFE - 4, H - 64, f'{index} / {total}', 'bold', 34, INK, 'r')
+        label = f'{index} / {total}'
+        lw = width(label, 'bold', 34)
+        d.rounded_rectangle((W - SAFE - lw - 22, H - 74, W - SAFE + 10, H - 22), radius=24, fill=PAPER)
+        draw_line(d, W - SAFE - 4, H - 64, label, 'bold', 34, INK, 'r')
     return img, ok
 
 
@@ -340,11 +444,12 @@ def chat(img, d, slide):
     return y < H - 80
 
 
-def render_post(spec, out_dir, stem):
+def render_post(spec, out_dir, stem, history=None):
     slides = spec['slides']
     files, problems = [], []
     for i, s in enumerate(slides, 1):
-        img, ok = post_slide(spec, s, i, len(slides))
+        prev = (slides[i - 2].get('_art') or {}).get('layout') if i > 1 else None
+        img, ok = post_slide(spec, s, i, len(slides), history, f'{stem}#{i}', prev)
         f = out_dir / f'{stem}_{i:02}.jpg'  # Instagram's API accepts JPEG only
         img.save(f, quality=93, optimize=True)
         files.append(f)
