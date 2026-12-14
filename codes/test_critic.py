@@ -43,6 +43,16 @@ class CriticTest(unittest.TestCase):
         self.write(visual=6)
         self.assertFalse(critic.check("2030-01-01", self.auto, quiet=True))
 
+    def test_two_crops_of_the_poster_are_one_drawing(self):
+        spec = json.loads((self.day / "post_1.json").read_text())
+        spec["slides"].append({"lines": ["another line"], "portrait": "wide", "cast": "Leo"})  # fixed crop: no art choice
+        (self.day / "post_1.json").write_text(json.dumps(spec))
+        choices = json.loads((self.day / "art_choices.json").read_text())
+        choices["posts"]["post_1"]["slides"].append(None)
+        (self.day / "art_choices.json").write_text(json.dumps(choices))
+        self.write(visual=6)
+        self.assertFalse(critic.check("2030-01-01", self.auto, quiet=True))
+
 
 if __name__ == "__main__":
     unittest.main()

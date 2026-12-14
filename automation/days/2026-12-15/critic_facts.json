@@ -2,7 +2,12 @@
  "post_1": {
   "id": "Z134",
   "mode": "feeling",
-  "blockers": [],
+  "blockers": [
+   "slide 2: Frankie's plain poster drawing is already used on post_1 slide 1; a different crop is still the same picture",
+   "slide 3: Frankie's plain poster drawing is already used on post_1 slide 1; a different crop is still the same picture",
+   "slide 4: Frankie's plain poster drawing is already used on post_1 slide 1; a different crop is still the same picture",
+   "slide 5: Frankie's plain poster drawing is already used on post_1 slide 1; a different crop is still the same picture"
+  ],
   "caps": {
    "visual": 6,
    "freshness": 6
@@ -11,7 +16,10 @@
  "post_2": {
   "id": "Z083",
   "mode": "feeling",
-  "blockers": [],
+  "blockers": [
+   "slide 2: Pablo's plain poster drawing is already used on post_2 slide 1; a different crop is still the same picture",
+   "slide 3: Pablo's plain poster drawing is already used on post_2 slide 1; a different crop is still the same picture"
+  ],
   "caps": {
    "visual": 6
   }
@@ -19,7 +27,9 @@
  "post_3": {
   "id": "Z127+Z021+Z002+Z004",
   "mode": "comedy",
-  "blockers": [],
+  "blockers": [
+   "slide 4: Frankie's plain poster drawing is already used on post_1 slide 1; a different crop is still the same picture"
+  ],
   "caps": {
    "visual": 6
   }

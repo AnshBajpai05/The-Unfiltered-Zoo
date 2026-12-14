@@ -38,7 +38,7 @@ def facts(date, auto=AUTO):
     folder = Path(auto) / "days" / date
     choices = load(folder / "art_choices.json", {"posts": {}, "history_before": {}})
     before = choices.get("history_before", {})
-    out, seen_today = {}, {}
+    out, seen_today, poster_today = {}, {}, {}
     for f in sorted(folder.glob("post_*.json")):
         spec = load(f)
         slides = spec.get("slides", [])
@@ -56,6 +56,16 @@ def facts(date, auto=AUTO):
         if items >= 3 and (not slides or not slides[0].get("title") or slides[0]["title"] == COVER_TODO):
             block.append("cluster needs a real theme title on its cover slide")
         for i, (sl, ch) in enumerate(zip(slides, picked), 1):
+            # Every crop of the poster is the same drawing (same hand, same face): one use per character per day.
+            fixed = not ch and sl.get("type") != "chat" and sl.get("portrait") in ("close", "wide", "pair")
+            if fixed or (ch and ch["art"].startswith("poster")):
+                names = sl.get("pair") if sl.get("portrait") == "pair" else [sl.get("cast", spec.get("cast"))]
+                for name in names or []:
+                    if name in poster_today:
+                        block.append(f"slide {i}: {name}'s plain poster drawing is already used on {poster_today[name]}; "
+                                     "a different crop is still the same picture")
+                    else:
+                        poster_today[name] = f"{f.stem} slide {i}"
             if not ch:  # fixed art: the plain poster (close/wide/pair) or group art; chat slides use avatars
                 if sl.get("type") == "chat" or sl.get("portrait") in ("close", "wide", "pair", "crew"):
                     caps["visual"] = min(caps.get("visual", 10), 6)

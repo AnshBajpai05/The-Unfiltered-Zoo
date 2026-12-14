@@ -48,6 +48,7 @@ Not every post is a joke. Pick the mode from the content, then use that column's
 - **8+ needs a stranger test.** Write the reaction you'd expect from someone who has never seen the account. If you can't, it isn't an 8.
 - **Caps from the facts beat opinions.** `python codes/critic.py DATE` measures things that can't be argued with and caps categories (below). Your score may not exceed a cap.
 - **Name the weakest category and the exact fix** (new line, new pose, new layout, new scene art, swap). Then do it.
+- **Never tune scores to the bar.** If every post lands on exactly 8.0, re-score from the images. Changing `portrait` or the crop to get past a blocker is not a fix.
 - **Don't grade your own effort.** Grade what a scroller sees in 2 seconds.
 
 ## 4. Automatic caps and blockers (critic.py)
@@ -56,6 +57,7 @@ Not every post is a joke. Pick the mode from the content, then use that column's
 | --- | --- |
 | Text overflowed, caption or alt missing, logo missing | **Blocker** |
 | A character repeats one of its last 8 looks | **Blocker** |
+| A character's plain poster appears on more than one slide in a day, in any crop | **Blocker** |
 | Cluster of 3+ images with no theme title | **Blocker** |
 | Picture is the plain poster (no pose or scene art) | Visual storytelling ≤ 6 |
 | Line depends on a scene the picture doesn't show | Visual storytelling ≤ 4, Hook ≤ 6 |
