@@ -7,6 +7,8 @@ Every new pose must still be looked at before it is trusted: off-model results g
 
     python codes/pose_maker.py                 make every missing pose (stops politely when the quota runs out)
     python codes/pose_maker.py Frankie 3       make up to 3 missing poses for Frankie
+    python codes/pose_maker.py queue           draw automation/pose_queue.json in order into .cache/pose_review/
+    python codes/pose_maker.py accept Rocky scheming    move a checked drawing into the library
 """
 
 import base64
@@ -150,6 +152,50 @@ def scene(name, note, dest, client=None):
     return dest
 
 
+REVIEW = ROOT / ".cache" / "pose_review"  # drawn but not yet looked at; the renderer never reads this folder
+
+
+def queued():
+    """Poses still wanted: not in the library and not waiting for review."""
+    wanted = json.loads((ROOT / "automation" / "pose_queue.json").read_text(encoding="utf8"))["poses"]
+    return [(n, e) for n, e in wanted if not (ROOT / "02_Characters" / n / "poses" / f"{e}_F.png").exists()
+            and not (REVIEW / f"{n}_{e}.png").exists()]
+
+
+def draw_queue(client=None):
+    left = queued()
+    if left and client is None:
+        from gradio_client import Client
+        client = Client(SPACE, verbose=False)
+    made = 0
+    REVIEW.mkdir(parents=True, exist_ok=True)
+    for name, expr in left:
+        try:
+            raw = generate(client, name, expr)
+        except Exception as e:  # quota or Space hiccup: the next run carries on from here
+            print(f"STOPPED at {name}/{expr}: {type(e).__name__}: {str(e)[:160]}")
+            break
+        cut, fill = cut_out(raw)
+        if not 0.12 <= fill <= 0.85:
+            raw.save(REVIEW / f"rejected_{name}_{expr}.png")
+            print(f"REJECTED {name}/{expr}: cut-out fill {fill:.2f}")
+            continue
+        cut.save(REVIEW / f"{name}_{expr}.png")
+        made += 1
+        print(f"drew {name}/{expr} (fill {fill:.2f})")
+    print(f"{made} drawn, {len(queued())} still to draw. Look at each one in {REVIEW} before accepting it.")
+    return made
+
+
+def accept(name, expr):
+    target = ROOT / "02_Characters" / name / "poses" / f"{expr}_F.png"
+    if target.exists():
+        raise SystemExit(f"{target.name} already exists for {name}; not overwriting it.")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    (REVIEW / f"{name}_{expr}.png").replace(target)
+    print("accepted", target.relative_to(ROOT))
+
+
 def main(only=None, limit=None):
     from gradio_client import Client
 
@@ -186,5 +232,11 @@ def main(only=None, limit=None):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
+    if a[:1] == ["queue"]:
+        draw_queue()
+        sys.exit(0)
+    if a[:1] == ["accept"]:
+        accept(a[1], a[2])
+        sys.exit(0)
     n = main(a[0] if a else None, int(a[1]) if len(a) > 1 else None)
     print(f"{n} new pose(s). Look at every one before trusting it; delete any that are off-model.")
