@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-15",
+ "via": "Picsart connector, approved by the creator in chat",
+ "media": "Picsart Drive: The Unfiltered Zoo/2026-12-15 final",
+ "posts": [
+  {
+   "slot": "post_1",
+   "id": "Z134",
+   "state": "scheduled",
+   "at": "2026-12-15T05:30:00+05:30",
+   "statusLookup": {
+    "accountId": "6b1f59ce4bfd67ce56a51132",
+    "postId": "6b1f6d2edd6707fb5434cd60",
+    "submittedAt": "2026-12-14T04:14:38.143Z",
+    "contentHash": "a87ba5c57609c30274c2dfdb90373ffb"
+   }
+  },
+  {
+   "slot": "post_2",
+   "id": "Z083",
+   "state": "scheduled",
+   "at": "2026-12-15T12:00:00+05:30",
+   "statusLookup": {
+    "accountId": "6b1f59ce4bfd67ce56a51132",
+    "postId": "6b1f6d2f8a064035ad20c387",
+    "submittedAt": "2026-12-14T04:14:39.306Z",
+    "contentHash": "98c68b96b4fb7cc33da322fa35482f9a"
+   }
+  },
+  {
+   "slot": "post_3",
+   "id": "Z127+Z021+Z002+Z004",
+   "state": "scheduled",
+   "at": "2026-12-15T19:00:00+05:30",
+   "statusLookup": {
+    "accountId": "6b1f59ce4bfd67ce56a51132",
+    "postId": "6b1f6d31bf99d965f99b736c",
+    "submittedAt": "2026-12-14T04:14:40.524Z",
+    "contentHash": "d8f94463a627a021c60206dcfe925ffc"
+   }
+  }
+ ]
+}
