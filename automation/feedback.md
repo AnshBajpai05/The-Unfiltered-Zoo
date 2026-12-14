@@ -9,6 +9,10 @@ Write either line anywhere in this file, at the start of a line.
 - `AUTO-POST: OFF` stops all publishing until you delete the line.
 - `HOLD: <ID or date>, …` skips those items, for example `HOLD: Z076, 2026-12-20`. Today's IDs and times are in `automation/days/<date>/publish_plan.json`.
 
+HOLD: 2026-12-14
+
+(14 Dec went out through Picsart, see `automation/days/2026-12-14/picsart.json`. The hold stops the other publisher from posting that day again.)
+
 ## Sound notes
 
 - (none yet) Examples: "Less bouncy music." "Lofi is the favourite." "No music on Ginger reels." "Effects too loud."

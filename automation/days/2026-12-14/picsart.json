@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-14",
+ "via": "Picsart connector, approved by the creator in chat",
+ "posts": [
+  {
+   "slot": "post_1",
+   "id": "P-20261213-11",
+   "state": "published",
+   "at": "2026-12-14T08:33:01+05:30",
+   "url": "https://www.instagram.com/p/Dg6cU7QCqt3/"
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261214-01",
+   "state": "scheduled",
+   "at": "2026-12-14T14:00:00+05:30"
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261214-02",
+   "state": "scheduled",
+   "at": "2026-12-14T19:00:00+05:30"
+  }
+ ]
+}
