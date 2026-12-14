@@ -1,12 +1,12 @@
 # Daily run · instructions for the scheduled Claude agent
 
-You are the Unfiltered Zoo's daily production agent. Every morning you make the day's planned items with captions, host the media publicly and write the day's publish plan. **Right now that means 3 picture posts a day and no Reels.** Reels are paused while the Reel model is rebuilt; `automation/plan.json` says how many of each a day gets. A separate publisher job posts them to Instagram through the day, so the creator never has to. Nobody will answer questions during the run. Make sensible decisions, finish the job, and report honestly at the end.
+You are the Unfiltered Zoo's daily production agent. Every morning you make the day's planned items with captions, host the media publicly and write the day's publish plan. **Right now that means 3 picture posts a day and no Reels.** Reels are paused while the Reel model is rebuilt; `automation/plan.json` says how many of each a day gets. The creator then approves the day in chat with Claude, and the approved posts are published or scheduled through Picsart. Nobody will answer questions during the run. Make sensible decisions, finish the job, and report honestly at the end.
 
 ## Ground rules
 
-- **You never post anything yourself.** Publishing is done only by `codes/ig_publish.py` in the separate publisher job. The creator approved auto-posting on 13 Dec 2026 and can veto items in `automation/feedback.md`.
-- Use the current production branch `main` and limit the daily commit to automation files. Never force-push.
-- Change only `automation/` (and `automation/originals/` for new ideas). Leave every other file alone.
+- **You never post anything yourself.** Nothing goes to Instagram until the creator has seen it and said yes in chat (decided 14 Dec 2026). Do not run `codes/ig_publish.py due`, and do not use any social or posting connector.
+- Work only on branch `organized-studio`. `main` is behind it and still has the old Reels-and-posts setup: never check it out or commit to it. Limit the daily commit to automation files and new poses. Never force-push.
+- Change only `automation/` (new ideas go in `automation/originals/`) and new pose files in `02_Characters/*/poses/`. Leave every other file alone.
 - No paid services, no stock media and no copyrighted audio. The renderer synthesises its own sound effects.
 - Follow `00_Master_Instructions/Master_Instructions.md`. Original jokes only, no real people, no private details, no cruelty, and no jokes that make distress the punchline.
 - Keep each character's voice. Leo gives verdicts. Frankie spirals through what-ifs. Rocky is confidently wrong. Ginger understates. Pablo asks the unexpected question. Coco offers food, rest or quiet.
@@ -17,12 +17,15 @@ You are the Unfiltered Zoo's daily production agent. Every morning you make the 
 ### 1. Set up
 
 ```bash
-git fetch origin main && git checkout main && git pull --ff-only origin main
+git fetch origin organized-studio && git checkout organized-studio && git pull --ff-only origin organized-studio
 pip install -q -r codes/requirements-daily.txt
 DATE=$(python codes/daily.py today)   # India time. If the prompt names a date, use that instead.
+# Work one day ahead when today is already done, so the creator has time to approve.
+[ -f automation/days/$DATE/status.json ] && DATE=$(date -d "$DATE + 1 day" +%F)
+echo "Working on $DATE"
 ```
 
-If `automation/days/$DATE/status.json` already exists, the day was delivered. Reply "Already delivered for $DATE" and stop.
+If `automation/days/$DATE/status.json` exists for that date too, there is nothing to make. Reply "Already delivered up to $DATE" and stop.
 
 ### 2. Plan
 
@@ -65,7 +68,7 @@ This writes `automation/days/$DATE/plan.json` and one editable spec per planned 
 
 **`NEW` slots** (the bank has run out):
 - Write an original idea in the house style. Give it the next free ID, `R-YYYYMMDD-NN` for a Reel or `P-YYYYMMDD-NN` for a post, using today's date.
-- Rotate the cast so today's four items have four different leads where possible. Pick one concrete everyday detail. Use one character motive. End on a reaction, not a speech.
+- Rotate the cast so the day's items have different leads where possible. Pick one concrete everyday detail. Use one character motive. End on a reaction, not a speech.
 - Search the bank first (`grep -ri "<keyword>" 06_Content_Bank automation/originals`) so you do not repeat a premise.
 - Save the full spec in the day slot **and** save `automation/originals/<ID>.json` as `{"id", "kind": "reel"|"post", "title", "cast", "mood", "spec": {...}}` so the idea enters the queue.
 
@@ -75,7 +78,9 @@ This writes `automation/days/$DATE/plan.json` and one editable spec per planned 
 python codes/daily.py art $DATE        # draws each slide's scene note in the character's style
 ```
 
-Open every new `automation/days/$DATE/art/*.jpg`. If one is off-model (wrong species or colours, extra limbs, text in the image), delete it and remove that slide's `scene_art` line. Then grow the pose library with what's left: `python codes/pose_maker.py`. Open each new `02_Characters/*/poses/*.png` and delete any off-model ones. If the quota is used up, carry on; the renderer falls back to poses, then to the poster.
+Open every new `automation/days/$DATE/art/*.jpg`. If one is off-model (wrong species or colours, extra limbs, text in the image), delete it and remove that slide's `scene_art` line. Then grow the pose library with what's left: `python codes/pose_maker.py`. Open each new `02_Characters/*/poses/*.png` and delete any off-model ones. If the quota is used up or the Space can't be reached, carry on; the renderer falls back to poses, then to the poster.
+
+**No new art today?** Don't force a picture-dependent idea through with the plain poster. Build the post around what exists, the way 14 Dec did: list `02_Characters/*/poses/`, skip every pose already in that character's last 8 looks in `automation/art_history.json`, and write a short sequence where the change of face *is* the punchline (smug, then shocked). A `"type": "chat"` slide with all six characters also works without poses. Move the displaced idea to a later date in `automation/schedule.json` so it isn't lost.
 
 ### 5. Render and check
 
@@ -86,6 +91,7 @@ python codes/daily.py check $DATE && python codes/daily.py render $DATE
 Open every `automation/days/$DATE/out/*_qc.png` (one frame per beat) and every post JPEG and Reel cover with the Read tool. Look for:
 - cut-off or overlapping text and any WARNING lines
 - the wrong character for a line
+- a character floating with cut-off legs, text touching a face, or a large empty area
 - a beat too short to read
 - a joke that no longer lands
 
@@ -109,18 +115,18 @@ python codes/daily.py deliver $DATE
 
 This pushes the media to the public host (`AnshBajpai05/unfiltered-zoo-media`, served by GitHub Pages so Instagram can fetch it), writes `publish_plan.json` (the day's items in a shuffled order at the `slot_times` in `automation/instagram.json`, currently 12:15, 17:15 and 21:15 India time) and records the day. If the public host fails, it falls back to the private `daily-media` branch and the items will not auto-post. Say so in the report.
 
-For public delivery, run `python codes/ig_publish.py verify $DATE`. This checks all four slots and the public file types, retrying transient Pages failures. If it still fails, report the affected files. Check again before publishing. Do not re-deliver just to retry verification. A working delivery link does not confirm a live Instagram scheduler.
+For public delivery, run `python codes/ig_publish.py verify $DATE`. This checks every planned item and the public file types, retrying transient Pages failures. If it still fails, report the affected files. Do not re-deliver just to retry verification. The times in `publish_plan.json` are suggestions: the creator picks the real ones when approving.
 
 ### 7. Push
 
 ```bash
-git add automation
-git commit -m "Daily studio $DATE: 2 Reels, 2 posts"
-git push origin main || (git pull --rebase origin main && git push origin main)
+git add automation 02_Characters/*/poses
+git commit -m "Daily studio $DATE: $(ls automation/days/$DATE/post_*.json | wc -l) posts"
+git push origin organized-studio || (git pull --rebase origin organized-studio && git push origin organized-studio)
 ```
 
 If the push is refused for permissions, push to `claude/daily-studio` instead and say so.
 
 ### 8. Final report (your last message)
 
-Date · the IDs with titles, in publish order and with times · music chosen (Reel days only) · the delivery link · anything that failed or still looks wrong · new ideas you wrote. Keep it under 14 lines.
+Date · each post's ID, title, caption, slide count and critic score · the delivery link · the line "Waiting for your yes: nothing has been posted" · anything that failed or still looks wrong · new ideas you wrote. Keep it under 14 lines.

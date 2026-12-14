@@ -1,6 +1,6 @@
 # Daily studio
 
-Every day at **5:00 AM India time** a cloud Claude agent makes the day's posts: **currently 3 picture posts a day, in shapes that keep changing (solo, or 2–5 image clusters), and no Reels** while the Reel model is rebuilt (creator decision, 14 Dec 2026; see [plan.json](plan.json)). A second cloud job **posts them to Instagram** at 12:15, 17:15 and 21:15 India time, in a different order each day. Nobody has to ask. You can veto anything before it goes out (see Controls). One-time setup for posting: [INSTAGRAM_SETUP.md](INSTAGRAM_SETUP.md).
+Every day at **5:00 AM India time** a cloud Claude agent makes the day's posts: **currently 3 picture posts a day, in shapes that keep changing (solo, or 2–5 image clusters), and no Reels** while the Reel model is rebuilt (creator decision, 14 Dec 2026; see [plan.json](plan.json)). It works a day ahead when it can. **Nothing is posted until you say yes:** open a Claude chat, look at the day's posts, approve them, and Claude publishes or schedules them through Picsart (since 14 Dec 2026). The older token-based publisher in [INSTAGRAM_SETUP.md](INSTAGRAM_SETUP.md) was never switched on.
 
 ## What arrives each morning
 
