@@ -47,8 +47,8 @@
     },
     {
      "layout": "peek",
-     "art": "pose:smug_F.png:n",
-     "expr": "smug"
+     "art": "pose:proud_F.png:m",
+     "expr": "proud"
     },
     {
      "layout": "bottom",

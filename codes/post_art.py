@@ -45,6 +45,14 @@ CUES = [  # words in the line or caption that call for a specific face
     (r"\b(great|lovely|inspired|wonderful)\b\.?$", "deadpan"),
     (r"\b(haha|lol|joke)\b", "laughing"),
 ]
+NEAR = {  # close-enough faces when the exact one hasn't been drawn yet
+    "smug": ["proud", "scheming", "side_eye"], "proud": ["smug", "delighted"], "scheming": ["smug", "side_eye"],
+    "shocked": ["panicked", "confused"], "panicked": ["shocked", "cringe"], "cringe": ["panicked", "confused"],
+    "deadpan": ["side_eye", "smug"], "side_eye": ["deadpan", "scheming"], "delighted": ["laughing", "proud"],
+    "laughing": ["delighted"], "sleepy": ["melting", "soft_smile"], "melting": ["sleepy", "facepalm"],
+    "wistful": ["soft_smile", "crying"], "soft_smile": ["wistful", "delighted"], "crying": ["wistful", "cringe"],
+    "confused": ["shocked", "cringe"], "facepalm": ["cringe", "melting"], "furious": ["shocked", "deadpan"],
+}
 # Poster fallbacks. Text-free crops may be mirrored; Pablo's books carry words, so his wide crop never flips.
 CROPS = ["close", "face", "body", "wide"]
 NO_FLIP = {("Pablo", "wide"), ("Pablo", "body"), ("Frankie", "wide")}
@@ -106,12 +114,20 @@ def layouts_for(text_len):
     return ["side", "peek", "banner", "bottom"]
 
 
+def base(art):
+    """The picture itself, ignoring mirroring: a flipped copy is still the same drawing."""
+    parts = art.split(":")
+    return ":".join(parts[:2]) if parts[0] in ("pose", "scene") else art
+
+
 def choose(cast, text, mood, key, history, previous_layout=None, explicit=None, scene=None):
     """Pick expression, art and layout for one slide. Records the choice in `history`."""
     recent = history.setdefault(cast, [])
     seen = {(r["art"], r["layout"]) for r in recent[-REMEMBER:]}
     seen_layouts = [r["layout"] for r in recent[-2:]]
     wanted = [explicit] if explicit else expressions_for(text, mood)
+    for e in list(wanted):  # neighbours rank after every direct match
+        wanted += [n for n in NEAR.get(e, []) if n not in wanted]
     options = []
     if scene and not Path(scene).is_absolute():
         scene = str(ROOT / scene)
@@ -142,6 +158,8 @@ def choose(cast, text, mood, key, history, previous_layout=None, explicit=None, 
             score = rank * 10
             score += 50 if (opt["art"], layout) in seen else 0
             score += 15 if any(r["art"] == opt["art"] for r in recent[-REMEMBER:]) else 0
+            if opt["kind"] in ("pose", "scene") and any(base(r["art"]) == base(opt["art"]) for r in recent[-REMEMBER:]):
+                continue  # same drawing, even mirrored, is a repeat: never reuse it
             score += 12 if layout in seen_layouts else 0
             score += 20 if layout == previous_layout else 0
             score += _seed(key, opt["art"], layout) % 7  # deterministic tie-break, keeps shuffling

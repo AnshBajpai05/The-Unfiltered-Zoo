@@ -38,7 +38,7 @@ def facts(date, auto=AUTO):
     folder = Path(auto) / "days" / date
     choices = load(folder / "art_choices.json", {"posts": {}, "history_before": {}})
     before = choices.get("history_before", {})
-    out = {}
+    out, seen_today = {}, {}
     for f in sorted(folder.glob("post_*.json")):
         spec = load(f)
         slides = spec.get("slides", [])
@@ -62,8 +62,14 @@ def facts(date, auto=AUTO):
                 continue
             cast = sl.get("cast", spec.get("cast"))
             recent = before.get(cast, [])[-8:]
-            if any(r["art"] == ch["art"] and r["layout"] == ch["layout"] for r in recent):
-                block.append(f"slide {i}: {cast} repeats a recent look ({ch['art']}, {ch['layout']})")
+            same = lambda a, b: a == b or (a.startswith(("pose:", "scene:")) and a.split(":")[:2] == b.split(":")[:2])
+            if any(same(r["art"], ch["art"]) and (r["layout"] == ch["layout"] or not ch["art"].startswith("poster"))
+                   for r in recent):
+                block.append(f"slide {i}: {cast} repeats a recent drawing ({ch['art']}, {ch['layout']})")
+            seen_today.setdefault(cast, [])
+            if ch["art"].startswith("pose:") and any(same(a, ch["art"]) for a in seen_today[cast]):
+                block.append(f"slide {i}: {cast} uses the same pose twice today ({ch['art']})")
+            seen_today[cast].append(ch["art"])
             if ch["art"].startswith("poster"):
                 caps["visual"] = min(caps.get("visual", 10), 6)
             if sl.get("scene") and not ch["art"].startswith("scene"):
