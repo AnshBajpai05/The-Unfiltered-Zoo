@@ -16,44 +16,33 @@
     },
     {
      "layout": "bottom",
-     "art": "poster:face:m",
-     "expr": "smug"
+     "art": "pose:shocked_F.png:m",
+     "expr": "shocked"
     }
    ],
    "problems": []
   },
   "post_3": {
    "slides": [
-    null,
     {
      "layout": "peek",
-     "art": "poster:close:m",
-     "expr": "smug"
+     "art": "pose:confused_F.png:n",
+     "expr": "confused"
     },
     {
      "layout": "bottom",
-     "art": "poster:body:n",
-     "expr": "scheming"
-    },
-    {
-     "layout": "bottom",
-     "art": "poster:body:m",
-     "expr": "smug"
+     "art": "pose:panicked_F.png:n",
+     "expr": "panicked"
     },
     {
      "layout": "side",
-     "art": "poster:face:n",
-     "expr": "smug"
-    },
-    {
-     "layout": "peek",
-     "art": "pose:proud_F.png:m",
-     "expr": "proud"
+     "art": "pose:cringe_F.png:n",
+     "expr": "cringe"
     },
     {
      "layout": "bottom",
-     "art": "poster:face:n",
-     "expr": "smug"
+     "art": "pose:shocked_F.png:m",
+     "expr": "shocked"
     }
    ],
    "problems": []

@@ -1,64 +1,44 @@
 {
- "cast": "Coco",
+ "id": "P-20261214-02",
+ "title": "Frankie sends one text",
+ "lead": "Frankie",
+ "cast": "Frankie",
+ "mood": "Awkward",
  "slides": [
   {
-   "title": "Everyone's maxxing something.",
+   "title": "FRANKIE SENDS ONE TEXT",
+   "pose": "confused",
    "lines": [
-    "Six animals. Six routines."
-   ],
-   "portrait": "crew"
-  },
-  {
-   "title": "SLEEPMAXXING",
-   "cast": "Coco",
-   "lines": [
-    "Coco. Since before it had a name."
+    "7:02 PM",
+    "\"hey, free this weekend?\""
    ]
   },
   {
-   "title": "BACKUP-PLAN-MAXXING",
-   "cast": "Frankie",
+   "title": "7:03 PM",
+   "pose": "panicked",
    "lines": [
-    "Frankie. Plan B through Plan K, laminated."
+    "Seen.",
+    "No reply."
    ]
   },
   {
-   "title": "SIDE-QUEST-MAXXING",
-   "cast": "Rocky",
+   "title": "7:06 PM",
+   "pose": "cringe",
    "lines": [
-    "Rocky. Went out for milk.",
-    "Came back with a kayak paddle.",
-    "No milk."
+    "Rereads \"hey\".",
+    "Was it too aggressive?"
    ]
   },
   {
-   "title": "SILENCE-MAXXING",
-   "cast": "Ginger",
+   "title": "7:09 PM",
+   "pose": "shocked",
    "lines": [
-    "Ginger. Aeroplane mode. On the ground."
-   ]
-  },
-  {
-   "title": "FEEDBACK-MAXXING",
-   "cast": "Leo",
-   "lines": [
-    "Leo. Accepts all feedback.",
-    "Implements his own."
-   ]
-  },
-  {
-   "title": "WONDER-MAXXING",
-   "cast": "Pablo",
-   "lines": [
-    "Pablo. 8:01 AM.",
-    "Already questioning the toaster."
+    "\"yes!! sorry, was driving\"",
+    "Frankie has moved cities."
    ]
   }
  ],
- "caption": "Pick your maxxing. Coco says he got there first.",
- "alt": "Seven-slide carousel. Each of six cartoon animals has a 'maxxing' habit, from Coco's sleepmaxxing to Pablo questioning the toaster at 8 AM.",
- "send_to": "the friend whose whole personality is one of these",
- "id": "P-20261213-02",
- "title": "Zoo-maxxing",
- "lead": "Ensemble"
+ "caption": "Seven minutes. That's all it took.",
+ "alt": "Four-slide carousel of a cartoon frog in a green hoodie. 7:02 PM: he texts 'hey, free this weekend?'. 7:03 PM: seen, no reply, and he panics. 7:06 PM: he rereads 'hey' and wonders if it was too aggressive. 7:09 PM: the reply says 'yes!! sorry, was driving', but Frankie has moved cities.",
+ "send_to": "the friend who double-checks a text after sending it"
 }

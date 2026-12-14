@@ -8,19 +8,15 @@
   }
  },
  "post_2": {
-  "id": "Z076+P-20261213-09",
+  "id": "P-20261214-01",
   "mode": "comedy",
   "blockers": [],
-  "caps": {
-   "visual": 6
-  }
+  "caps": {}
  },
  "post_3": {
-  "id": "P-20261213-02",
+  "id": "P-20261214-02",
   "mode": "comedy",
   "blockers": [],
-  "caps": {
-   "visual": 6
-  }
+  "caps": {}
  }
 }

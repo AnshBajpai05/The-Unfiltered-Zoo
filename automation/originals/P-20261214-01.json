@@ -1,0 +1,33 @@
+{
+ "id": "P-20261214-01",
+ "kind": "post",
+ "title": "Leo in a meeting",
+ "cast": "Leo",
+ "mood": "Pride",
+ "spec": {
+  "cast": "Leo",
+  "slides": [
+   {
+    "title": "LEO IN EVERY MEETING",
+    "align": "l",
+    "pose": "smug",
+    "lines": [
+     "\"Let's circle back to me.\"",
+     "\"I'll allow it.\"",
+     "\"Great question. Next.\"",
+     "\"As I predicted.\""
+    ]
+   },
+   {
+    "title": "\"LEO, WHAT DO YOU THINK?\"",
+    "pose": "shocked",
+    "lines": [
+     "He was not listening."
+    ]
+   }
+  ],
+  "caption": "He has asked for the question in writing.",
+  "alt": "Two-slide carousel. Slide 1: a smug cartoon lion with his confident meeting lines: 'Let's circle back to me', 'I'll allow it', 'Great question. Next' and 'As I predicted'. Slide 2: someone asks 'Leo, what do you think?' and the lion's jaw drops, with the line 'He was not listening.'",
+  "send_to": "the colleague who talks the most and hears the least"
+ }
+}

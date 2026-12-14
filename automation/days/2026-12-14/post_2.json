@@ -1,34 +1,30 @@
 {
- "id": "Z076+P-20261213-09",
- "title": "Friendship rates / Leo's meeting phrases",
- "lead": "Ginger",
- "cast": "Ginger",
+ "id": "P-20261214-01",
+ "title": "Leo in a meeting",
+ "lead": "Leo",
+ "cast": "Leo",
+ "mood": "Pride",
  "slides": [
   {
-   "title": "Leo's phrases for sounding confident in meetings",
+   "title": "LEO IN EVERY MEETING",
    "align": "l",
+   "pose": "smug",
    "lines": [
-    "1. \"Per my last thought.\"",
-    "2. \"Let's circle back to me.\"",
-    "3. \"I'll allow it.\"",
-    "4. \"Great question. Next.\"",
-    "5. \"I was about to say that.\""
-   ],
-   "cast": "Leo"
+    "\"Let's circle back to me.\"",
+    "\"I'll allow it.\"",
+    "\"Great question. Next.\"",
+    "\"As I predicted.\""
+   ]
   },
   {
+   "title": "\"LEO, WHAT DO YOU THINK?\"",
+   "pose": "shocked",
    "lines": [
-    "Vent to me anytime.",
-    "Listening ₹0",
-    "Hating them with you ₹0",
-    "Acting surprised when you get back together ₹499"
-   ],
-   "portrait": "auto",
-   "cast": "Ginger"
+    "He was not listening."
+   ]
   }
  ],
- "caption": "Leo has phrases. Ginger has rates. Both are non-negotiable.",
- "alt": "2-slide carousel. An orange tabby cartoon cat with a sideways glance, with the text: Vent to me anytime. / Listening ₹0 / Hating them with you ₹0 / Acting surprised when you get back together ₹499 Next: Cartoon lion under a list of five confident but terrible meeting phrases.",
- "bundle_note": "Write one caption for the whole carousel and a cover title if there is a cover slide.",
- "send_to": "the friend you vent to, and the colleague who says 'per my last email'"
+ "caption": "He has asked for the question in writing.",
+ "alt": "Two-slide carousel. Slide 1: a smug cartoon lion with his confident meeting lines: 'Let's circle back to me', 'I'll allow it', 'Great question. Next' and 'As I predicted'. Slide 2: someone asks 'Leo, what do you think?' and the lion's jaw drops, with the line 'He was not listening.'",
+ "send_to": "the colleague who talks the most and hears the least"
 }

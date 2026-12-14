@@ -1,0 +1,47 @@
+{
+ "id": "P-20261214-02",
+ "kind": "post",
+ "title": "Frankie sends one text",
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "spec": {
+  "cast": "Frankie",
+  "slides": [
+   {
+    "title": "FRANKIE SENDS ONE TEXT",
+    "pose": "confused",
+    "lines": [
+     "7:02 PM",
+     "\"hey, free this weekend?\""
+    ]
+   },
+   {
+    "title": "7:03 PM",
+    "pose": "panicked",
+    "lines": [
+     "Seen.",
+     "No reply."
+    ]
+   },
+   {
+    "title": "7:06 PM",
+    "pose": "cringe",
+    "lines": [
+     "Rereads \"hey\".",
+     "Was it too aggressive?"
+    ]
+   },
+   {
+    "title": "7:09 PM",
+    "pose": "shocked",
+    "lines": [
+     "\"yes!! sorry, was driving\"",
+     "Frankie has moved cities."
+    ]
+   }
+  ],
+  "caption": "Seven minutes. That's all it took.",
+  "alt": "Four-slide carousel of a cartoon frog in a green hoodie. 7:02 PM: he texts 'hey, free this weekend?'. 7:03 PM: seen, no reply, and he panics. 7:06 PM: he rereads 'hey' and wonders if it was too aggressive. 7:09 PM: the reply says 'yes!! sorry, was driving', but Frankie has moved cities.",
+  "send_to": "the friend who double-checks a text after sending it"
+ }
+}

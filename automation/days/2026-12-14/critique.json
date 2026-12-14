@@ -1,7 +1,7 @@
 {
  "post_1": {
   "mode": "comedy",
-  "round": 2,
+  "round": 3,
   "scores": {
    "humour": 8,
    "surprise": 8,
@@ -18,9 +18,9 @@
    "surprise": "each role now ends on a specific twist: 2:47 AM 'guys', pizza within 3 seconds",
    "relatability": "everyone can map these six onto their own group chat instantly",
    "character": "each detail is the bible's drive: Leo authority, Ginger bluntness, Coco food, Pablo abstraction",
-   "visual": "capped: tiny poster avatars; the chat layout carries it, art adds nothing",
+   "visual": "capped (poster art), but the avatars now fill their circles and the page is filled edge to edge; faces read at phone size",
    "hook": "title 'EVERY GROUP CHAT HAS THESE SIX' is an identity hook that invites tagging",
-   "readability": "six bubbles readable on a phone, a little dense at the bottom",
+   "readability": "six evenly spaced bubbles, no empty strip at the bottom",
    "freshness": "no repeat of this format or these lines in the last 7 days",
    "share": "gets forwarded straight into the reader's own group chat"
   },
@@ -33,54 +33,54 @@
   "scores": {
    "humour": 8,
    "surprise": 8,
-   "relatability": 8,
+   "relatability": 9,
    "character": 9,
-   "visual": 6,
+   "visual": 9,
    "hook": 8,
-   "readability": 7,
-   "freshness": 7,
-   "share": 8
-  },
-  "reasons": {
-   "humour": "'Let's circle back to me' and the ₹499 'acting surprised' line both land",
-   "surprise": "the ₹499 price reveal after two ₹0 lines is a proper turn",
-   "relatability": "everyone has the venting friend and the meeting-phrase colleague",
-   "character": "Leo's list is pure verdict-energy; Ginger pricing friendship is exactly her",
-   "visual": "capped: Ginger is still the plain poster; Leo's smug pose works",
-   "hook": "slide 1 now opens on Leo's smug pose beside the list",
-   "readability": "Leo's list is small in the side layout",
-   "freshness": "unrelated pair with no shared theme beyond the caption",
-   "share": "send to the friend you vent to"
-  },
-  "weakest": "visual",
-  "fix": "scene art for Ginger leaning back with a calculator, one brow raised (her pose note), when the GPU quota resets"
- },
- "post_3": {
-  "mode": "comedy",
-  "round": 2,
-  "scores": {
-   "humour": 8,
-   "surprise": 8,
-   "relatability": 8,
-   "character": 9,
-   "visual": 6,
-   "hook": 7,
    "readability": 8,
    "freshness": 8,
    "share": 8
   },
   "reasons": {
-   "humour": "kayak paddle with no milk, aeroplane mode on the ground, questioning the toaster",
-   "surprise": "each 'maxxing' turns into the character's own flaw",
-   "relatability": "maxxing slang plus habits people really have",
-   "character": "every slide is that animal's drive (Coco sleep, Frankie backup plans, Rocky side quests)",
-   "visual": "capped: five of seven slides are the plain poster",
-   "hook": "cover 'Everyone's maxxing something' with the group art is generic",
-   "readability": "short lines, readable",
-   "freshness": "first use of this format",
-   "share": "send to the friend whose personality is one of these"
+   "humour": "four smug lines ('Great question. Next.') then 'He was not listening.' under a roaring-in-terror Leo",
+   "surprise": "swipe flips the most confident face in the zoo into the most frightened one",
+   "relatability": "everyone has been asked a direct question in a meeting they left mentally",
+   "character": "'I'll allow it' and 'As I predicted' are Leo's authority drive; the reveal is his main fear, being proven wrong",
+   "visual": "the smug-to-shocked change is the punchline; works with the text covered",
+   "hook": "'LEO IN EVERY MEETING' beside crossed arms reads in one second; a list hook is familiar",
+   "readability": "large quotes, one-line punchline, nothing on top of the character",
+   "freshness": "first use of this two-beat format; different layouts on each slide",
+   "share": "goes to the colleague who talks most and hears least"
+  },
+  "weakest": "hook",
+  "fix": "a meeting prop (whiteboard, laptop) in the art when scene art is available"
+ },
+ "post_3": {
+  "mode": "comedy",
+  "round": 3,
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 10,
+   "visual": 8,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 8,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Rereads \"hey\". Was it too aggressive?' is the laugh; 'Frankie has moved cities.' tops it",
+   "surprise": "'yes!! sorry, was driving' is the innocent answer, then the escalation to moving cities",
+   "relatability": "re-reading a sent text after being left on seen is universal",
+   "character": "pure Frankie: anticipating every outcome of an ambiguous silence",
+   "visual": "four different drawings track the spiral; slide 1 is a calm chin-on-hand, slide 4 hands-up; the panic face reads slightly more tearful than panicked",
+   "hook": "'FRANKIE SENDS ONE TEXT' plus 7:02 PM promises that something goes wrong",
+   "readability": "two short lines a slide at large size",
+   "freshness": "timeline format not used yet; three different layouts",
+   "share": "goes to the friend who double-checks a text after sending it"
   },
   "weakest": "visual",
-  "fix": "poses: Coco sleepy, Rocky delighted, Ginger melting, Pablo confused, Frankie smug; then a sharper cover hook"
+  "fix": "a phone in his hand on slides 1 and 3 when scene art is available"
  }
 }

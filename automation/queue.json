@@ -1,6 +1,6 @@
 {
  "built": "2026-12-14",
- "count": 203,
+ "count": 205,
  "items": [
   {
    "id": "Z001",
@@ -3727,6 +3727,88 @@
     "send_to": "the group chat, on 3 January"
    },
    "source": "trend-remixes"
+  },
+  {
+   "id": "P-20261214-01",
+   "kind": "post",
+   "title": "Leo in a meeting",
+   "cast": "Leo",
+   "mood": "Pride",
+   "spec": {
+    "cast": "Leo",
+    "slides": [
+     {
+      "title": "LEO IN EVERY MEETING",
+      "align": "l",
+      "pose": "smug",
+      "lines": [
+       "\"Let's circle back to me.\"",
+       "\"I'll allow it.\"",
+       "\"Great question. Next.\"",
+       "\"As I predicted.\""
+      ]
+     },
+     {
+      "title": "\"LEO, WHAT DO YOU THINK?\"",
+      "pose": "shocked",
+      "lines": [
+       "He was not listening."
+      ]
+     }
+    ],
+    "caption": "He has asked for the question in writing.",
+    "alt": "Two-slide carousel. Slide 1: a smug cartoon lion with his confident meeting lines: 'Let's circle back to me', 'I'll allow it', 'Great question. Next' and 'As I predicted'. Slide 2: someone asks 'Leo, what do you think?' and the lion's jaw drops, with the line 'He was not listening.'",
+    "send_to": "the colleague who talks the most and hears the least"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261214-02",
+   "kind": "post",
+   "title": "Frankie sends one text",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "spec": {
+    "cast": "Frankie",
+    "slides": [
+     {
+      "title": "FRANKIE SENDS ONE TEXT",
+      "pose": "confused",
+      "lines": [
+       "7:02 PM",
+       "\"hey, free this weekend?\""
+      ]
+     },
+     {
+      "title": "7:03 PM",
+      "pose": "panicked",
+      "lines": [
+       "Seen.",
+       "No reply."
+      ]
+     },
+     {
+      "title": "7:06 PM",
+      "pose": "cringe",
+      "lines": [
+       "Rereads \"hey\".",
+       "Was it too aggressive?"
+      ]
+     },
+     {
+      "title": "7:09 PM",
+      "pose": "shocked",
+      "lines": [
+       "\"yes!! sorry, was driving\"",
+       "Frankie has moved cities."
+      ]
+     }
+    ],
+    "caption": "Seven minutes. That's all it took.",
+    "alt": "Four-slide carousel of a cartoon frog in a green hoodie. 7:02 PM: he texts 'hey, free this weekend?'. 7:03 PM: seen, no reply, and he panics. 7:06 PM: he rereads 'hey' and wonders if it was too aggressive. 7:09 PM: the reply says 'yes!! sorry, was driving', but Frankie has moved cities.",
+    "send_to": "the friend who double-checks a text after sending it"
+   },
+   "source": "daily-originals"
   }
  ]
 }

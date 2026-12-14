@@ -201,6 +201,9 @@ def crop(name, kind='wide'):
     if kind == 'face':  # tight on the face: eyes and mouth do the acting
         s = w * .34
         return im.crop((int(cx - s / 2), int(cy - s * .58), int(cx + s / 2), int(cy + s * .42)))
+    if kind == 'avatar':  # a little looser than 'face', nudged towards where each one looks
+        s, cx = w * .40, cx + w * {'Leo': .035, 'Ginger': .02}.get(name, 0)
+        return im.crop((int(cx - s / 2), int(cy - s * .57), int(cx + s / 2), int(cy + s * .43)))
     if kind == 'body':  # head and shoulders with a little of the desk
         return im.crop((int(cx - w * .36), int(cy - h * .13), int(cx + w * .36), int(cy + h * .135)))
     x0, y0, x1, y1 = WIDE[name]
@@ -261,6 +264,21 @@ def card(img, art, box, radius=46, outline=8, zoom=1.0, dim=1.0, circle=False):
     img.paste(piece, (x0, y0), m)
 
 
+def avatar(img, name, box):
+    """A chat picture: the face fills a thin-ringed circle, so the character is readable at phone size."""
+    x0, y0, x1, y1 = box
+    s, k = x1 - x0, 4  # supersample: PIL draws ellipses without anti-aliasing
+    face = crop(name, 'avatar').resize((s * k, s * k), Image.LANCZOS).convert('RGB')
+    tile = Image.new('RGB', (s * k, s * k), INK)
+    inner = Image.new('L', tile.size, 0)
+    ring = 5 * k
+    ImageDraw.Draw(inner).ellipse((ring, ring, s * k - ring - 1, s * k - ring - 1), fill=255)
+    tile.paste(face, (0, 0), inner)
+    outer = Image.new('L', tile.size, 0)
+    ImageDraw.Draw(outer).ellipse((0, 0, s * k - 1, s * k - 1), fill=255)
+    img.paste(tile.resize((s, s), Image.LANCZOS), (x0, y0), outer.resize((s, s), Image.LANCZOS))
+
+
 def brush(d, box, fill=HONEY):
     """A soft hand-painted banner: rounded bar with ragged ends."""
     x0, y0, x1, y1 = box
@@ -293,23 +311,37 @@ def art_for(cast, choice, toward=None):
     return ImageOps.mirror(im) if choice.get('flip') else im
 
 
+def cut_at_legs(art):
+    """True when the drawing itself runs off its bottom edge (no feet), so it can't stand in mid-page."""
+    a = art.getchannel('A')
+    strip = a.crop((0, a.height - 4, a.width, a.height)).point(lambda v: 255 if v > 128 else 0)
+    return strip.getbbox() is not None
+
+
 def cutout(img, art, box):
-    """Paste a transparent pose into box (contain, bottom-aligned) with a soft ground shadow."""
+    """Paste a transparent pose into box (contain, bottom-aligned) with a soft ground shadow.
+    A drawing with no feet goes to the page's bottom edge instead, as if the page frames it."""
     x0, y0, x1, y1 = box
+    legless = cut_at_legs(art)
+    if legless:
+        y1 = img.height + 4
     scale = min((x1 - x0) / art.width, (y1 - y0) / art.height)
     a = art.resize((max(1, int(art.width * scale)), max(1, int(art.height * scale))), Image.LANCZOS)
     x = int((x0 + x1 - a.width) / 2)
     y = int(y1 - a.height)
-    shadow = Image.new('L', img.size, 0)
-    ImageDraw.Draw(shadow).ellipse((x + a.width * .15, y1 - 26, x + a.width * .85, y1 + 14), fill=90)
-    img.paste(Image.new('RGB', img.size, INK), (0, 0), shadow.filter(ImageFilter.GaussianBlur(14)))
+    if not legless:
+        shadow = Image.new('L', img.size, 0)
+        ImageDraw.Draw(shadow).ellipse((x + a.width * .15, y1 - 26, x + a.width * .85, y1 + 14), fill=90)
+        img.paste(Image.new('RGB', img.size, INK), (0, 0), shadow.filter(ImageFilter.GaussianBlur(14)))
     img.paste(a, (x, y), a)
 
 
-def place_art(img, cast, choice, layout, title=False):
-    """Draw the art for a layout and return the box left for text."""
+def place_art(img, cast, choice, layout, title=False, short=False, few=False):
+    """Draw the art for a layout and return the box left for text. short: few words, so the character gets more room."""
     top = 170
     pose = choice['kind'] == 'pose'
+    if pose and layout in ('banner', 'big') and cut_at_legs(art_for(cast, choice)):
+        layout = choice['layout'] = 'bottom'
     side = 'L' if (hash_side(choice) == 0) else 'R'
     if layout == 'side':
         toward = 'R' if side == 'L' else 'L'
@@ -319,6 +351,8 @@ def place_art(img, cast, choice, layout, title=False):
         else:
             box, text = (W - SAFE - 514, 470, W - SAFE - 6, 984), (SAFE + 10, top + 20, W - SAFE - 514 - 50, 1230)
         cutout(img, art, (box[0] - 20, box[1] - 120, box[2] + 20, box[3] + 160)) if pose else card(img, art, box, radius=44)
+        if pose and few:  # lift a short text into the open space beside and above the head
+            text = (*text[:3], 960)
         return text, 'l'
     if layout == 'peek':
         art = art_for(cast, choice, 'L')
@@ -343,10 +377,10 @@ def place_art(img, cast, choice, layout, title=False):
         return (SAFE + 26, 1000, W - SAFE - 26, 1262), 'm'
     art = art_for(cast, choice)  # bottom
     if pose:
-        cutout(img, art, (200, 720, 880, 1320))
+        cutout(img, art, (110, 600, 970, 1325) if short else (170, 720, 910, 1325))
     else:
         card(img, art, (330, 855, 750, 1275), circle=True)
-    return (SAFE + 26, top, W - SAFE - 26, 760 if pose else 790), 'm'
+    return (SAFE + 26, top, W - SAFE - 26, (560 if short else 720) if pose else 790), 'm'
 
 
 def hash_side(choice):
@@ -389,9 +423,10 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
             ok &= fits
             if ch['layout'] in ('banner', 'big'):
                 ch['layout'] = 'bottom'
-        (x0, ty0, x1, ty1), align = place_art(img, cast, ch, ch['layout'], title=bool(slide.get('title')))
+        short = sum(map(len, lines)) <= 32
+        (x0, ty0, x1, ty1), align = place_art(img, cast, ch, ch['layout'], title=bool(slide.get('title')), short=short, few=sum(map(len, lines)) <= 50)
         align = slide.get('align', align)
-        ok &= text_block(d, lines, 'hand', (x0, max(ty0, y), x1, ty1), INK, 84, 40, align=align, gap=0.45)
+        ok &= text_block(d, lines, 'hand', (x0, max(ty0, y), x1, ty1), INK, 112 if short else 88, 40, align=align, gap=0.3 if short else 0.45)
         slide['_art'] = {k: ch[k] for k in ('layout', 'art', 'expr')}
     else:
         portrait = slide.get('portrait', 'close')
@@ -417,8 +452,13 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
     if total > 1:
         label = f'{index} / {total}'
         lw = width(label, 'bold', 34)
-        d.rounded_rectangle((W - SAFE - lw - 22, H - 74, W - SAFE + 10, H - 22), radius=24, fill=PAPER)
-        draw_line(d, W - SAFE - 4, H - 64, label, 'bold', 34, INK, 'r')
+        right = W - SAFE + 10
+        if (slide.get('_art') or {}).get('layout') in ('peek', 'side'):  # the empty corner, never on the character
+            patch = [img.crop((x, H - 74, x + lw + 32, H - 22)).convert('L') for x in (W - SAFE - lw - 22, SAFE - 10)]
+            busy = [max(p.getdata()) - min(p.getdata()) for p in patch]
+            right = SAFE + lw + 22 if busy[1] < busy[0] else right
+        d.rounded_rectangle((right - lw - 32, H - 74, right, H - 22), radius=24, fill=PAPER)
+        draw_line(d, right - 14, H - 64, label, 'bold', 34, INK, 'r')
     return img, ok
 
 
@@ -427,27 +467,34 @@ def chat(img, d, slide):
     header = clean(slide.get('header', 'the zoo (6)'))
     d.rounded_rectangle((SAFE, 150, W - SAFE, 240), radius=28, fill=INK)
     draw_line(d, W / 2, 150 + (90 - cap('bold') * 50) / 2, header, 'bold', 50, PAPER, 'm')
+    bottom = H - 70
     for size in range(64, 28, -2):
-        av = round(size * 1.6)
+        av = max(round(size * 1.6), min(132, 800 // max(1, len(msgs))))
         name_h = round(size * 0.6)
-        y, layout = 272, []
+        y, layout = 278, []
         for who, text in msgs:
-            lines = wrap(clean(text), 'hand', size, W - 2 * SAFE - av - 90)
+            lines = wrap(clean(text), 'hand', size, W - 2 * SAFE - av - 80)
             bh = visual('hand', size, len(lines), 1.12) + 30
-            layout.append((who, lines, y, bh))
-            y += max(name_h + 10 + bh, av) + 22
-        if y < H - 80:
+            layout.append((who, lines, bh, max(name_h + 10 + bh, av)))
+            y += layout[-1][3] + 22
+        y -= 22
+        if y <= bottom:
             break
-    for who, lines, y, bh in layout:
-        card(img, crop(who, 'close'), (SAFE + 10, y + 6, SAFE + 10 + av - 20, y + av - 14), circle=True)
-        bx = SAFE + av + 16
+    fits = y <= bottom
+    # Share the spare height between messages so the page fills instead of leaving an empty strip.
+    gap = 22 + min(44, max(0, bottom - y) / max(1, len(msgs) - 1))
+    y = 278
+    for who, lines, bh, row in layout:
+        avatar(img, who, (SAFE - 12, round(y), SAFE - 12 + av, round(y) + av))
+        bx = SAFE + av + 12
         draw_line(d, bx + 6, y, who, 'bold', name_h, OLIVE)
         by = y + name_h + 10
         bw = max(width(l, 'hand', size) for l in lines) + 44
         d.rounded_rectangle((bx, by, bx + bw, by + bh), radius=26, fill=HONEY_LIGHT, outline=INK, width=3)
         for i, line in enumerate(lines):
             draw_line(d, bx + 22, by + 15 + i * size * 1.12, line, 'hand', size, INK)
-    return y < H - 80
+        y += row + gap
+    return fits
 
 
 def render_post(spec, out_dir, stem, history=None):

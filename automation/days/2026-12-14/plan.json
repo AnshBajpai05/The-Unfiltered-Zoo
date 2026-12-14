@@ -55,134 +55,94 @@
   },
   {
    "slot": "post_2.json",
-   "id": "Z076+P-20261213-09",
-   "kind": "post",
-   "bundle": [
-    "Z076",
-    "P-20261213-09"
-   ],
-   "source": [
-    {
-     "id": "Z076",
-     "title": "Friendship rates",
-     "cast": "Ginger",
-     "mood": "Dry",
-     "fmt": "Picture",
-     "pose": "Ginger leans back with a calculator and one raised brow.",
-     "parts": [
-      "Vent to me anytime.",
-      "Listening ₹0",
-      "Hating them with you ₹0",
-      "Acting surprised when you get back together ₹499"
-     ],
-     "kind": "post",
-     "source": "bank"
-    },
-    {
-     "id": "P-20261213-09",
-     "kind": "post",
-     "title": "Leo's meeting phrases",
-     "cast": "Leo",
-     "mood": "Pride",
-     "spec": {
-      "cast": "Leo",
-      "slides": [
-       {
-        "title": "Leo's phrases for sounding confident in meetings",
-        "align": "l",
-        "lines": [
-         "1. \"Per my last thought.\"",
-         "2. \"Let's circle back to me.\"",
-         "3. \"I'll allow it.\"",
-         "4. \"Great question. Next.\"",
-         "5. \"I was about to say that.\""
-        ]
-       }
-      ],
-      "caption": "Leo is available for coaching. Leo has not been asked.",
-      "alt": "Cartoon lion under a list of five confident but terrible meeting phrases.",
-      "send_to": "the colleague who says 'let's take this offline'"
-     },
-     "source": "trend-remixes"
-    }
-   ]
-  },
-  {
-   "slot": "post_3.json",
-   "id": "P-20261213-02",
+   "id": "P-20261214-01",
    "kind": "post",
    "source": {
-    "id": "P-20261213-02",
+    "id": "P-20261214-01",
     "kind": "post",
-    "title": "Zoo-maxxing",
-    "cast": "Ensemble",
-    "mood": "Mischief",
-    "window": [
-     "2026-12-14",
-     "2027-03-31"
-    ],
+    "title": "Leo in a meeting",
+    "cast": "Leo",
+    "mood": "Pride",
     "spec": {
-     "cast": "Coco",
+     "cast": "Leo",
      "slides": [
       {
-       "title": "Everyone's maxxing something.",
+       "title": "LEO IN EVERY MEETING",
+       "align": "l",
+       "pose": "smug",
        "lines": [
-        "Six animals. Six routines."
-       ],
-       "portrait": "crew"
-      },
-      {
-       "title": "SLEEPMAXXING",
-       "cast": "Coco",
-       "lines": [
-        "Coco. Since before it had a name."
+        "\"Let's circle back to me.\"",
+        "\"I'll allow it.\"",
+        "\"Great question. Next.\"",
+        "\"As I predicted.\""
        ]
       },
       {
-       "title": "BACKUP-PLAN-MAXXING",
-       "cast": "Frankie",
+       "title": "\"LEO, WHAT DO YOU THINK?\"",
+       "pose": "shocked",
        "lines": [
-        "Frankie. Plan B through Plan K, laminated."
-       ]
-      },
-      {
-       "title": "SIDE-QUEST-MAXXING",
-       "cast": "Rocky",
-       "lines": [
-        "Rocky. Went out for milk.",
-        "Came back with a kayak paddle.",
-        "No milk."
-       ]
-      },
-      {
-       "title": "SILENCE-MAXXING",
-       "cast": "Ginger",
-       "lines": [
-        "Ginger. Aeroplane mode. On the ground."
-       ]
-      },
-      {
-       "title": "FEEDBACK-MAXXING",
-       "cast": "Leo",
-       "lines": [
-        "Leo. Accepts all feedback.",
-        "Implements his own."
-       ]
-      },
-      {
-       "title": "WONDER-MAXXING",
-       "cast": "Pablo",
-       "lines": [
-        "Pablo. 8:01 AM.",
-        "Already questioning the toaster."
+        "He was not listening."
        ]
       }
      ],
-     "caption": "Pick your maxxing. Coco says he got there first.",
-     "alt": "Seven-slide carousel. Each of six cartoon animals has a 'maxxing' habit, from Coco's sleepmaxxing to Pablo questioning the toaster at 8 AM.",
-     "send_to": "the friend whose whole personality is one of these"
+     "caption": "He has asked for the question in writing.",
+     "alt": "Two-slide carousel. Slide 1: a smug cartoon lion with his confident meeting lines: 'Let's circle back to me', 'I'll allow it', 'Great question. Next' and 'As I predicted'. Slide 2: someone asks 'Leo, what do you think?' and the lion's jaw drops, with the line 'He was not listening.'",
+     "send_to": "the colleague who talks the most and hears the least"
     },
-    "source": "trend-remixes"
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "P-20261214-02",
+   "kind": "post",
+   "source": {
+    "id": "P-20261214-02",
+    "kind": "post",
+    "title": "Frankie sends one text",
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "spec": {
+     "cast": "Frankie",
+     "slides": [
+      {
+       "title": "FRANKIE SENDS ONE TEXT",
+       "pose": "confused",
+       "lines": [
+        "7:02 PM",
+        "\"hey, free this weekend?\""
+       ]
+      },
+      {
+       "title": "7:03 PM",
+       "pose": "panicked",
+       "lines": [
+        "Seen.",
+        "No reply."
+       ]
+      },
+      {
+       "title": "7:06 PM",
+       "pose": "cringe",
+       "lines": [
+        "Rereads \"hey\".",
+        "Was it too aggressive?"
+       ]
+      },
+      {
+       "title": "7:09 PM",
+       "pose": "shocked",
+       "lines": [
+        "\"yes!! sorry, was driving\"",
+        "Frankie has moved cities."
+       ]
+      }
+     ],
+     "caption": "Seven minutes. That's all it took.",
+     "alt": "Four-slide carousel of a cartoon frog in a green hoodie. 7:02 PM: he texts 'hey, free this weekend?'. 7:03 PM: seen, no reply, and he panics. 7:06 PM: he rereads 'hey' and wonders if it was too aggressive. 7:09 PM: the reply says 'yes!! sorry, was driving', but Frankie has moved cities.",
+     "send_to": "the friend who double-checks a text after sending it"
+    },
+    "source": "daily-originals"
    }
   }
  ]
