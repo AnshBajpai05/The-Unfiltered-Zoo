@@ -1,6 +1,6 @@
 {
- "built": "2026-12-14",
- "count": 205,
+ "built": "2026-12-15",
+ "count": 207,
  "items": [
   {
    "id": "Z001",
@@ -3807,6 +3807,96 @@
     "caption": "Seven minutes. That's all it took.",
     "alt": "Four-slide carousel of a cartoon frog in a green hoodie. 7:02 PM: he texts 'hey, free this weekend?'. 7:03 PM: seen, no reply, and he panics. 7:06 PM: he rereads 'hey' and wonders if it was too aggressive. 7:09 PM: the reply says 'yes!! sorry, was driving', but Frankie has moved cities.",
     "send_to": "the friend who double-checks a text after sending it"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261215-01",
+   "kind": "post",
+   "title": "No class on Fridays",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "spec": {
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "slides": [
+     {
+      "title": "ROCKY'S NEW TIMETABLE",
+      "pose": "scheming",
+      "lines": [
+       "No class on Fridays.",
+       "He told no one."
+      ]
+     },
+     {
+      "title": "ONE WEEK LATER",
+      "pose": "panicked",
+      "lines": [
+       "It was Section B's timetable.",
+       "Rocky is in Section A."
+      ]
+     }
+    ],
+    "caption": "In my defence, I had a lovely Friday.",
+    "alt": "Two-slide carousel of a cartoon raccoon. Slide 1, 'Rocky's new timetable': he rubs his paws together with a sly grin. 'No class on Fridays. He told no one.' Slide 2, 'One week later': he is wide-eyed with panic. 'It was Section B's timetable. Rocky is in Section A.'",
+    "send_to": "the friend who has never once read the timetable properly"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261215-02",
+   "kind": "post",
+   "title": "The 6 AM alarm",
+   "cast": "Ensemble",
+   "mood": "Chaos",
+   "spec": {
+    "cast": "Coco",
+    "mood": "Chaos",
+    "slides": [
+     {
+      "title": "THE 6 AM ALARM GOES OFF",
+      "cast": "Coco",
+      "pose": "sleepy",
+      "lines": [
+       "Coco: \"Five more minutes.\"",
+       "It is now Thursday."
+      ]
+     },
+     {
+      "cast": "Ginger",
+      "pose": "deadpan",
+      "lines": [
+       "Ginger was already awake.",
+       "She was hoping it would forget."
+      ]
+     },
+     {
+      "cast": "Rocky",
+      "pose": "laughing",
+      "lines": [
+       "Rocky set it for everyone.",
+       "As a joke. For the whole week."
+      ]
+     },
+     {
+      "cast": "Ginger",
+      "pose": "side_eye",
+      "lines": [
+       "Ginger knows."
+      ]
+     },
+     {
+      "cast": "Coco",
+      "pose": "delighted",
+      "lines": [
+       "Coco is up.",
+       "Someone said breakfast."
+      ]
+     }
+    ],
+    "caption": "Rocky has set another one for tomorrow.",
+    "alt": "Five-slide carousel. 1: The 6 AM alarm goes off; a sleepy cartoon bear hugs a pillow and says 'Five more minutes.' It is now Thursday. 2: A ginger cat stares flatly. She was already awake, hoping it would forget. 3: A raccoon laughs: he set it for everyone, as a joke, for the whole week. 4: The cat gives a slow sideways look. 'Ginger knows.' 5: The bear hugs a sandwich. 'Coco is up. Someone said breakfast.'",
+    "send_to": "the friend with nine alarms, and the person who has to live with them"
    },
    "source": "daily-originals"
   }

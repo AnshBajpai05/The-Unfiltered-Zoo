@@ -1,0 +1,56 @@
+{
+ "id": "P-20261215-02",
+ "kind": "post",
+ "title": "The 6 AM alarm",
+ "cast": "Ensemble",
+ "mood": "Chaos",
+ "spec": {
+  "cast": "Coco",
+  "mood": "Chaos",
+  "slides": [
+   {
+    "title": "THE 6 AM ALARM GOES OFF",
+    "cast": "Coco",
+    "pose": "sleepy",
+    "lines": [
+     "Coco: \"Five more minutes.\"",
+     "It is now Thursday."
+    ]
+   },
+   {
+    "cast": "Ginger",
+    "pose": "deadpan",
+    "lines": [
+     "Ginger was already awake.",
+     "She was hoping it would forget."
+    ]
+   },
+   {
+    "cast": "Rocky",
+    "pose": "laughing",
+    "lines": [
+     "Rocky set it for everyone.",
+     "As a joke. For the whole week."
+    ]
+   },
+   {
+    "cast": "Ginger",
+    "pose": "side_eye",
+    "lines": [
+     "Ginger knows."
+    ]
+   },
+   {
+    "cast": "Coco",
+    "pose": "delighted",
+    "lines": [
+     "Coco is up.",
+     "Someone said breakfast."
+    ]
+   }
+  ],
+  "caption": "Rocky has set another one for tomorrow.",
+  "alt": "Five-slide carousel. 1: The 6 AM alarm goes off; a sleepy cartoon bear hugs a pillow and says 'Five more minutes.' It is now Thursday. 2: A ginger cat stares flatly. She was already awake, hoping it would forget. 3: A raccoon laughs: he set it for everyone, as a joke, for the whole week. 4: The cat gives a slow sideways look. 'Ginger knows.' 5: The bear hugs a sandwich. 'Coco is up. Someone said breakfast.'",
+  "send_to": "the friend with nine alarms, and the person who has to live with them"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "cast": "Rocky",
+ "slides": [
+  {
+   "type": "chat",
+   "header": "the zoo (6)",
+   "chat": [
+    [
+     "Rocky",
+     "who wants to go on a hike saturday"
+    ],
+    [
+     "Frankie",
+     "how long is it"
+    ],
+    [
+     "Frankie",
+     "is there signal"
+    ],
+    [
+     "Frankie",
+     "what if it rains"
+    ],
+    [
+     "Frankie",
+     "I'm in"
+    ],
+    [
+     "Leo",
+     "I'll lead"
+    ]
+   ]
+  },
+  {
+   "type": "chat",
+   "header": "the zoo (6)",
+   "chat": [
+    [
+     "Ginger",
+     "I'll be ill"
+    ],
+    [
+     "Pablo",
+     "why do we walk in a circle to end up where we started"
+    ],
+    [
+     "Rocky",
+     "it's not a circle it's a loop"
+    ],
+    [
+     "Pablo",
+     "that's worse"
+    ]
+   ]
+  },
+  {
+   "type": "chat",
+   "header": "the zoo (6)",
+   "chat": [
+    [
+     "Coco",
+     "is there a snack stop"
+    ],
+    [
+     "Rocky",
+     "the hike is to the snack stop"
+    ],
+    [
+     "Coco",
+     "I'm in"
+    ],
+    [
+     "Ginger",
+     "I've recovered"
+    ]
+   ]
+  }
+ ],
+ "caption": "The hike was 400 metres. The snack stop was two hours.",
+ "alt": "Three screenshots of a cartoon group chat. Rocky proposes a hike, Frankie worries, Ginger says she'll be ill, Pablo questions loops, and everyone joins once there's a snack stop, including Ginger.",
+ "send_to": "whoever organises every plan in your group",
+ "id": "P-20261213-12",
+ "title": "The hike",
+ "lead": "Ensemble"
+}

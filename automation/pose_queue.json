@@ -1,8 +1,14 @@
 {
- "_note": "Poses to draw next with the free art tool, in order. Requested by the creator on 15 Dec 2026. Run: python codes/pose_maker.py queue",
+ "_note": "Poses to draw next with the free art tool, in order. Requested by the creator on 15 Dec 2026; the first seven are needed for the 16 Dec posts. Run: python codes/pose_maker.py queue",
  "poses": [
-  ["Rocky", "scheming"], ["Ginger", "deadpan"], ["Coco", "sleepy"],
-  ["Rocky", "laughing"], ["Ginger", "side_eye"], ["Coco", "delighted"],
-  ["Rocky", "panicked"], ["Ginger", "facepalm"], ["Coco", "shocked"]
+  ["Rocky", "scheming"],
+  ["Rocky", "panicked"],
+  ["Coco", "sleepy"],
+  ["Ginger", "deadpan"],
+  ["Rocky", "laughing"],
+  ["Ginger", "side_eye"],
+  ["Coco", "delighted"],
+  ["Ginger", "facepalm"],
+  ["Coco", "shocked"]
  ]
 }
