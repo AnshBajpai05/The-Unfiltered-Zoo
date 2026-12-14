@@ -7,35 +7,40 @@
     "Mum packed my favourite. I asked her to pack sandwiches tomorrow."
    ],
    "portrait": "auto",
-   "mood": "Kindness"
+   "mood": "Kindness",
+   "pose": "wistful"
   },
   {
    "lines": [
     "Someone said the whole classroom could smell it."
    ],
    "portrait": "auto",
-   "mood": "Kindness"
+   "mood": "Kindness",
+   "pose": "melting"
   },
   {
    "lines": [
     "At lunch my friend asked, “Did you bring that again?”"
    ],
    "portrait": "auto",
-   "mood": "Kindness"
+   "mood": "Kindness",
+   "pose": "side_eye"
   },
   {
    "lines": [
     "I shook my head."
    ],
    "portrait": "auto",
-   "mood": "Kindness"
+   "mood": "Kindness",
+   "pose": "crying"
   },
   {
    "lines": [
     "“Oh. I brought an extra spoon.”"
    ],
    "portrait": "auto",
-   "mood": "Kindness"
+   "mood": "Kindness",
+   "pose": "soft_smile"
   }
  ],
  "caption": "Frankie's mum packed the lunch. Frankie's friend packed the kindness. Who in your life brings the extra spoon? 🥄",

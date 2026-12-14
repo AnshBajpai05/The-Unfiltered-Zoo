@@ -4,29 +4,29 @@
   "post_1": {
    "slides": [
     {
+     "layout": "bottom",
+     "art": "pose:wistful_F.png:n",
+     "expr": "wistful"
+    },
+    {
      "layout": "side",
-     "art": "poster:close:m",
-     "expr": "sleepy"
+     "art": "pose:melting_F.png:n",
+     "expr": "melting"
     },
     {
      "layout": "bottom",
-     "art": "poster:close:n",
-     "expr": "sleepy"
-    },
-    {
-     "layout": "side",
-     "art": "poster:face:m",
-     "expr": "sleepy"
+     "art": "pose:side_eye_F.png:n",
+     "expr": "side_eye"
     },
     {
      "layout": "peek",
-     "art": "poster:face:n",
-     "expr": "sleepy"
+     "art": "pose:crying_F.png:n",
+     "expr": "crying"
     },
     {
      "layout": "banner",
-     "art": "poster:body:n",
-     "expr": "sleepy"
+     "art": "pose:soft_smile_F.png:n",
+     "expr": "soft_smile"
     }
    ],
    "problems": []
@@ -34,19 +34,19 @@
   "post_2": {
    "slides": [
     {
+     "layout": "side",
+     "art": "pose:laughing_F.png:m",
+     "expr": "laughing"
+    },
+    {
      "layout": "bottom",
-     "art": "poster:close:m",
+     "art": "pose:wistful_F.png:n",
      "expr": "wistful"
     },
     {
      "layout": "side",
-     "art": "poster:face:m",
-     "expr": "wistful"
-    },
-    {
-     "layout": "bottom",
-     "art": "poster:face:n",
-     "expr": "sleepy"
+     "art": "pose:soft_smile_F.png:n",
+     "expr": "soft_smile"
     }
    ],
    "problems": []
