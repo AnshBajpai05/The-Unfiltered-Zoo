@@ -1,0 +1,33 @@
+{
+ "cast": "Pablo",
+ "mood": "Nostalgia",
+ "slides": [
+  {
+   "lines": [
+    "I opened my first project to laugh at the code."
+   ],
+   "portrait": "auto",
+   "mood": "Nostalgia"
+  },
+  {
+   "lines": [
+    "Found a comment. “When I figure this out I can apply for jobs.”"
+   ],
+   "portrait": "auto",
+   "mood": "Nostalgia"
+  },
+  {
+   "lines": [
+    "I’m reading it on my lunch break at work."
+   ],
+   "portrait": "auto",
+   "mood": "Nostalgia"
+  }
+ ],
+ "caption": "The comment said 'when I figure this out'. Pablo is, technically, still figuring it out. Who's your past self quietly rooting for you? 💻",
+ "alt": "A cartoon penguin in a red scarf, with the text: I opened my first project to laugh at the code. / Found a comment. “When I figure this out I can apply for jobs.” / I’m reading it on my lunch break at work.",
+ "id": "Z083",
+ "title": "Old code",
+ "lead": "Pablo",
+ "send_to": "the friend who still has their first project folder"
+}

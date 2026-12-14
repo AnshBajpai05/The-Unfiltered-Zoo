@@ -11,6 +11,12 @@
    "layout": "bottom",
    "expr": "shocked",
    "key": "2026-12-14_post_2_P-20261214-01#2"
+  },
+  {
+   "art": "pose:proud_F.png:n",
+   "layout": "banner",
+   "expr": "proud",
+   "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#2"
   }
  ],
  "Coco": [],
@@ -38,9 +44,72 @@
    "layout": "bottom",
    "expr": "shocked",
    "key": "2026-12-14_post_3_P-20261214-02#4"
+  },
+  {
+   "art": "poster:close:m",
+   "layout": "side",
+   "expr": "sleepy",
+   "key": "2026-12-15_post_1_Z134#1"
+  },
+  {
+   "art": "poster:close:n",
+   "layout": "bottom",
+   "expr": "sleepy",
+   "key": "2026-12-15_post_1_Z134#2"
+  },
+  {
+   "art": "poster:face:m",
+   "layout": "side",
+   "expr": "sleepy",
+   "key": "2026-12-15_post_1_Z134#3"
+  },
+  {
+   "art": "poster:face:n",
+   "layout": "peek",
+   "expr": "sleepy",
+   "key": "2026-12-15_post_1_Z134#4"
+  },
+  {
+   "art": "poster:body:n",
+   "layout": "banner",
+   "expr": "sleepy",
+   "key": "2026-12-15_post_1_Z134#5"
   }
  ],
- "Rocky": [],
- "Ginger": [],
- "Pablo": []
+ "Rocky": [
+  {
+   "art": "poster:close:n",
+   "layout": "peek",
+   "expr": "panicked",
+   "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#3"
+  }
+ ],
+ "Ginger": [
+  {
+   "art": "poster:close:n",
+   "layout": "peek",
+   "expr": "melting",
+   "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#5"
+  }
+ ],
+ "Pablo": [
+  {
+   "art": "poster:close:m",
+   "layout": "bottom",
+   "expr": "wistful",
+   "key": "2026-12-15_post_2_Z083#1"
+  },
+  {
+   "art": "poster:face:m",
+   "layout": "side",
+   "expr": "wistful",
+   "key": "2026-12-15_post_2_Z083#2"
+  },
+  {
+   "art": "poster:face:n",
+   "layout": "bottom",
+   "expr": "sleepy",
+   "key": "2026-12-15_post_2_Z083#3"
+  }
+ ]
 }

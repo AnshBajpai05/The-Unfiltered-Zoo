@@ -1,0 +1,27 @@
+{
+ "post_1": {
+  "id": "Z134",
+  "mode": "feeling",
+  "blockers": [],
+  "caps": {
+   "visual": 6,
+   "freshness": 6
+  }
+ },
+ "post_2": {
+  "id": "Z083",
+  "mode": "feeling",
+  "blockers": [],
+  "caps": {
+   "visual": 6
+  }
+ },
+ "post_3": {
+  "id": "Z127+Z021+Z002+Z004",
+  "mode": "comedy",
+  "blockers": [],
+  "caps": {
+   "visual": 6
+  }
+ }
+}

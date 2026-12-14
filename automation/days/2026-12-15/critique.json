@@ -1,0 +1,86 @@
+{
+ "post_1": {
+  "mode": "feeling",
+  "round": 1,
+  "scores": {
+   "resonance": 9,
+   "specificity": 9,
+   "relatability": 8,
+   "character": 7,
+   "visual": 6,
+   "hook": 6,
+   "restraint": 9,
+   "readability": 8,
+   "freshness": 6
+  },
+  "reasons": {
+   "resonance": "'Oh. I brought an extra spoon.' is a friend quietly choosing Frankie's side; a stranger feels it",
+   "specificity": "the extra spoon, the classroom smell and the sandwich swap are concrete and true",
+   "relatability": "anyone who was embarrassed by their lunchbox knows it",
+   "character": "Frankie's worry about being noticed fits, though it is gentler than his usual what-if spiral",
+   "visual": "capped: poster art only, since scene art is unreachable today",
+   "hook": "slide 1 is a full sentence with a clear small stake, not a thumb-stopper",
+   "restraint": "ends on the spoon line with no moral",
+   "readability": "one idea per slide, large type, character varies by layout",
+   "freshness": "capped: Frankie's four poses were all used on 14 Dec, so the renderer reuses looks"
+  },
+  "weakest": "visual",
+  "fix": "once scene art or new Frankie poses exist, show the spoon on the last slide"
+ },
+ "post_2": {
+  "mode": "feeling",
+  "round": 1,
+  "scores": {
+   "resonance": 9,
+   "specificity": 9,
+   "relatability": 8,
+   "character": 6,
+   "visual": 6,
+   "hook": 6,
+   "restraint": 9,
+   "readability": 8,
+   "freshness": 8
+  },
+  "reasons": {
+   "resonance": "'I'm reading it on my lunch break at work' is the old wish quietly coming true",
+   "specificity": "the quoted comment 'When I figure this out I can apply for jobs' is a real-feeling detail",
+   "relatability": "anyone who has reopened an old project folder",
+   "character": "a wistful Pablo but no unexpected question, so only a loose match",
+   "visual": "capped: poster art only today",
+   "hook": "'I opened my first project to laugh at the code' sets up the turn but is plain",
+   "restraint": "stops on the lunch break line",
+   "readability": "short slides, Pablo portrait alternates layout",
+   "freshness": "first Pablo post this week, no repeated look or ending"
+  },
+  "weakest": "character",
+  "fix": "give Pablo his odd question in a later run, e.g. ask what the code was hoping for"
+ },
+ "post_3": {
+  "mode": "comedy",
+  "round": 2,
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 9,
+   "visual": 6,
+   "hook": 8,
+   "readability": 8,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'One chair. We're at capacity.' and 'Client circled the watermark. Finally. Specific feedback.' both land quickly",
+   "surprise": "Rocky's four books with the camera still on the floor, and Ginger welcoming a watermark circle, turn unexpectedly",
+   "relatability": "first flat, interview calls, pair-up dread and vague client notes are widely shared",
+   "character": "Leo's pride, Rocky confidently wrong, Frankie's fear of being picked last and Ginger's dry calm all match the bibles",
+   "visual": "capped: poster art, no scene art today",
+   "hook": "cover 'WHICH ONE WAS YOUR WEEK?' invites a pick before the swipe",
+   "readability": "the lines carry the scene without pictures; cover and four slides are clean",
+   "freshness": "capped: Frankie reuses a look family from 14 Dec; same layout family as the previous post",
+   "share": "send to the friend who was all four this week"
+  },
+  "weakest": "visual",
+  "fix": "scene art for the chair and the four books once the GPU host is reachable"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z134",
+   "kind": "post",
+   "source": {
+    "id": "Z134",
+    "title": "School lunch",
+    "cast": "Frankie",
+    "mood": "Kindness",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "Mum packed my favourite. I asked her to pack sandwiches tomorrow.",
+     "Someone said the whole classroom could smell it.",
+     "At lunch my friend asked, “Did you bring that again?”",
+     "I shook my head.",
+     "“Oh. I brought an extra spoon.”"
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "Z083",
+   "kind": "post",
+   "source": {
+    "id": "Z083",
+    "title": "Old code",
+    "cast": "Pablo",
+    "mood": "Nostalgia",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "I opened my first project to laugh at the code.",
+     "Found a comment. “When I figure this out I can apply for jobs.”",
+     "I’m reading it on my lunch break at work."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z127+Z021+Z002+Z004",
+   "kind": "post",
+   "bundle": [
+    "Z127",
+    "Z021",
+    "Z002",
+    "Z004"
+   ],
+   "source": [
+    {
+     "id": "Z127",
+     "title": "First apartment",
+     "cast": "Leo",
+     "mood": "Pride",
+     "fmt": "Picture",
+     "pose": "Leo and a single plastic chair in an otherwise empty living room.",
+     "parts": [
+      "Very exclusive housewarming. We’re currently at capacity."
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z021",
+     "title": "Interview prep",
+     "cast": "Rocky",
+     "mood": "Chaos",
+     "fmt": "Picture",
+     "pose": "Rocky perches on four books in a blazer. His laptop sits flat on the floor.",
+     "parts": [
+      "They said raise the camera.",
+      "I can see where I went wrong."
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z002",
+     "title": "School partners",
+     "cast": "Frankie",
+     "mood": "Vulnerable",
+     "fmt": "Picture",
+     "pose": "Teacher says “pair up.” Two best friends exchange a look past Frankie.",
+     "parts": [
+      "How long do I look in my bag before someone picks me?"
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z004",
+     "title": "Design review",
+     "cast": "Ginger",
+     "mood": "Dry",
+     "fmt": "Picture",
+     "pose": "Ginger lifts an eyebrow as the client circles the watermark on a stock photo.",
+     "parts": [
+      "Finally. Specific feedback."
+     ],
+     "kind": "post",
+     "source": "bank"
+    }
+   ]
+  }
+ ]
+}

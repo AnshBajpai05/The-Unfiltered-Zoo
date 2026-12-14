@@ -1,0 +1,47 @@
+{
+ "cast": "Frankie",
+ "mood": "Kindness",
+ "slides": [
+  {
+   "lines": [
+    "Mum packed my favourite. I asked her to pack sandwiches tomorrow."
+   ],
+   "portrait": "auto",
+   "mood": "Kindness"
+  },
+  {
+   "lines": [
+    "Someone said the whole classroom could smell it."
+   ],
+   "portrait": "auto",
+   "mood": "Kindness"
+  },
+  {
+   "lines": [
+    "At lunch my friend asked, “Did you bring that again?”"
+   ],
+   "portrait": "auto",
+   "mood": "Kindness"
+  },
+  {
+   "lines": [
+    "I shook my head."
+   ],
+   "portrait": "auto",
+   "mood": "Kindness"
+  },
+  {
+   "lines": [
+    "“Oh. I brought an extra spoon.”"
+   ],
+   "portrait": "auto",
+   "mood": "Kindness"
+  }
+ ],
+ "caption": "Frankie's mum packed the lunch. Frankie's friend packed the kindness. Who in your life brings the extra spoon? 🥄",
+ "alt": "Five slides, each a cartoon green frog in an olive hoodie with a line of text: Mum packed my favourite. I asked her to pack sandwiches tomorrow. / Someone said the whole classroom could smell it. / At lunch my friend asked, “Did you bring that again?” / I shook my head. / “Oh. I brought an extra spoon.”",
+ "id": "Z134",
+ "title": "School lunch",
+ "lead": "Frankie",
+ "send_to": "the friend who always has the extra spoon"
+}
