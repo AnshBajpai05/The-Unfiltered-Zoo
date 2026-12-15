@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-16",
+ "via": "Picsart connector, approved by the creator in chat on 15 Dec",
+ "posts": [
+  {
+   "slot": "post_1",
+   "id": "P-20261216-01",
+   "state": "scheduled",
+   "at": "2026-12-16T05:30:00+05:30",
+   "statusLookup": {
+    "accountId": "6b1f59ce4bfd67ce56a51132",
+    "postId": "6b215212083d74a3b413127d",
+    "submittedAt": "2026-12-15T14:43:29.894Z",
+    "contentHash": "10a68a97c3785615053c9aa9647ad152"
+   }
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261216-02",
+   "state": "scheduled",
+   "at": "2026-12-16T12:00:00+05:30",
+   "statusLookup": {
+    "accountId": "6b1f59ce4bfd67ce56a51132",
+    "postId": "6b2152144e81a6902ad6a7e7",
+    "submittedAt": "2026-12-15T14:43:31.512Z",
+    "contentHash": "387928cb79c4150da12e486c632bed62"
+   }
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261216-03",
+   "state": "scheduled",
+   "at": "2026-12-16T19:00:00+05:30",
+   "statusLookup": {
+    "accountId": "6b1f59ce4bfd67ce56a51132",
+    "postId": "6b2152153e1f1afad47e6867",
+    "submittedAt": "2026-12-15T14:43:33.235Z",
+    "contentHash": "cfbf0c9030eae7900005715881dc3e7f"
+   }
+  }
+ ]
+}
