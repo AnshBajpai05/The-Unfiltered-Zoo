@@ -1,0 +1,47 @@
+{
+ "id": "P-20261218-03",
+ "kind": "post",
+ "title": "The promotion",
+ "cast": "Leo",
+ "mood": "Pride",
+ "topic": "work",
+ "spec": {
+  "cast": "Leo",
+  "mood": "Pride",
+  "slides": [
+   {
+    "title": "LEO GOT PROMOTED",
+    "pose": "proud",
+    "sheet": {
+     "head": "OFFER LETTER",
+     "rows": [
+      [
+       "New title",
+       "Senior King"
+      ],
+      [
+       "New team",
+       "None"
+      ],
+      [
+       "New salary",
+       "See old salary"
+      ]
+     ]
+    },
+    "lines": []
+   },
+   {
+    "title": "LEO, ONE MONTH LATER",
+    "pose": "melting",
+    "lines": [
+     "“It was never about the money.”",
+     "It was about the money."
+    ]
+   }
+  ],
+  "caption": "He has updated LinkedIn four times.",
+  "alt": "Two-slide carousel. 1: 'Leo got promoted'. An offer letter lists: new title, Senior King; new team, none; new salary, see old salary. A lion puffs out his chest. 2: 'Leo, one month later'. He slumps: 'It was never about the money.' It was about the money.",
+  "send_to": "the friend with a new title and the same salary"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "id": "P-20261219-02",
+ "kind": "post",
+ "title": "Love you, bye",
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "topic": "work",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Awkward",
+  "slides": [
+   {
+    "title": "END OF THE CALL",
+    "pose": "cringe",
+    "quote": {
+     "from": "MANAGER",
+     "text": "Thanks everyone, bye!"
+    },
+    "lines": [
+     "“Okay, love you, bye.”"
+    ]
+   },
+   {
+    "title": "ONE MINUTE LATER",
+    "pose": "crying",
+    "quote": {
+     "from": "MANAGER",
+     "text": "Love you too. Where's the report?"
+    },
+    "lines": []
+   }
+  ],
+  "caption": "He has applied for a job in another country.",
+  "alt": "Two-slide carousel. 1: 'End of the call'. Manager: 'Thanks everyone, bye!' A cringing frog: 'Okay, love you, bye.' 2: 'One minute later'. Manager: 'Love you too. Where's the report?' The frog is in tears.",
+  "send_to": "the one who has definitely done this"
+ }
+}

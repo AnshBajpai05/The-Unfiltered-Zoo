@@ -1,0 +1,56 @@
+{
+ "id": "P-20261217-01",
+ "kind": "post",
+ "title": "Rate yourself out of 5",
+ "cast": "Ensemble",
+ "mood": "Dry",
+ "topic": "work",
+ "spec": {
+  "cast": "Leo",
+  "mood": "Dry",
+  "slides": [
+   {
+    "title": "RATE YOURSELF OUT OF 5",
+    "cast": "Leo",
+    "pose": "deadpan",
+    "lines": [
+     "“7.”",
+     "“I left room for growth.”"
+    ]
+   },
+   {
+    "cast": "Frankie",
+    "pose": "confused",
+    "lines": [
+     "“3. Is 3 arrogant?”",
+     "“2. Sorry.”"
+    ]
+   },
+   {
+    "cast": "Coco",
+    "pose": "deadpan",
+    "lines": [
+     "“Canteen: 4.”",
+     "“The samosas have lost focus.”"
+    ]
+   },
+   {
+    "cast": "Rocky",
+    "pose": "smug",
+    "lines": [
+     "“5. Nobody has noticed anything.”"
+    ]
+   },
+   {
+    "cast": "Ginger",
+    "pose": "smug",
+    "lines": [
+     "“You first.”"
+    ]
+   }
+  ],
+  "caption": "HR has asked for examples. Rocky has asked for a lawyer.",
+  "alt": "Five-slide carousel about year-end self-reviews, 'Rate yourself out of 5'. Lion: '7. I left room for growth.' Frog: '3. Is 3 arrogant? 2. Sorry.' Bear: 'Canteen: 4. The samosas have lost focus.' Raccoon, winking: '5. Nobody has noticed anything.' Cat, smirking: 'You first.'",
+  "send_to": "your team, the week self-reviews are due"
+ }
+}

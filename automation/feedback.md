@@ -19,6 +19,10 @@ HOLD: 2026-12-14, 2026-12-15
 
 ## Standing notes
 
+- **Real jokes, with spice** (creator, 15 Dec 2026). The old 16 Dec set was rejected: "there is no spice in memes, they are not even jokes." Every comedy post needs a punchline with a target (manager-speak, exams, job portals, appraisals, the character's own excuse). Run the joke test in `automation/CRITIC.md` section 2b before scoring. Poke systems and excuses, never a real person or group.
+- **Topic mix from 17 Dec 2026:** at least 2 of the 3 daily posts are about **work or exams/college** (meetings, managers, appraisals, leave, salary, job hunting, deadlines, syllabus, attendance, vivas, results). The third can be any everyday thing most people live through: money, sleep, family, food, phones, weekends. Use what the calendar gives you (self-reviews and leave in December, results, appraisal season). Sentimental posts: two a week at most.
+- **Use props.** `"quote"` (a speech bubble for a manager, HR or an examiner) and `"sheet"` (exam paper, offer letter, auto-reply, inbox) let the picture carry part of the joke. See `automation/SPECS.md`.
+
 - **Never reuse the same picture of a character** (14 Dec 2026). Expression, stance and gaze direction must change with the words. Wild expressions are welcome when the joke wants them. Use the space smartly: put the character where the text breathes, facing the text. In each post spec, set `"pose": "<expression>"` on any slide where the automatic choice wouldn't fit the line. Check the last 3 days' looks in `automation/art_history.json` before overriding. See `05_Production_Guidelines/Pose_Library_Brief.md`.
 - Examples of other notes: "More Ginger and Pablo this week." "Skip Z045." "Hooks are too long." "No more food endings for Coco this week." "Make Monday's Reels about office life."
 

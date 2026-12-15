@@ -31,7 +31,8 @@
     "lines": [
      "Rocky set it for everyone.",
      "As a joke. For the whole week."
-    ]
+    ],
+    "layout": "big"
    },
    {
     "cast": "Ginger",
@@ -46,11 +47,12 @@
     "lines": [
      "Coco is up.",
      "Someone said breakfast."
-    ]
+    ],
+    "layout": "big"
    }
   ],
   "caption": "Rocky has set another one for tomorrow.",
-  "alt": "Five-slide carousel. 1: The 6 AM alarm goes off; a sleepy cartoon bear hugs a pillow and says 'Five more minutes.' It is now Thursday. 2: A ginger cat stares flatly. She was already awake, hoping it would forget. 3: A raccoon laughs: he set it for everyone, as a joke, for the whole week. 4: The cat gives a slow sideways look. 'Ginger knows.' 5: The bear hugs a sandwich. 'Coco is up. Someone said breakfast.'",
+  "alt": "Five-slide carousel. 1: The 6 AM alarm goes off; a sleepy cartoon bear yawns into a pillow and says 'Five more minutes.' It is now Thursday. 2: A ginger cat stares flatly. She was already awake, hoping it would forget. 3: A raccoon laughs: he set it for everyone, as a joke, for the whole week. 4: The cat gives a slow sideways look. 'Ginger knows.' 5: The bear hugs a burger, beaming. 'Coco is up. Someone said breakfast.'",
   "send_to": "the friend with nine alarms, and the person who has to live with them"
  }
 }

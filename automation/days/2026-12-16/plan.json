@@ -3,195 +3,171 @@
  "items": [
   {
    "slot": "post_1.json",
-   "id": "P-20261215-01",
+   "id": "P-20261216-01",
    "kind": "post",
    "source": {
-    "id": "P-20261215-01",
+    "id": "P-20261216-01",
     "kind": "post",
-    "title": "No class on Fridays",
-    "cast": "Rocky",
-    "mood": "Mischief",
+    "title": "Corporate to English",
+    "cast": "Ginger",
+    "mood": "Dry",
+    "topic": "work",
     "spec": {
-     "cast": "Rocky",
-     "mood": "Mischief",
+     "cast": "Ginger",
+     "mood": "Dry",
      "slides": [
       {
-       "title": "ROCKY'S NEW TIMETABLE",
-       "pose": "scheming",
+       "title": "CORPORATE TO ENGLISH",
+       "pose": "deadpan",
+       "quote": {
+        "from": "HR",
+        "text": "We're like a family here."
+       },
        "lines": [
-        "No class on Fridays.",
-        "He told no one."
+        "That explains the unpaid chores."
        ]
       },
       {
-       "title": "ONE WEEK LATER",
-       "pose": "panicked",
+       "pose": "side_eye",
+       "quote": {
+        "from": "MANAGER",
+        "text": "Let's take this offline."
+       },
        "lines": [
-        "It was Section B's timetable.",
-        "Rocky is in Section A."
+        "You were right. In public."
+       ]
+      },
+      {
+       "pose": "facepalm",
+       "quote": {
+        "from": "MANAGER",
+        "text": "This is a great growth opportunity."
+       },
+       "lines": [
+        "Someone quit."
        ]
       }
      ],
-     "caption": "In my defence, I had a lovely Friday.",
-     "alt": "Two-slide carousel of a cartoon raccoon. Slide 1, 'Rocky's new timetable': he rubs his paws together with a sly grin. 'No class on Fridays. He told no one.' Slide 2, 'One week later': he is wide-eyed with panic. 'It was Section B's timetable. Rocky is in Section A.'",
-     "send_to": "the friend who has never once read the timetable properly"
+     "caption": "Per my last nine lives.",
+     "alt": "Three-slide carousel titled 'Corporate to English'. An unimpressed ginger cat translates office phrases. HR: 'We're like a family here.' Cat: 'That explains the unpaid chores.' Manager: 'Let's take this offline.' Cat: 'You were right. In public.' Manager: 'This is a great growth opportunity.' Cat, paw over her eye: 'Someone quit.'",
+     "send_to": "the colleague you message during the meeting"
     },
     "source": "daily-originals"
    }
   },
   {
    "slot": "post_2.json",
-   "id": "P-20261213-12",
+   "id": "P-20261216-02",
    "kind": "post",
    "source": {
-    "id": "P-20261213-12",
+    "id": "P-20261216-02",
     "kind": "post",
-    "title": "The hike",
-    "cast": "Ensemble",
+    "title": "Unit 4",
+    "cast": "Rocky",
     "mood": "Chaos",
+    "topic": "exam",
     "spec": {
      "cast": "Rocky",
+     "mood": "Chaos",
      "slides": [
       {
-       "type": "chat",
-       "header": "the zoo (6)",
-       "chat": [
-        [
-         "Rocky",
-         "who wants to go on a hike saturday"
-        ],
-        [
-         "Frankie",
-         "how long is it"
-        ],
-        [
-         "Frankie",
-         "is there signal"
-        ],
-        [
-         "Frankie",
-         "what if it rains"
-        ],
-        [
-         "Frankie",
-         "I'm in"
-        ],
-        [
-         "Leo",
-         "I'll lead"
-        ]
+       "title": "ROCKY'S EXAM STRATEGY",
+       "pose": "scheming",
+       "lines": [
+        "Skip Unit 4.",
+        "“They never ask Unit 4.”"
        ]
       },
       {
-       "type": "chat",
-       "header": "the zoo (6)",
-       "chat": [
-        [
-         "Ginger",
-         "I'll be ill"
-        ],
-        [
-         "Pablo",
-         "why do we walk in a circle to end up where we started"
-        ],
-        [
-         "Rocky",
-         "it's not a circle it's a loop"
-        ],
-        [
-         "Pablo",
-         "that's worse"
+       "pose": "stress_eating",
+       "sheet": {
+        "head": "FINAL EXAM",
+        "rows": [
+         [
+          "Q1. Explain Unit 4.",
+          "40"
+         ],
+         [
+          "Q2. Draw Unit 4.",
+          "40"
+         ],
+         [
+          "Q3. Why did you skip Unit 4?",
+          "20"
+         ]
         ]
-       ]
+       },
+       "lines": []
       },
       {
-       "type": "chat",
-       "header": "the zoo (6)",
-       "chat": [
-        [
-         "Coco",
-         "is there a snack stop"
-        ],
-        [
-         "Rocky",
-         "the hike is to the snack stop"
-        ],
-        [
-         "Coco",
-         "I'm in"
-        ],
-        [
-         "Ginger",
-         "I've recovered"
-        ]
+       "title": "“HOW WAS THE PAPER?”",
+       "pose": "laughing",
+       "layout": "bottom",
+       "lines": [
+        "“Easy. I was out in nine minutes.”"
        ]
       }
      ],
-     "caption": "The hike was 400 metres. The snack stop was two hours.",
-     "alt": "Three screenshots of a cartoon group chat. Rocky proposes a hike, Frankie worries, Ginger says she'll be ill, Pablo questions loops, and everyone joins once there's a snack stop, including Ginger.",
-     "send_to": "whoever organises every plan in your group"
+     "caption": "He only attempted Q3.",
+     "alt": "Three-slide carousel. 1: 'Rocky's exam strategy'. A raccoon rubs his paws: 'Skip Unit 4. They never ask Unit 4.' 2: A final exam paper reads 'Q1. Explain Unit 4, 40 marks. Q2. Draw Unit 4, 40 marks. Q3. Why did you skip Unit 4? 20 marks.' The raccoon freezes mid-bite of a biscuit, eyes wide. 3: 'How was the paper?' He rolls on his back laughing: 'Easy. I was out in nine minutes.'",
+     "send_to": "the friend who picks which chapters to skip"
     },
-    "source": "trend-remixes"
+    "source": "daily-originals"
    }
   },
   {
    "slot": "post_3.json",
-   "id": "P-20261215-02",
+   "id": "P-20261216-03",
    "kind": "post",
    "source": {
-    "id": "P-20261215-02",
+    "id": "P-20261216-03",
     "kind": "post",
-    "title": "The 6 AM alarm",
-    "cast": "Ensemble",
-    "mood": "Chaos",
+    "title": "Out of office",
+    "cast": "Coco",
+    "mood": "Wry",
+    "topic": "work",
     "spec": {
      "cast": "Coco",
-     "mood": "Chaos",
+     "mood": "Wry",
      "slides": [
       {
-       "title": "THE 6 AM ALARM GOES OFF",
-       "cast": "Coco",
        "pose": "sleepy",
-       "lines": [
-        "Coco: \"Five more minutes.\"",
-        "It is now Thursday."
-       ]
+       "sheet": {
+        "head": "AUTOMATIC REPLY: COCO",
+        "rows": [
+         [
+          "I'm on leave until 4 January."
+         ],
+         [
+          "If it's urgent, have a snack."
+         ],
+         [
+          "If it's still urgent, have another."
+         ]
+        ]
+       },
+       "lines": []
       },
       {
-       "cast": "Ginger",
-       "pose": "deadpan",
-       "lines": [
-        "Ginger was already awake.",
-        "She was hoping it would forget."
-       ]
-      },
-      {
-       "cast": "Rocky",
-       "pose": "laughing",
-       "lines": [
-        "Rocky set it for everyone.",
-        "As a joke. For the whole week."
-       ]
-      },
-      {
-       "cast": "Ginger",
-       "pose": "side_eye",
-       "lines": [
-        "Ginger knows."
-       ]
-      },
-      {
-       "cast": "Coco",
+       "title": "4 JANUARY",
        "pose": "delighted",
+       "sheet": {
+        "head": "INBOX",
+        "rows": [
+         [
+          "Unread",
+          "1,412"
+         ]
+        ]
+       },
        "lines": [
-        "Coco is up.",
-        "Someone said breakfast."
+        "“Select all. Delete.”"
        ]
       }
      ],
-     "caption": "Rocky has set another one for tomorrow.",
-     "alt": "Five-slide carousel. 1: The 6 AM alarm goes off; a sleepy cartoon bear hugs a pillow and says 'Five more minutes.' It is now Thursday. 2: A ginger cat stares flatly. She was already awake, hoping it would forget. 3: A raccoon laughs: he set it for everyone, as a joke, for the whole week. 4: The cat gives a slow sideways look. 'Ginger knows.' 5: The bear hugs a sandwich. 'Coco is up. Someone said breakfast.'",
-     "send_to": "the friend with nine alarms, and the person who has to live with them"
+     "caption": "The important ones will email twice.",
+     "alt": "Two-slide carousel. 1: An automatic reply from Coco: 'I'm on leave until 4 January. If it's urgent, have a snack. If it's still urgent, have another.' A cartoon bear yawns into a pillow. 2: '4 January'. The inbox shows 1,412 unread. The bear beams with a burger: 'Select all. Delete.'",
+     "send_to": "whoever is counting down to their leave"
     },
     "source": "daily-originals"
    }

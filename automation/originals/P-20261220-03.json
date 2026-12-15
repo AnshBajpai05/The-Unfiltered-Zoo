@@ -1,0 +1,46 @@
+{
+ "id": "P-20261220-03",
+ "kind": "post",
+ "title": "Git blame",
+ "cast": "Leo",
+ "mood": "Pride",
+ "topic": "work",
+ "spec": {
+  "cast": "Leo",
+  "mood": "Pride",
+  "slides": [
+   {
+    "title": "PRODUCTION IS DOWN",
+    "pose": "furious",
+    "lines": [
+     "“Who wrote this line?”",
+     "He asked the whole company."
+    ]
+   },
+   {
+    "pose": "shocked",
+    "layout": "banner",
+    "sheet": {
+     "head": "GIT BLAME",
+     "rows": [
+      [
+       "Written by",
+       "Leo"
+      ],
+      [
+       "Approved by",
+       "Leo"
+      ]
+     ]
+    },
+    "lines": [
+     "“I withdraw the question.”"
+    ]
+   }
+  ],
+  "caption": "He has blamed the previous developer. Also Leo.",
+  "alt": "Two-slide carousel. 1: 'Production is down'. A furious lion: 'Who wrote this line?' He asked the whole company. 2: Git blame shows 'Written by Leo. Approved by Leo.' The lion's jaw drops: 'I withdraw the question.'",
+  "send_to": "the developer who types git blame with confidence"
+ },
+ "adapted_from": "Z079"
+}

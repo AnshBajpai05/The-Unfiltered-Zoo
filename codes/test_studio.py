@@ -189,3 +189,17 @@ class PictureArtTests(TestCase):
             even = zoo_render.balanced("He told no one", "hand", 88, 100)
         self.assertEqual(greedy, ["He told no", "one"])
         self.assertEqual(even, ["He told", "no one"])
+
+    def test_props_fit_and_report_overflow(self):
+        slide = {"title": "FRIDAY", "cast": "Ginger", "pose": "deadpan", "lines": ["No."],
+                 "quote": {"from": "MANAGER", "text": "Got two minutes?"}}
+        _, ok = zoo_render.post_slide({"cast": "Ginger"}, slide, 1, 1, history={})
+        self.assertTrue(ok)
+        packed = {"cast": "Coco", "pose": "sleepy", "lines": [], "sheet": {"head": "FORM", "rows": [["word " * 30]] * 9}}
+        _, ok = zoo_render.post_slide({"cast": "Coco"}, packed, 1, 1, history={})
+        self.assertFalse(ok)
+
+    def test_numbered_pose_gets_its_own_file(self):
+        import pose_maker
+        self.assertEqual(pose_maker.pose_file("Frankie", "panicked_2").name, "panicked_F_2.png")
+        self.assertEqual(pose_maker.pose_file("Rocky", "side_eye").name, "side_eye_F.png")

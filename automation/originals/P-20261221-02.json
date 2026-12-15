@@ -1,0 +1,35 @@
+{
+ "id": "P-20261221-02",
+ "kind": "post",
+ "title": "Early next year",
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "topic": "work",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Awkward",
+  "slides": [
+   {
+    "title": "GOOD NEWS",
+    "pose": "soft_smile",
+    "quote": {
+     "from": "CLIENT",
+     "text": "No rush! Early next year is fine."
+    },
+    "lines": [
+     "“Finally. Time.”"
+    ]
+   },
+   {
+    "title": "FRANKIE CHECKS THE CALENDAR",
+    "pose": "panicked",
+    "lines": [
+     "“That's in eleven days.”"
+    ]
+   }
+  ],
+  "caption": "He has not told the team. He is the team.",
+  "alt": "Two-slide carousel. 1: Client: 'No rush! Early next year is fine.' A relieved frog: 'Finally. Time.' 2: 'Frankie checks the calendar'. He panics: 'That's in eleven days.'",
+  "send_to": "whoever said 'let's pick this up in January'"
+ }
+}

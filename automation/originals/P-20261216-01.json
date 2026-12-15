@@ -1,0 +1,48 @@
+{
+ "id": "P-20261216-01",
+ "kind": "post",
+ "title": "Corporate to English",
+ "cast": "Ginger",
+ "mood": "Dry",
+ "topic": "work",
+ "spec": {
+  "cast": "Ginger",
+  "mood": "Dry",
+  "slides": [
+   {
+    "title": "CORPORATE TO ENGLISH",
+    "pose": "deadpan",
+    "quote": {
+     "from": "HR",
+     "text": "We're like a family here."
+    },
+    "lines": [
+     "That explains the unpaid chores."
+    ]
+   },
+   {
+    "pose": "side_eye",
+    "quote": {
+     "from": "MANAGER",
+     "text": "Let's take this offline."
+    },
+    "lines": [
+     "You were right. In public."
+    ]
+   },
+   {
+    "pose": "facepalm",
+    "quote": {
+     "from": "MANAGER",
+     "text": "This is a great growth opportunity."
+    },
+    "lines": [
+     "Someone quit."
+    ]
+   }
+  ],
+  "caption": "Per my last nine lives.",
+  "alt": "Three-slide carousel titled 'Corporate to English'. An unimpressed ginger cat translates office phrases. HR: 'We're like a family here.' Cat: 'That explains the unpaid chores.' Manager: 'Let's take this offline.' Cat: 'You were right. In public.' Manager: 'This is a great growth opportunity.' Cat, paw over her eye: 'Someone quit.'",
+  "send_to": "the colleague you message during the meeting"
+ }
+}

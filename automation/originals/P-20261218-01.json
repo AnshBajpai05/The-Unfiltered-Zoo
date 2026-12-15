@@ -1,0 +1,37 @@
+{
+ "id": "P-20261218-01",
+ "kind": "post",
+ "title": "Got two minutes",
+ "cast": "Ginger",
+ "mood": "Dry",
+ "topic": "work",
+ "spec": {
+  "cast": "Ginger",
+  "mood": "Dry",
+  "slides": [
+   {
+    "title": "FRIDAY, 5:58 PM",
+    "pose": "shocked",
+    "quote": {
+     "from": "MANAGER",
+     "text": "Got two minutes?"
+    },
+    "lines": [
+     "She had her bag on."
+    ]
+   },
+   {
+    "title": "FRIDAY, 7:40 PM",
+    "pose": "melting",
+    "quote": {
+     "from": "MANAGER",
+     "text": "So, that's the background."
+    },
+    "lines": []
+   }
+  ],
+  "caption": "The two minutes start on Monday.",
+  "alt": "Two-slide carousel. 1: 'Friday, 5:58 PM'. Manager: 'Got two minutes?' A cat freezes with her bag on. 2: 'Friday, 7:40 PM'. Manager: 'So, that's the background.' The cat has melted flat like a puddle.",
+  "send_to": "anyone who has been caught at the lift"
+ }
+}

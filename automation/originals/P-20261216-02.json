@@ -1,0 +1,54 @@
+{
+ "id": "P-20261216-02",
+ "kind": "post",
+ "title": "Unit 4",
+ "cast": "Rocky",
+ "mood": "Chaos",
+ "topic": "exam",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Chaos",
+  "slides": [
+   {
+    "title": "ROCKY'S EXAM STRATEGY",
+    "pose": "scheming",
+    "lines": [
+     "Skip Unit 4.",
+     "“They never ask Unit 4.”"
+    ]
+   },
+   {
+    "pose": "stress_eating",
+    "sheet": {
+     "head": "FINAL EXAM",
+     "rows": [
+      [
+       "Q1. Explain Unit 4.",
+       "40"
+      ],
+      [
+       "Q2. Draw Unit 4.",
+       "40"
+      ],
+      [
+       "Q3. Why did you skip Unit 4?",
+       "20"
+      ]
+     ]
+    },
+    "lines": []
+   },
+   {
+    "title": "“HOW WAS THE PAPER?”",
+    "pose": "laughing",
+    "layout": "bottom",
+    "lines": [
+     "“Easy. I was out in nine minutes.”"
+    ]
+   }
+  ],
+  "caption": "He only attempted Q3.",
+  "alt": "Three-slide carousel. 1: 'Rocky's exam strategy'. A raccoon rubs his paws: 'Skip Unit 4. They never ask Unit 4.' 2: A final exam paper reads 'Q1. Explain Unit 4, 40 marks. Q2. Draw Unit 4, 40 marks. Q3. Why did you skip Unit 4? 20 marks.' The raccoon freezes mid-bite of a biscuit, eyes wide. 3: 'How was the paper?' He rolls on his back laughing: 'Easy. I was out in nine minutes.'",
+  "send_to": "the friend who picks which chapters to skip"
+ }
+}

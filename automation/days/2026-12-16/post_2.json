@@ -1,89 +1,49 @@
 {
  "cast": "Rocky",
+ "mood": "Chaos",
  "slides": [
   {
-   "type": "chat",
-   "header": "the zoo (6)",
-   "chat": [
-    [
-     "Rocky",
-     "who wants to go on a hike saturday"
-    ],
-    [
-     "Frankie",
-     "how long is it"
-    ],
-    [
-     "Frankie",
-     "is there signal"
-    ],
-    [
-     "Frankie",
-     "what if it rains"
-    ],
-    [
-     "Frankie",
-     "I'm in"
-    ],
-    [
-     "Leo",
-     "I'll lead"
-    ]
+   "title": "ROCKY'S EXAM STRATEGY",
+   "pose": "scheming",
+   "lines": [
+    "Skip Unit 4.",
+    "“They never ask Unit 4.”"
    ]
   },
   {
-   "type": "chat",
-   "header": "the zoo (6)",
-   "chat": [
-    [
-     "Ginger",
-     "I'll be ill"
-    ],
-    [
-     "Pablo",
-     "why do we walk in a circle to end up where we started"
-    ],
-    [
-     "Rocky",
-     "it's not a circle it's a loop"
-    ],
-    [
-     "Pablo",
-     "that's worse"
+   "pose": "stress_eating",
+   "sheet": {
+    "head": "FINAL EXAM",
+    "rows": [
+     [
+      "Q1. Explain Unit 4.",
+      "40"
+     ],
+     [
+      "Q2. Draw Unit 4.",
+      "40"
+     ],
+     [
+      "Q3. Why did you skip Unit 4?",
+      "20"
+     ]
     ]
-   ]
+   },
+   "lines": []
   },
   {
-   "type": "chat",
-   "header": "the zoo (6)",
-   "chat": [
-    [
-     "Coco",
-     "is there a snack stop"
-    ],
-    [
-     "Rocky",
-     "the hike is to the snack stop"
-    ],
-    [
-     "Pablo",
-     "that's better"
-    ],
-    [
-     "Coco",
-     "I'm in"
-    ],
-    [
-     "Ginger",
-     "I've recovered"
-    ]
+   "title": "“HOW WAS THE PAPER?”",
+   "pose": "laughing",
+   "layout": "bottom",
+   "lines": [
+    "“Easy. I was out in nine minutes.”"
    ]
   }
  ],
- "caption": "The hike was 400 metres. The snack stop was two hours.",
- "alt": "Three screenshots of a cartoon group chat. Rocky proposes a hike, Frankie worries, Ginger says she'll be ill, Pablo questions loops, and everyone joins once there's a snack stop, including Ginger.",
- "send_to": "whoever organises every plan in your group",
- "id": "P-20261213-12",
- "title": "The hike",
- "lead": "Ensemble"
+ "caption": "He only attempted Q3.",
+ "alt": "Three-slide carousel. 1: 'Rocky's exam strategy'. A raccoon rubs his paws: 'Skip Unit 4. They never ask Unit 4.' 2: A final exam paper reads 'Q1. Explain Unit 4, 40 marks. Q2. Draw Unit 4, 40 marks. Q3. Why did you skip Unit 4? 20 marks.' The raccoon freezes mid-bite of a biscuit, eyes wide. 3: 'How was the paper?' He rolls on his back laughing: 'Easy. I was out in nine minutes.'",
+ "send_to": "the friend who picks which chapters to skip",
+ "id": "P-20261216-02",
+ "title": "Unit 4",
+ "lead": "Rocky"
 }

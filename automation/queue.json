@@ -1,6 +1,6 @@
 {
  "built": "2026-12-15",
- "count": 207,
+ "count": 221,
  "items": [
   {
    "id": "Z001",
@@ -386,22 +386,6 @@
     "I try four spellings. Locked out.",
     "Called him for the first time in six years.",
     "He’s still saved as “Don’t Pick Up.”"
-   ],
-   "kind": "post",
-   "source": "bank"
-  },
-  {
-   "id": "Z028",
-   "title": "Job portals",
-   "cast": "Ginger",
-   "mood": "Dry",
-   "fmt": "Carousel",
-   "pose": "",
-   "parts": [
-    "Upload CV.",
-    "Enter everything from CV.",
-    "“How was your application experience?”",
-    "See attached CV."
    ],
    "kind": "post",
    "source": "bank"
@@ -1140,22 +1124,6 @@
     "A. Talk about it",
     "B. Eat in silence",
     "C. I talk about how bad my day was so you can eat in silence"
-   ],
-   "kind": "post",
-   "source": "bank"
-  },
-  {
-   "id": "Z079",
-   "title": "Production incident",
-   "cast": "Leo",
-   "mood": "Pride",
-   "fmt": "Carousel",
-   "pose": "",
-   "parts": [
-    "I found the line that brought down checkout.",
-    "“Who wrote this?” I ask the whole call.",
-    "I open git blame.",
-    "I’d like to withdraw the question."
    ],
    "kind": "post",
    "source": "bank"
@@ -1989,22 +1957,6 @@
     "My flatmate asked if I knew how to put up a shelf.",
     "“Obviously.”",
     "We now have a very small desk."
-   ],
-   "kind": "post",
-   "source": "bank"
-  },
-  {
-   "id": "Z136",
-   "title": "Performance review",
-   "cast": "Ginger",
-   "mood": "Wry",
-   "fmt": "Carousel",
-   "pose": "",
-   "parts": [
-    "“You’re the only person who knows how to do this.”",
-    "“We’d be lost without you.”",
-    "“Unfortunately, there’s no room for a raise.”",
-    "How much room would there be if I left?"
    ],
    "kind": "post",
    "source": "bank"
@@ -3830,15 +3782,15 @@
      },
      {
       "title": "ONE WEEK LATER",
-      "pose": "panicked",
+      "pose": "stress_eating",
       "lines": [
        "It was Section B's timetable.",
-       "Rocky is in Section A."
+       "Rocky's section had a test that Friday."
       ]
      }
     ],
     "caption": "In my defence, I had a lovely Friday.",
-    "alt": "Two-slide carousel of a cartoon raccoon. Slide 1, 'Rocky's new timetable': he rubs his paws together with a sly grin. 'No class on Fridays. He told no one.' Slide 2, 'One week later': he is wide-eyed with panic. 'It was Section B's timetable. Rocky is in Section A.'",
+    "alt": "Two-slide carousel of a cartoon raccoon. Slide 1, 'Rocky's new timetable': he rubs his paws together with a sly grin. 'No class on Fridays. He told no one.' Slide 2, 'One week later': he freezes mid-bite of a biscuit, eyes wide. 'It was Section B's timetable. Rocky's section had a test that Friday.'",
     "send_to": "the friend who has never once read the timetable properly"
    },
    "source": "daily-originals"
@@ -3876,7 +3828,8 @@
       "lines": [
        "Rocky set it for everyone.",
        "As a joke. For the whole week."
-      ]
+      ],
+      "layout": "big"
      },
      {
       "cast": "Ginger",
@@ -3891,12 +3844,703 @@
       "lines": [
        "Coco is up.",
        "Someone said breakfast."
-      ]
+      ],
+      "layout": "big"
      }
     ],
     "caption": "Rocky has set another one for tomorrow.",
-    "alt": "Five-slide carousel. 1: The 6 AM alarm goes off; a sleepy cartoon bear hugs a pillow and says 'Five more minutes.' It is now Thursday. 2: A ginger cat stares flatly. She was already awake, hoping it would forget. 3: A raccoon laughs: he set it for everyone, as a joke, for the whole week. 4: The cat gives a slow sideways look. 'Ginger knows.' 5: The bear hugs a sandwich. 'Coco is up. Someone said breakfast.'",
+    "alt": "Five-slide carousel. 1: The 6 AM alarm goes off; a sleepy cartoon bear yawns into a pillow and says 'Five more minutes.' It is now Thursday. 2: A ginger cat stares flatly. She was already awake, hoping it would forget. 3: A raccoon laughs: he set it for everyone, as a joke, for the whole week. 4: The cat gives a slow sideways look. 'Ginger knows.' 5: The bear hugs a burger, beaming. 'Coco is up. Someone said breakfast.'",
     "send_to": "the friend with nine alarms, and the person who has to live with them"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261216-01",
+   "kind": "post",
+   "title": "Corporate to English",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "topic": "work",
+   "spec": {
+    "cast": "Ginger",
+    "mood": "Dry",
+    "slides": [
+     {
+      "title": "CORPORATE TO ENGLISH",
+      "pose": "deadpan",
+      "quote": {
+       "from": "HR",
+       "text": "We're like a family here."
+      },
+      "lines": [
+       "That explains the unpaid chores."
+      ]
+     },
+     {
+      "pose": "side_eye",
+      "quote": {
+       "from": "MANAGER",
+       "text": "Let's take this offline."
+      },
+      "lines": [
+       "You were right. In public."
+      ]
+     },
+     {
+      "pose": "facepalm",
+      "quote": {
+       "from": "MANAGER",
+       "text": "This is a great growth opportunity."
+      },
+      "lines": [
+       "Someone quit."
+      ]
+     }
+    ],
+    "caption": "Per my last nine lives.",
+    "alt": "Three-slide carousel titled 'Corporate to English'. An unimpressed ginger cat translates office phrases. HR: 'We're like a family here.' Cat: 'That explains the unpaid chores.' Manager: 'Let's take this offline.' Cat: 'You were right. In public.' Manager: 'This is a great growth opportunity.' Cat, paw over her eye: 'Someone quit.'",
+    "send_to": "the colleague you message during the meeting"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261216-02",
+   "kind": "post",
+   "title": "Unit 4",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "topic": "exam",
+   "spec": {
+    "cast": "Rocky",
+    "mood": "Chaos",
+    "slides": [
+     {
+      "title": "ROCKY'S EXAM STRATEGY",
+      "pose": "scheming",
+      "lines": [
+       "Skip Unit 4.",
+       "“They never ask Unit 4.”"
+      ]
+     },
+     {
+      "pose": "stress_eating",
+      "sheet": {
+       "head": "FINAL EXAM",
+       "rows": [
+        [
+         "Q1. Explain Unit 4.",
+         "40"
+        ],
+        [
+         "Q2. Draw Unit 4.",
+         "40"
+        ],
+        [
+         "Q3. Why did you skip Unit 4?",
+         "20"
+        ]
+       ]
+      },
+      "lines": []
+     },
+     {
+      "title": "“HOW WAS THE PAPER?”",
+      "pose": "laughing",
+      "layout": "bottom",
+      "lines": [
+       "“Easy. I was out in nine minutes.”"
+      ]
+     }
+    ],
+    "caption": "He only attempted Q3.",
+    "alt": "Three-slide carousel. 1: 'Rocky's exam strategy'. A raccoon rubs his paws: 'Skip Unit 4. They never ask Unit 4.' 2: A final exam paper reads 'Q1. Explain Unit 4, 40 marks. Q2. Draw Unit 4, 40 marks. Q3. Why did you skip Unit 4? 20 marks.' The raccoon freezes mid-bite of a biscuit, eyes wide. 3: 'How was the paper?' He rolls on his back laughing: 'Easy. I was out in nine minutes.'",
+    "send_to": "the friend who picks which chapters to skip"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261216-03",
+   "kind": "post",
+   "title": "Out of office",
+   "cast": "Coco",
+   "mood": "Wry",
+   "topic": "work",
+   "spec": {
+    "cast": "Coco",
+    "mood": "Wry",
+    "slides": [
+     {
+      "pose": "sleepy",
+      "sheet": {
+       "head": "AUTOMATIC REPLY: COCO",
+       "rows": [
+        [
+         "I'm on leave until 4 January."
+        ],
+        [
+         "If it's urgent, have a snack."
+        ],
+        [
+         "If it's still urgent, have another."
+        ]
+       ]
+      },
+      "lines": []
+     },
+     {
+      "title": "4 JANUARY",
+      "pose": "delighted",
+      "sheet": {
+       "head": "INBOX",
+       "rows": [
+        [
+         "Unread",
+         "1,412"
+        ]
+       ]
+      },
+      "lines": [
+       "“Select all. Delete.”"
+      ]
+     }
+    ],
+    "caption": "The important ones will email twice.",
+    "alt": "Two-slide carousel. 1: An automatic reply from Coco: 'I'm on leave until 4 January. If it's urgent, have a snack. If it's still urgent, have another.' A cartoon bear yawns into a pillow. 2: '4 January'. The inbox shows 1,412 unread. The bear beams with a burger: 'Select all. Delete.'",
+    "send_to": "whoever is counting down to their leave"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-01",
+   "kind": "post",
+   "title": "Rate yourself out of 5",
+   "cast": "Ensemble",
+   "mood": "Dry",
+   "topic": "work",
+   "spec": {
+    "cast": "Leo",
+    "mood": "Dry",
+    "slides": [
+     {
+      "title": "RATE YOURSELF OUT OF 5",
+      "cast": "Leo",
+      "pose": "deadpan",
+      "lines": [
+       "“7.”",
+       "“I left room for growth.”"
+      ]
+     },
+     {
+      "cast": "Frankie",
+      "pose": "confused",
+      "lines": [
+       "“3. Is 3 arrogant?”",
+       "“2. Sorry.”"
+      ]
+     },
+     {
+      "cast": "Coco",
+      "pose": "deadpan",
+      "lines": [
+       "“Canteen: 4.”",
+       "“The samosas have lost focus.”"
+      ]
+     },
+     {
+      "cast": "Rocky",
+      "pose": "smug",
+      "lines": [
+       "“5. Nobody has noticed anything.”"
+      ]
+     },
+     {
+      "cast": "Ginger",
+      "pose": "smug",
+      "lines": [
+       "“You first.”"
+      ]
+     }
+    ],
+    "caption": "HR has asked for examples. Rocky has asked for a lawyer.",
+    "alt": "Five-slide carousel about year-end self-reviews, 'Rate yourself out of 5'. Lion: '7. I left room for growth.' Frog: '3. Is 3 arrogant? 2. Sorry.' Bear: 'Canteen: 4. The samosas have lost focus.' Raccoon, winking: '5. Nobody has noticed anything.' Cat, smirking: 'You first.'",
+    "send_to": "your team, the week self-reviews are due"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-02",
+   "kind": "post",
+   "title": "Page 4",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "topic": "exam",
+   "spec": {
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "slides": [
+     {
+      "title": "FRANKIE FINISHED EARLY",
+      "pose": "delighted",
+      "lines": [
+       "He even checked his answers.",
+       "Twice."
+      ]
+     },
+     {
+      "title": "OUTSIDE THE EXAM HALL",
+      "pose": "panicked",
+      "quote": {
+       "from": "CLASSMATE",
+       "text": "What did you put for page 4?"
+      },
+      "lines": [
+       "There was a page 4."
+      ]
+     }
+    ],
+    "caption": "He was relaxed for eleven minutes. Personal best.",
+    "alt": "Two-slide carousel. 1: 'Frankie finished early'. A frog throws his arms up: 'He even checked his answers. Twice.' 2: 'Outside the exam hall'. A classmate asks 'What did you put for page 4?' The frog freezes. 'There was a page 4.'",
+    "send_to": "the friend who discusses answers outside the hall"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-03",
+   "kind": "post",
+   "title": "No room for a raise",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "topic": "work",
+   "spec": {
+    "cast": "Ginger",
+    "mood": "Dry",
+    "slides": [
+     {
+      "title": "YOU'RE IRREPLACEABLE",
+      "pose": "soft_smile",
+      "quote": {
+       "from": "MANAGER",
+       "text": "We'd be lost without you. There's just no room for a raise."
+      },
+      "lines": [
+       "“How much room if I leave?”"
+      ]
+     }
+    ],
+    "caption": "They have found some room.",
+    "alt": "A calm, smiling cat with her eyes closed. Title: 'You're irreplaceable'. Manager: 'We'd be lost without you. There's just no room for a raise.' Cat: 'How much room if I leave?'",
+    "send_to": "the colleague who runs everything on last year's salary"
+   },
+   "adapted_from": "Z136",
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261218-01",
+   "kind": "post",
+   "title": "Got two minutes",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "topic": "work",
+   "spec": {
+    "cast": "Ginger",
+    "mood": "Dry",
+    "slides": [
+     {
+      "title": "FRIDAY, 5:58 PM",
+      "pose": "shocked",
+      "quote": {
+       "from": "MANAGER",
+       "text": "Got two minutes?"
+      },
+      "lines": [
+       "She had her bag on."
+      ]
+     },
+     {
+      "title": "FRIDAY, 7:40 PM",
+      "pose": "melting",
+      "quote": {
+       "from": "MANAGER",
+       "text": "So, that's the background."
+      },
+      "lines": []
+     }
+    ],
+    "caption": "The two minutes start on Monday.",
+    "alt": "Two-slide carousel. 1: 'Friday, 5:58 PM'. Manager: 'Got two minutes?' A cat freezes with her bag on. 2: 'Friday, 7:40 PM'. Manager: 'So, that's the background.' The cat has melted flat like a puddle.",
+    "send_to": "anyone who has been caught at the lift"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261218-02",
+   "kind": "post",
+   "title": "Define present",
+   "cast": "Pablo",
+   "mood": "Wry",
+   "topic": "exam",
+   "spec": {
+    "cast": "Pablo",
+    "mood": "Wry",
+    "slides": [
+     {
+      "title": "ATTENDANCE: 41%",
+      "pose": "deadpan",
+      "quote": {
+       "from": "PROFESSOR",
+       "text": "You were never present."
+      },
+      "lines": [
+       "“Is anyone?”"
+      ]
+     }
+    ],
+    "caption": "He has been asked to define 'detained'.",
+    "alt": "A penguin stares blankly. Title: 'Attendance: 41%'. Professor: 'You were never present.' Penguin: 'Is anyone?'",
+    "send_to": "the friend whose attendance you keep marking"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261218-03",
+   "kind": "post",
+   "title": "The promotion",
+   "cast": "Leo",
+   "mood": "Pride",
+   "topic": "work",
+   "spec": {
+    "cast": "Leo",
+    "mood": "Pride",
+    "slides": [
+     {
+      "title": "LEO GOT PROMOTED",
+      "pose": "proud",
+      "sheet": {
+       "head": "OFFER LETTER",
+       "rows": [
+        [
+         "New title",
+         "Senior King"
+        ],
+        [
+         "New team",
+         "None"
+        ],
+        [
+         "New salary",
+         "See old salary"
+        ]
+       ]
+      },
+      "lines": []
+     },
+     {
+      "title": "LEO, ONE MONTH LATER",
+      "pose": "melting",
+      "lines": [
+       "“It was never about the money.”",
+       "It was about the money."
+      ]
+     }
+    ],
+    "caption": "He has updated LinkedIn four times.",
+    "alt": "Two-slide carousel. 1: 'Leo got promoted'. An offer letter lists: new title, Senior King; new team, none; new salary, see old salary. A lion puffs out his chest. 2: 'Leo, one month later'. He slumps: 'It was never about the money.' It was about the money.",
+    "send_to": "the friend with a new title and the same salary"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261219-01",
+   "kind": "post",
+   "title": "The night before",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "topic": "exam",
+   "spec": {
+    "cast": "Rocky",
+    "mood": "Chaos",
+    "slides": [
+     {
+      "title": "NIGHT BEFORE THE EXAM",
+      "pose": "proud",
+      "lines": [
+       "9:00 PM",
+       "“I'll start at 9:30.”"
+      ]
+     },
+     {
+      "title": "9:31 PM",
+      "pose": "deadpan",
+      "lines": [
+       "“Missed it.”",
+       "“10:00, then.”"
+      ]
+     },
+     {
+      "title": "2:15 AM",
+      "pose": "delighted",
+      "lines": [
+       "Rocky knows how submarines work.",
+       "The exam is Accounts."
+      ]
+     }
+    ],
+    "caption": "If they ask about submarines, it's over for you.",
+    "alt": "Three-slide carousel, 'Night before the exam'. 9:00 PM, a confident raccoon: 'I'll start at 9:30.' 9:31 PM: 'Missed it. 10:00, then.' 2:15 AM, jumping with joy: 'Rocky knows how submarines work. The exam is Accounts.'",
+    "send_to": "the friend who studies in round numbers"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261219-02",
+   "kind": "post",
+   "title": "Love you, bye",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "topic": "work",
+   "spec": {
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "slides": [
+     {
+      "title": "END OF THE CALL",
+      "pose": "cringe",
+      "quote": {
+       "from": "MANAGER",
+       "text": "Thanks everyone, bye!"
+      },
+      "lines": [
+       "“Okay, love you, bye.”"
+      ]
+     },
+     {
+      "title": "ONE MINUTE LATER",
+      "pose": "crying",
+      "quote": {
+       "from": "MANAGER",
+       "text": "Love you too. Where's the report?"
+      },
+      "lines": []
+     }
+    ],
+    "caption": "He has applied for a job in another country.",
+    "alt": "Two-slide carousel. 1: 'End of the call'. Manager: 'Thanks everyone, bye!' A cringing frog: 'Okay, love you, bye.' 2: 'One minute later'. Manager: 'Love you too. Where's the report?' The frog is in tears.",
+    "send_to": "the one who has definitely done this"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261219-03",
+   "kind": "post",
+   "title": "Job portals",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "topic": "work",
+   "spec": {
+    "cast": "Ginger",
+    "mood": "Dry",
+    "slides": [
+     {
+      "pose": "deadpan",
+      "layout": "banner",
+      "sheet": {
+       "head": "JOB APPLICATION",
+       "rows": [
+        [
+         "1. Upload your CV."
+        ],
+        [
+         "2. Now type out your whole CV."
+        ],
+        [
+         "3. How was your experience?"
+        ]
+       ]
+      },
+      "lines": [
+       "“See attached CV.”"
+      ]
+     }
+    ],
+    "caption": "Step 4: never hear from us again.",
+    "alt": "A dead-eyed cat above a job application form: '1. Upload your CV. 2. Now type out your whole CV. 3. How was your experience?' Cat: 'See attached CV.'",
+    "send_to": "anyone with eleven portal passwords"
+   },
+   "adapted_from": "Z028",
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261220-01",
+   "kind": "post",
+   "title": "Sunday, 6 PM",
+   "cast": "Pablo",
+   "mood": "Wry",
+   "topic": "work",
+   "spec": {
+    "cast": "Pablo",
+    "mood": "Wry",
+    "slides": [
+     {
+      "title": "SUNDAY, 6:00 PM",
+      "pose": "confused",
+      "lines": [
+       "“If I spend all Sunday dreading Monday,”",
+       "“do I get paid for both?”"
+      ]
+     }
+    ],
+    "caption": "He has sent the invoice.",
+    "alt": "A penguin looks up, puzzled. Title: 'Sunday, 6:00 PM'. 'If I spend all Sunday dreading Monday, do I get paid for both?'",
+    "send_to": "everyone, at about six this evening"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261220-02",
+   "kind": "post",
+   "title": "The viva",
+   "cast": "Rocky",
+   "mood": "Chaos",
+   "topic": "exam",
+   "spec": {
+    "cast": "Rocky",
+    "mood": "Chaos",
+    "slides": [
+     {
+      "title": "THE VIVA",
+      "pose": "smug",
+      "quote": {
+       "from": "EXAMINER",
+       "text": "Explain your project."
+      },
+      "lines": [
+       "“Sure. Which part?”"
+      ]
+     },
+     {
+      "pose": "panicked",
+      "quote": {
+       "from": "EXAMINER",
+       "text": "The title."
+      },
+      "lines": []
+     }
+    ],
+    "caption": "Two words in it are not in his vocabulary.",
+    "alt": "Two-slide carousel. 1: 'The viva'. Examiner: 'Explain your project.' A raccoon with finger guns: 'Sure. Which part?' 2: Examiner: 'The title.' The raccoon panics.",
+    "send_to": "your project partner"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261220-03",
+   "kind": "post",
+   "title": "Git blame",
+   "cast": "Leo",
+   "mood": "Pride",
+   "topic": "work",
+   "spec": {
+    "cast": "Leo",
+    "mood": "Pride",
+    "slides": [
+     {
+      "title": "PRODUCTION IS DOWN",
+      "pose": "furious",
+      "lines": [
+       "“Who wrote this line?”",
+       "He asked the whole company."
+      ]
+     },
+     {
+      "pose": "shocked",
+      "layout": "banner",
+      "sheet": {
+       "head": "GIT BLAME",
+       "rows": [
+        [
+         "Written by",
+         "Leo"
+        ],
+        [
+         "Approved by",
+         "Leo"
+        ]
+       ]
+      },
+      "lines": [
+       "“I withdraw the question.”"
+      ]
+     }
+    ],
+    "caption": "He has blamed the previous developer. Also Leo.",
+    "alt": "Two-slide carousel. 1: 'Production is down'. A furious lion: 'Who wrote this line?' He asked the whole company. 2: Git blame shows 'Written by Leo. Approved by Leo.' The lion's jaw drops: 'I withdraw the question.'",
+    "send_to": "the developer who types git blame with confidence"
+   },
+   "adapted_from": "Z079",
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261221-01",
+   "kind": "post",
+   "title": "Monday stand-up",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "topic": "work",
+   "spec": {
+    "cast": "Ginger",
+    "mood": "Dry",
+    "slides": [
+     {
+      "title": "MONDAY STAND-UP",
+      "pose": "sleepy",
+      "quote": {
+       "from": "TEAM LEAD",
+       "text": "What did you do yesterday?"
+      },
+      "lines": [
+       "“Sunday.”"
+      ]
+     }
+    ],
+    "caption": "Blockers: Monday.",
+    "alt": "A barely awake cat holding a mug. Title: 'Monday stand-up'. Team lead: 'What did you do yesterday?' Cat: 'Sunday.'",
+    "send_to": "everyone on your 9:30 call"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261221-02",
+   "kind": "post",
+   "title": "Early next year",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "topic": "work",
+   "spec": {
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "slides": [
+     {
+      "title": "GOOD NEWS",
+      "pose": "soft_smile",
+      "quote": {
+       "from": "CLIENT",
+       "text": "No rush! Early next year is fine."
+      },
+      "lines": [
+       "“Finally. Time.”"
+      ]
+     },
+     {
+      "title": "FRANKIE CHECKS THE CALENDAR",
+      "pose": "panicked",
+      "lines": [
+       "“That's in eleven days.”"
+      ]
+     }
+    ],
+    "caption": "He has not told the team. He is the team.",
+    "alt": "Two-slide carousel. 1: Client: 'No rush! Early next year is fine.' A relieved frog: 'Finally. Time.' 2: 'Frankie checks the calendar'. He panics: 'That's in eleven days.'",
+    "send_to": "whoever said 'let's pick this up in January'"
    },
    "source": "daily-originals"
   }

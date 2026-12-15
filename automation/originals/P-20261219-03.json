@@ -1,0 +1,39 @@
+{
+ "id": "P-20261219-03",
+ "kind": "post",
+ "title": "Job portals",
+ "cast": "Ginger",
+ "mood": "Dry",
+ "topic": "work",
+ "spec": {
+  "cast": "Ginger",
+  "mood": "Dry",
+  "slides": [
+   {
+    "pose": "deadpan",
+    "layout": "banner",
+    "sheet": {
+     "head": "JOB APPLICATION",
+     "rows": [
+      [
+       "1. Upload your CV."
+      ],
+      [
+       "2. Now type out your whole CV."
+      ],
+      [
+       "3. How was your experience?"
+      ]
+     ]
+    },
+    "lines": [
+     "“See attached CV.”"
+    ]
+   }
+  ],
+  "caption": "Step 4: never hear from us again.",
+  "alt": "A dead-eyed cat above a job application form: '1. Upload your CV. 2. Now type out your whole CV. 3. How was your experience?' Cat: 'See attached CV.'",
+  "send_to": "anyone with eleven portal passwords"
+ },
+ "adapted_from": "Z028"
+}

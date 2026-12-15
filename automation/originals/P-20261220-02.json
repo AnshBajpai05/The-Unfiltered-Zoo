@@ -1,0 +1,36 @@
+{
+ "id": "P-20261220-02",
+ "kind": "post",
+ "title": "The viva",
+ "cast": "Rocky",
+ "mood": "Chaos",
+ "topic": "exam",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Chaos",
+  "slides": [
+   {
+    "title": "THE VIVA",
+    "pose": "smug",
+    "quote": {
+     "from": "EXAMINER",
+     "text": "Explain your project."
+    },
+    "lines": [
+     "“Sure. Which part?”"
+    ]
+   },
+   {
+    "pose": "panicked",
+    "quote": {
+     "from": "EXAMINER",
+     "text": "The title."
+    },
+    "lines": []
+   }
+  ],
+  "caption": "Two words in it are not in his vocabulary.",
+  "alt": "Two-slide carousel. 1: 'The viva'. Examiner: 'Explain your project.' A raccoon with finger guns: 'Sure. Which part?' 2: Examiner: 'The title.' The raccoon panics.",
+  "send_to": "your project partner"
+ }
+}

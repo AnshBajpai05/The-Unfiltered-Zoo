@@ -1,0 +1,28 @@
+{
+ "id": "P-20261218-02",
+ "kind": "post",
+ "title": "Define present",
+ "cast": "Pablo",
+ "mood": "Wry",
+ "topic": "exam",
+ "spec": {
+  "cast": "Pablo",
+  "mood": "Wry",
+  "slides": [
+   {
+    "title": "ATTENDANCE: 41%",
+    "pose": "deadpan",
+    "quote": {
+     "from": "PROFESSOR",
+     "text": "You were never present."
+    },
+    "lines": [
+     "“Is anyone?”"
+    ]
+   }
+  ],
+  "caption": "He has been asked to define 'detained'.",
+  "alt": "A penguin stares blankly. Title: 'Attendance: 41%'. Professor: 'You were never present.' Penguin: 'Is anyone?'",
+  "send_to": "the friend whose attendance you keep marking"
+ }
+}

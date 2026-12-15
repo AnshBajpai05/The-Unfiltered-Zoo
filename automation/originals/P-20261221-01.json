@@ -1,0 +1,28 @@
+{
+ "id": "P-20261221-01",
+ "kind": "post",
+ "title": "Monday stand-up",
+ "cast": "Ginger",
+ "mood": "Dry",
+ "topic": "work",
+ "spec": {
+  "cast": "Ginger",
+  "mood": "Dry",
+  "slides": [
+   {
+    "title": "MONDAY STAND-UP",
+    "pose": "sleepy",
+    "quote": {
+     "from": "TEAM LEAD",
+     "text": "What did you do yesterday?"
+    },
+    "lines": [
+     "“Sunday.”"
+    ]
+   }
+  ],
+  "caption": "Blockers: Monday.",
+  "alt": "A barely awake cat holding a mug. Title: 'Monday stand-up'. Team lead: 'What did you do yesterday?' Cat: 'Sunday.'",
+  "send_to": "everyone on your 9:30 call"
+ }
+}

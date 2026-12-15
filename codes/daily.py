@@ -124,6 +124,8 @@ def build():
         items.append(dict(x, source='trend-remixes'))
     for f in sorted((AUTO / 'originals').glob('*.json')) if (AUTO / 'originals').exists() else []:
         items.append(dict(load(f), source='daily-originals'))
+    adapted = {x['adapted_from'] for x in items if x.get('adapted_from')}  # rewritten as an original: don't run the joke twice
+    items = [x for x in items if x['id'] not in adapted]
     ids = [x['id'] for x in items]
     dupes = {i for i in ids if ids.count(i) > 1}
     if dupes:

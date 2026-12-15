@@ -1,0 +1,29 @@
+{
+ "id": "P-20261217-03",
+ "kind": "post",
+ "title": "No room for a raise",
+ "cast": "Ginger",
+ "mood": "Dry",
+ "topic": "work",
+ "spec": {
+  "cast": "Ginger",
+  "mood": "Dry",
+  "slides": [
+   {
+    "title": "YOU'RE IRREPLACEABLE",
+    "pose": "soft_smile",
+    "quote": {
+     "from": "MANAGER",
+     "text": "We'd be lost without you. There's just no room for a raise."
+    },
+    "lines": [
+     "“How much room if I leave?”"
+    ]
+   }
+  ],
+  "caption": "They have found some room.",
+  "alt": "A calm, smiling cat with her eyes closed. Title: 'You're irreplaceable'. Manager: 'We'd be lost without you. There's just no room for a raise.' Cat: 'How much room if I leave?'",
+  "send_to": "the colleague who runs everything on last year's salary"
+ },
+ "adapted_from": "Z136"
+}

@@ -352,7 +352,7 @@ def cutout(img, art, box):
     img.paste(a, (x, y), a)
 
 
-def place_art(img, cast, choice, layout, title=False, short=False, few=False):
+def place_art(img, cast, choice, layout, title=False, short=False, few=False, prop=False):
     """Draw the art for a layout and return the box left for text. short: few words, so the character gets more room."""
     top = 170
     pose = choice['kind'] == 'pose'
@@ -382,6 +382,9 @@ def place_art(img, cast, choice, layout, title=False, short=False, few=False):
         return (SAFE + 10, top + 20, 700, 760), 'l'
     if layout == 'banner' and not title:
         art = art_for(cast, choice)
+        if pose and prop == 'solo':  # the sheet is the whole joke: bigger character, sheet sits lower
+            cutout(img, art, (SAFE, top, W - SAFE, 790))
+            return (SAFE + 26, 832, W - SAFE - 26, 1262), 'm'
         if pose:
             cutout(img, art, (SAFE, top, W - SAFE, 660))
         else:
@@ -395,11 +398,63 @@ def place_art(img, cast, choice, layout, title=False, short=False, few=False):
             card(img, art, (170, top + 16, 910, 950), radius=60)
         return (SAFE + 26, 1000, W - SAFE - 26, 1262), 'm'
     art = art_for(cast, choice)  # bottom
+    if pose and prop:  # a prop and its answer need more height than plain lines
+        cutout(img, art, (200, 800, 880, 1325))
+        return (SAFE + 26, top, W - SAFE - 26, 790), 'm'
     if pose:
         cutout(img, art, (110, 600, 970, 1325) if short else (170, 720, 910, 1325))
     else:
         card(img, art, (330, 855, 750, 1275), circle=True)
     return (SAFE + 26, top, W - SAFE - 26, (560 if short else 720) if pose else 790), 'm'
+
+
+def prop(d, slide, box, max_h):
+    """A drawn prop that carries half the joke. Returns (bottom, fits).
+    quote: {"from": "MANAGER", "text": "Got two minutes?"}            a speech bubble for someone off-screen
+    sheet: {"head": "INTERNAL EXAM", "rows": [["Q1. Unit 4.", "40"]]}  an exam paper, form or auto-reply"""
+    x0, y0, x1, _ = box
+    if slide.get('quote'):
+        q = slide['quote']
+        label, text = clean(q.get('from', '')).upper(), '\u201c' + clean(q['text']).strip('"\u201c\u201d') + '\u201d'
+        top = y0
+        if label:
+            draw_line(d, x0 + 12, y0, label, 'bold', 40, OLIVE)
+            top = y0 + 46
+        size, wrapped, h, ok = fit([text], 'semi', x1 - x0 - 72, max_h - (top - y0) - 84, 66, 38, spacing=1.12)
+        w = max(width(l, 'semi', size) for l in wrapped[0]) + 72
+        bottom = top + h + 52
+        d.rounded_rectangle((x0, top, x0 + w, bottom), radius=34, fill=PAPER, outline=INK, width=5)
+        d.polygon([(x0 + 52, bottom - 5), (x0 + 108, bottom - 5), (x0 + 60, bottom + 32)], fill=PAPER)
+        d.line([(x0 + 52, bottom - 3), (x0 + 60, bottom + 32), (x0 + 108, bottom - 3)], fill=INK, width=5, joint='curve')
+        for i, l in enumerate(wrapped[0]):
+            draw_line(d, x0 + 36, top + 26 + i * size * 1.12, l, 'semi', size, INK)
+        return bottom + 32, ok
+    sheet = slide['sheet']
+    rows = [r if isinstance(r, list) else [r] for r in sheet['rows']]
+    head_h, pad = 78, 34
+    for size in range(64, 35, -2):
+        right = max([width(clean(r[1]), 'bold', size) for r in rows if len(r) > 1] or [0])
+        col = x1 - x0 - 2 * pad - (right + 30 if right else 0)
+        cells = [balanced(clean(r[0]), 'hand', size, col) for r in rows]
+        gap = size * .5
+        h = sum(visual('hand', size, len(c)) for c in cells) + gap * (len(rows) - 1) + 2 * pad
+        ok = h + head_h <= max_h and all(width(l, 'hand', size) <= col for c in cells for l in c)
+        if ok:
+            break
+    bottom = y0 + head_h + h
+    d.rectangle((x0 + 10, y0 + 12, x1 + 10, bottom + 12), fill=HONEY)
+    d.rectangle((x0, y0, x1, bottom), fill=(255, 252, 244), outline=INK, width=5)
+    d.rectangle((x0, y0, x1, y0 + head_h), fill=INK)
+    hs = fit([clean(sheet['head'])], 'bold', x1 - x0 - 2 * pad, 60, 44, 26)[0]
+    draw_line(d, x0 + pad, y0 + (head_h - cap('bold') * hs) / 2, clean(sheet['head']), 'bold', hs, PAPER)
+    y = y0 + head_h + pad
+    for r, c in zip(rows, cells):
+        for i, l in enumerate(c):
+            draw_line(d, x0 + pad, y + i * size * 1.18, l, 'hand', size, INK)
+        if len(r) > 1:
+            draw_line(d, x1 - pad, y, clean(r[1]), 'bold', size, RUST, 'r')
+        y += visual('hand', size, len(c)) + gap
+    return bottom + 12, ok
 
 
 def hash_side(choice):
@@ -445,9 +500,20 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
             if ch['layout'] in ('banner', 'big'):
                 ch['layout'] = 'bottom'
         short = sum(map(len, lines)) <= 32
-        (x0, ty0, x1, ty1), align = place_art(img, cast, ch, ch['layout'], title=bool(slide.get('title')), short=short, few=sum(map(len, lines)) <= 50)
+        has_prop = bool(slide.get('quote') or slide.get('sheet'))
+        if has_prop and ch['layout'] not in ('banner', 'bottom'):  # a prop needs the full width
+            ch['layout'] = 'bottom' if slide.get('title') else 'banner'
+        (x0, ty0, x1, ty1), align = place_art(img, cast, ch, ch['layout'], title=bool(slide.get('title')), prop=has_prop and ('reply' if lines else 'solo'),
+                                              short=short and not has_prop, few=sum(map(len, lines)) <= 50)
         align = slide.get('align', align)
-        ok &= text_block(d, lines, 'hand', (x0, max(ty0, y), x1, ty1), INK, 112 if short else 88, 40, align=align, gap=0.3 if short else 0.45)
+        if has_prop:
+            top = max(ty0, y)
+            room = ty1 - top if not lines else (ty1 - top) * .62
+            bottom, fits = prop(d, slide, (SAFE + 10, top, W - SAFE - 20, ty1), room)
+            ok &= fits
+            y = bottom + 22
+        if lines:
+            ok &= text_block(d, lines, 'hand', (x0, max(ty0, y), x1, ty1), INK, 112 if short else 88, 40, align=align, gap=0.3 if short else 0.45)
         slide['_art'] = {k: ch[k] for k in ('layout', 'art', 'expr')}
     else:
         portrait = slide.get('portrait', 'close')

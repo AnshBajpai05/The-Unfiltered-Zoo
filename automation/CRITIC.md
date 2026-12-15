@@ -42,6 +42,22 @@ Not every post is a joke. Pick the mode from the content, then use that column's
 - **3–4:** confusing, off-voice, or it needs explaining.
 - **1–2:** misfires, off-brand, unkind, or broken.
 
+## 2b. The joke test (comedy posts, do this before scoring)
+
+On 15 Dec 2026 the creator rejected a set this critic had passed at 8.0 to 8.35: "there is no spice in memes, they are not even jokes." So, for every comedy post:
+
+1. **Write the punchline in one line.** It has to flip, expose or escalate something. A mood, a habit or "this animal is like this" is an observation, not a punchline.
+2. **Name the target.** What gets poked: the manager's euphemism, the exam paper, the job portal, the character's own excuse? No target means no spice.
+3. **Cover the drawing.** If the words alone aren't funny, the drawing is doing the work of a joke that isn't there.
+
+Fail any of the three and humour is **5 at most**, whatever else works. Every slide needs its own laugh or must set up the next one.
+
+| Observation (humour 5) | Joke (humour 8+) |
+| --- | --- |
+| "Ginger was already awake. She was hoping it would forget." | HR: "We're like a family here." Ginger: "That explains the unpaid chores." |
+| "Coco is up. Someone said breakfast." | Auto-reply: "If it's urgent, have a snack. If it's still urgent, have another." |
+| "It was Section B's timetable." | Exam paper: "Q3. Why did you skip Unit 4? (20 marks)" |
+
 ## 3. Rules that keep the critic honest
 
 - **Evidence or it didn't happen.** Every category gets a one-line reason quoting the actual words or naming the visible detail. "Funny" is not a reason.

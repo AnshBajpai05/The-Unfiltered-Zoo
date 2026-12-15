@@ -48,7 +48,7 @@ SHOTS = {
                 "sleepy": "hood pulled up, eyes half shut, yawning", "delighted": "both arms up in joy, drawstrings bouncing",
                 "side_eye": "suspicious sideways glance, hands in pockets", "melting": "slumped, sliding down, arms dangling"},
     "Rocky": {"scheming": "rubbing his paws together, sly grin", "laughing": "doubled over laughing, holding his belly",
-              "smug": "finger guns and a wink", "panicked": "caught holding a stolen snack, eyes wide",
+              "smug": "finger guns and a wink", "panicked": "both paws clutching his cheeks, eyes huge, mouth wide open, sweat drops, empty-handed",
               "shocked": "mask eyes wide, jaw dropped", "delighted": "jumping with joy, arms up",
               "proud": "thumbs up, chest out", "cringe": "grimacing, one eye shut, shoulders up",
               "confused": "head tilted, ears askew, shrugging", "side_eye": "shifty look over his shoulder",
@@ -123,8 +123,8 @@ def cut_out(img):
     return out, fill
 
 
-def generate(client, name, expr):
-    r = client.predict(json.dumps([reference(name)]), prompt(name, SHOTS[name][expr]), ADAPTER, 11, False, 1.0, 4,
+def generate(client, name, expr, shot=None):
+    r = client.predict(json.dumps([reference(name)]), prompt(name, shot or SHOTS[name][expr]), ADAPTER, 11, False, 1.0, 4,
                        api_name="/edit_image")
     data = r.get("image") if isinstance(r, dict) else r
     return Image.open(io.BytesIO(base64.b64decode(str(data).split(",", 1)[1])))
@@ -157,9 +157,20 @@ REVIEW = ROOT / ".cache" / "pose_review"  # drawn but not yet looked at; the ren
 
 def queued():
     """Poses still wanted: not in the library and not waiting for review."""
-    wanted = json.loads((ROOT / "automation" / "pose_queue.json").read_text(encoding="utf8"))["poses"]
-    return [(n, e) for n, e in wanted if not (ROOT / "02_Characters" / n / "poses" / f"{e}_F.png").exists()
-            and not (REVIEW / f"{n}_{e}.png").exists()]
+    return [(n, e) for n, e, _ in wanted_poses() if not pose_file(n, e).exists() and not (REVIEW / f"{n}_{e}.png").exists()]
+
+
+def wanted_poses():
+    """Queue entries: ["Rocky", "smug"], or with custom acting ["Frankie", "panicked_2", "frozen, holding an exam paper"].
+    A number after the expression makes another drawing of the same feeling."""
+    rows = json.loads((ROOT / "automation" / "pose_queue.json").read_text(encoding="utf8"))["poses"]
+    return [(r[0], r[1], r[2] if len(r) > 2 else None) for r in rows]
+
+
+def pose_file(name, expr):
+    base, _, n = expr.rpartition("_")
+    stem = f"{base}_F_{n}" if n.isdigit() else f"{expr}_F"  # panicked_2 -> panicked_F_2.png
+    return ROOT / "02_Characters" / name / "poses" / f"{stem}.png"
 
 
 def draw_queue(client=None):
@@ -167,11 +178,11 @@ def draw_queue(client=None):
     if left and client is None:
         from gradio_client import Client
         client = Client(SPACE, verbose=False)
-    made = 0
+    made, acting = 0, {(n, e): shot for n, e, shot in wanted_poses()}
     REVIEW.mkdir(parents=True, exist_ok=True)
     for name, expr in left:
         try:
-            raw = generate(client, name, expr)
+            raw = generate(client, name, expr, acting.get((name, expr)))
         except Exception as e:  # quota or Space hiccup: the next run carries on from here
             print(f"STOPPED at {name}/{expr}: {type(e).__name__}: {str(e)[:160]}")
             break
@@ -188,7 +199,7 @@ def draw_queue(client=None):
 
 
 def accept(name, expr):
-    target = ROOT / "02_Characters" / name / "poses" / f"{expr}_F.png"
+    target = pose_file(name, expr)
     if target.exists():
         raise SystemExit(f"{target.name} already exists for {name}; not overwriting it.")
     target.parent.mkdir(parents=True, exist_ok=True)

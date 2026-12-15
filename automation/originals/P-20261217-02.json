@@ -1,0 +1,36 @@
+{
+ "id": "P-20261217-02",
+ "kind": "post",
+ "title": "Page 4",
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "topic": "exam",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Awkward",
+  "slides": [
+   {
+    "title": "FRANKIE FINISHED EARLY",
+    "pose": "delighted",
+    "lines": [
+     "He even checked his answers.",
+     "Twice."
+    ]
+   },
+   {
+    "title": "OUTSIDE THE EXAM HALL",
+    "pose": "panicked",
+    "quote": {
+     "from": "CLASSMATE",
+     "text": "What did you put for page 4?"
+    },
+    "lines": [
+     "There was a page 4."
+    ]
+   }
+  ],
+  "caption": "He was relaxed for eleven minutes. Personal best.",
+  "alt": "Two-slide carousel. 1: 'Frankie finished early'. A frog throws his arms up: 'He even checked his answers. Twice.' 2: 'Outside the exam hall'. A classmate asks 'What did you put for page 4?' The frog freezes. 'There was a page 4.'",
+  "send_to": "the friend who discusses answers outside the hall"
+ }
+}

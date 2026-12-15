@@ -1,0 +1,25 @@
+{
+ "id": "P-20261220-01",
+ "kind": "post",
+ "title": "Sunday, 6 PM",
+ "cast": "Pablo",
+ "mood": "Wry",
+ "topic": "work",
+ "spec": {
+  "cast": "Pablo",
+  "mood": "Wry",
+  "slides": [
+   {
+    "title": "SUNDAY, 6:00 PM",
+    "pose": "confused",
+    "lines": [
+     "“If I spend all Sunday dreading Monday,”",
+     "“do I get paid for both?”"
+    ]
+   }
+  ],
+  "caption": "He has sent the invoice.",
+  "alt": "A penguin looks up, puzzled. Title: 'Sunday, 6:00 PM'. 'If I spend all Sunday dreading Monday, do I get paid for both?'",
+  "send_to": "everyone, at about six this evening"
+ }
+}

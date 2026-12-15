@@ -1,0 +1,41 @@
+{
+ "id": "P-20261219-01",
+ "kind": "post",
+ "title": "The night before",
+ "cast": "Rocky",
+ "mood": "Chaos",
+ "topic": "exam",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Chaos",
+  "slides": [
+   {
+    "title": "NIGHT BEFORE THE EXAM",
+    "pose": "proud",
+    "lines": [
+     "9:00 PM",
+     "“I'll start at 9:30.”"
+    ]
+   },
+   {
+    "title": "9:31 PM",
+    "pose": "deadpan",
+    "lines": [
+     "“Missed it.”",
+     "“10:00, then.”"
+    ]
+   },
+   {
+    "title": "2:15 AM",
+    "pose": "delighted",
+    "lines": [
+     "Rocky knows how submarines work.",
+     "The exam is Accounts."
+    ]
+   }
+  ],
+  "caption": "If they ask about submarines, it's over for you.",
+  "alt": "Three-slide carousel, 'Night before the exam'. 9:00 PM, a confident raccoon: 'I'll start at 9:30.' 9:31 PM: 'Missed it. 10:00, then.' 2:15 AM, jumping with joy: 'Rocky knows how submarines work. The exam is Accounts.'",
+  "send_to": "the friend who studies in round numbers"
+ }
+}

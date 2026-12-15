@@ -4,51 +4,53 @@
   "post_1": {
    "slides": [
     {
-     "layout": "side",
-     "art": "pose:scheming_F.png:m",
-     "expr": "scheming"
+     "layout": "bottom",
+     "art": "pose:deadpan_F.png:n",
+     "expr": "deadpan"
     },
     {
      "layout": "bottom",
-     "art": "pose:stress_eating_F.png:n",
-     "expr": "stress_eating"
+     "art": "pose:side_eye_F.png:m",
+     "expr": "side_eye"
+    },
+    {
+     "layout": "bottom",
+     "art": "pose:facepalm_F.png:m",
+     "expr": "facepalm"
     }
    ],
    "problems": []
   },
   "post_2": {
    "slides": [
-    null,
-    null,
-    null
+    {
+     "layout": "bottom",
+     "art": "pose:scheming_F.png:n",
+     "expr": "scheming"
+    },
+    {
+     "layout": "banner",
+     "art": "pose:stress_eating_F.png:m",
+     "expr": "stress_eating"
+    },
+    {
+     "layout": "bottom",
+     "art": "pose:laughing_F.png:m",
+     "expr": "laughing"
+    }
    ],
    "problems": []
   },
   "post_3": {
    "slides": [
     {
-     "layout": "bottom",
+     "layout": "banner",
      "art": "pose:sleepy_F.png:n",
      "expr": "sleepy"
     },
     {
-     "layout": "banner",
-     "art": "pose:deadpan_F.png:m",
-     "expr": "deadpan"
-    },
-    {
-     "layout": "big",
-     "art": "pose:laughing_F.png:n",
-     "expr": "laughing"
-    },
-    {
      "layout": "bottom",
-     "art": "pose:side_eye_F.png:n",
-     "expr": "side_eye"
-    },
-    {
-     "layout": "big",
-     "art": "pose:delighted_F.png:n",
+     "art": "pose:delighted_F.png:m",
      "expr": "delighted"
     }
    ],

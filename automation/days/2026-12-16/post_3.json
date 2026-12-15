@@ -1,54 +1,46 @@
 {
  "cast": "Coco",
- "mood": "Chaos",
+ "mood": "Wry",
  "slides": [
   {
-   "title": "THE 6 AM ALARM GOES OFF",
-   "cast": "Coco",
    "pose": "sleepy",
-   "lines": [
-    "Coco: \"Five more minutes.\"",
-    "It is now Thursday."
-   ]
+   "sheet": {
+    "head": "AUTOMATIC REPLY: COCO",
+    "rows": [
+     [
+      "I'm on leave until 4 January."
+     ],
+     [
+      "If it's urgent, have a snack."
+     ],
+     [
+      "If it's still urgent, have another."
+     ]
+    ]
+   },
+   "lines": []
   },
   {
-   "cast": "Ginger",
-   "pose": "deadpan",
-   "lines": [
-    "Ginger was already awake.",
-    "She was hoping it would forget."
-   ]
-  },
-  {
-   "cast": "Rocky",
-   "pose": "laughing",
-   "lines": [
-    "Rocky set it for everyone.",
-    "As a joke. For the whole week."
-   ],
-   "layout": "big"
-  },
-  {
-   "cast": "Ginger",
-   "pose": "side_eye",
-   "lines": [
-    "Ginger knows."
-   ]
-  },
-  {
-   "cast": "Coco",
+   "title": "4 JANUARY",
    "pose": "delighted",
+   "sheet": {
+    "head": "INBOX",
+    "rows": [
+     [
+      "Unread",
+      "1,412"
+     ]
+    ]
+   },
    "lines": [
-    "Coco is up.",
-    "Someone said breakfast."
-   ],
-   "layout": "big"
+    "“Select all. Delete.”"
+   ]
   }
  ],
- "caption": "Rocky has set another one for tomorrow.",
- "alt": "Five-slide carousel. 1: The 6 AM alarm goes off; a sleepy cartoon bear yawns into a pillow and says 'Five more minutes.' It is now Thursday. 2: A ginger cat stares flatly. She was already awake, hoping it would forget. 3: A raccoon laughs: he set it for everyone, as a joke, for the whole week. 4: The cat gives a slow sideways look. 'Ginger knows.' 5: The bear hugs a burger, beaming. 'Coco is up. Someone said breakfast.'",
- "send_to": "the friend with nine alarms, and the person who has to live with them",
- "id": "P-20261215-02",
- "title": "The 6 AM alarm",
- "lead": "Ensemble"
+ "caption": "The important ones will email twice.",
+ "alt": "Two-slide carousel. 1: An automatic reply from Coco: 'I'm on leave until 4 January. If it's urgent, have a snack. If it's still urgent, have another.' A cartoon bear yawns into a pillow. 2: '4 January'. The inbox shows 1,412 unread. The bear beams with a burger: 'Select all. Delete.'",
+ "send_to": "whoever is counting down to their leave",
+ "id": "P-20261216-03",
+ "title": "Out of office",
+ "lead": "Coco"
 }

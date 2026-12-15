@@ -66,7 +66,10 @@ This writes `automation/days/$DATE/plan.json` and one editable spec per planned 
 - Fix line breaks if a line reads badly. Keep the copy.
 - **Bundles** (an `id` joined with `+`): the planner mixes solo images and 2- to 5-slide clusters on purpose, so the shape keeps changing day to day. Write one caption for the whole carousel. If there is a cover slide, give it a fresh title that ties the slides together (e.g. "five ways to avoid a phone call"). You may reorder the slides so the strongest lands last.
 
+**Topic mix:** at least 2 of the day's 3 posts are about work or exams/college. If the plan doesn't give you that, swap in a work or exam idea from the queue, or write one.
+
 **`NEW` slots** (the bank has run out):
+- Write the punchline first, then the setup. It must pass the joke test in `automation/CRITIC.md` section 2b.
 - Write an original idea in the house style. Give it the next free ID, `R-YYYYMMDD-NN` for a Reel or `P-YYYYMMDD-NN` for a post, using today's date.
 - Rotate the cast so the day's items have different leads where possible. Pick one concrete everyday detail. Use one character motive. End on a reaction, not a speech.
 - Search the bank first (`grep -ri "<keyword>" 06_Content_Bank automation/originals`) so you do not repeat a premise.

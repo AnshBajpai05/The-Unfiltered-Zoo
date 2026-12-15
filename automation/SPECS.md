@@ -20,6 +20,14 @@ Slide types:
 | `macro` | `top`, `bottom`, optional `cast` | Two-line image macro around a large portrait |
 | `chat` | `header`, `chat`: `[["Rocky", "text"], …]` | Fictional group-chat screenshot with avatars |
 
+Card slides also take these, and they work best with a `"pose"`:
+
+| Field | Example | Look |
+| --- | --- | --- |
+| `quote` | `{"from": "MANAGER", "text": "Got two minutes?"}` | Speech bubble for someone off-screen; `lines` becomes the character's answer |
+| `sheet` | `{"head": "FINAL EXAM", "rows": [["Q1. Explain Unit 4.", "40"], ["Q2. Draw Unit 4.", "40"]]}` | Exam paper, offer letter, auto-reply or inbox. The second value in a row is optional and prints in red on the right. Leave `lines` empty when the sheet is the joke |
+| `layout` | `"bottom"`, `"banner"`, `"big"`, `"side"`, `"peek"` | Fixes the layout when the automatic one reads badly |
+
 `pair` needs `"pair": ["Leo", "Frankie"]` on the spec or the slide. Carousels get "2 / 5" counters automatically.
 
 ## New daily Reels

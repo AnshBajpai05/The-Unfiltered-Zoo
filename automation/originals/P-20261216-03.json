@@ -1,0 +1,51 @@
+{
+ "id": "P-20261216-03",
+ "kind": "post",
+ "title": "Out of office",
+ "cast": "Coco",
+ "mood": "Wry",
+ "topic": "work",
+ "spec": {
+  "cast": "Coco",
+  "mood": "Wry",
+  "slides": [
+   {
+    "pose": "sleepy",
+    "sheet": {
+     "head": "AUTOMATIC REPLY: COCO",
+     "rows": [
+      [
+       "I'm on leave until 4 January."
+      ],
+      [
+       "If it's urgent, have a snack."
+      ],
+      [
+       "If it's still urgent, have another."
+      ]
+     ]
+    },
+    "lines": []
+   },
+   {
+    "title": "4 JANUARY",
+    "pose": "delighted",
+    "sheet": {
+     "head": "INBOX",
+     "rows": [
+      [
+       "Unread",
+       "1,412"
+      ]
+     ]
+    },
+    "lines": [
+     "“Select all. Delete.”"
+    ]
+   }
+  ],
+  "caption": "The important ones will email twice.",
+  "alt": "Two-slide carousel. 1: An automatic reply from Coco: 'I'm on leave until 4 January. If it's urgent, have a snack. If it's still urgent, have another.' A cartoon bear yawns into a pillow. 2: '4 January'. The inbox shows 1,412 unread. The bear beams with a burger: 'Select all. Delete.'",
+  "send_to": "whoever is counting down to their leave"
+ }
+}
