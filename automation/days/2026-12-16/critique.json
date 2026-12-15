@@ -1,0 +1,86 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "round": 2,
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 8,
+   "character": 9,
+   "visual": 8,
+   "hook": 7,
+   "readability": 8,
+   "freshness": 9,
+   "share": 8
+  },
+  "reasons": {
+   "humour": "the missed test raises the stakes, and the frozen mid-biscuit face sells the 'oh no'",
+   "surprise": "two beats now: it was Section B's timetable, then 'Rocky's section had a test that Friday'",
+   "relatability": "every student has trusted a timetable screenshot from the wrong group",
+   "character": "Rocky keeping a loophole to himself and being confidently wrong is his bible ('Never learns his lesson')",
+   "visual": "slide 1 paws-together scheming grin, slide 2 wide eyes mid-bite: each picture carries the beat",
+   "hook": "'No class on Fridays. He told no one.' opens a small loop but the cover is calm text plus a standing raccoon",
+   "readability": "lines now break evenly ('He told / no one.'); slide 1 leaves an empty patch under the text",
+   "freshness": "both Rocky poses are new today; side and bottom layouts differ from his last post (peek)",
+   "share": "the friend who has never once read the timetable properly"
+  },
+  "weakest": "hook",
+  "fix": "a louder cover next time, e.g. the timetable itself drawn as scene art; not needed to pass"
+ },
+ "post_2": {
+  "mode": "comedy",
+  "round": 2,
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 9,
+   "visual": 6,
+   "hook": 8,
+   "readability": 8,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "Ginger's pre-emptive 'I'll be ill' and Pablo's 'that's worse' both get a laugh",
+   "surprise": "two callbacks pay off: 'that's worse' becomes 'that's better', 'I'll be ill' becomes 'I've recovered'",
+   "relatability": "the hike plan that only works once food is mentioned is every group chat",
+   "character": "Frankie's four worried questions then 'I'm in', Leo 'I'll lead', Pablo's circle question, Coco's snack stop: all bible voice",
+   "visual": "capped: chat avatars only, no pose or scene art",
+   "hook": "slide 1's stack of four Frankie bubbles under 'who wants to go on a hike saturday' reads at a glance",
+   "readability": "large bubbles; slide 3 now fills the page, slide 2 leaves about 170 px at the bottom",
+   "freshness": "a six-member group-chat post ran on 14 Dec, so the format repeats within 7 days",
+   "share": "whoever organises every plan in your group"
+  },
+  "weakest": "visual",
+  "fix": "capped by the chat format; next chat post should wait a week, since 14 Dec was also a group chat"
+ },
+ "post_3": {
+  "mode": "comedy",
+  "round": 1,
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 9,
+   "visual": 8,
+   "hook": 8,
+   "readability": 8,
+   "freshness": 9,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Five more minutes. It is now Thursday.' and 'She was hoping it would forget.' both land without the caption",
+   "surprise": "'Ginger knows.' turns a prank into a threat; only the breakfast ending is expected",
+   "relatability": "snoozing, and the flatmate who sets alarms for everyone",
+   "character": "Coco eat-nap-repeat, Ginger's flat dislike, Rocky's prank for the whole week: each sounds like its bible",
+   "visual": "five new drawings, one per line: yawn into a pillow, flat stare, laughing on his back, chin-on-paw side-eye, burger hug",
+   "hook": "title 'THE 6 AM ALARM GOES OFF' with a yawning bear stops a thumb at 6 am-ish hours",
+   "readability": "even line breaks, art and text alternate top and bottom; slide 4 has a gap above Ginger's ears",
+   "freshness": "Coco's first poses; Rocky moved off peek (his last layout on 15 Dec); new premise",
+   "share": "the friend with nine alarms, and the person who has to live with them"
+  },
+  "weakest": "readability",
+  "fix": "none needed to pass; slide 4 could drop the gap with a smaller title-free text box"
+ }
+}

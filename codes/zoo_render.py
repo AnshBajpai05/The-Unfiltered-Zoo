@@ -142,11 +142,27 @@ def wrap(text, face, size, max_w):
     return lines
 
 
+def balanced(text, face, size, max_w):
+    """wrap(), then even out each paragraph's lines: the narrowest width that keeps the same line count.
+    Stops a lone last word ("He told no / one.") without changing how many lines a block takes."""
+    out = []
+    for para in str(text).split('\n'):
+        lines = wrap(para, face, size, max_w)
+        if len(lines) > 1:
+            lo, hi = max(width(w, face, size) for w in para.split(' ')), max_w
+            while hi - lo > 4:
+                mid = (lo + hi) / 2
+                lo, hi = (lo, mid) if len(wrap(para, face, size, mid)) <= len(lines) else (mid, hi)
+            lines = wrap(para, face, size, hi)
+        out += lines
+    return out
+
+
 def fit(blocks, face, max_w, max_h, start, low, spacing=1.18, gap=0.55):
     """Find the largest size where every block (a paragraph) wraps inside max_w x max_h."""
     size = start
     while True:
-        wrapped = [wrap(b, face, size, max_w) for b in blocks]
+        wrapped = [balanced(b, face, size, max_w) for b in blocks]
         n = sum(len(w) for w in wrapped)
         h = visual(face, size, n, spacing, max(0, len(blocks) - 1) * gap)
         if (h <= max_h and all(width(l, face, size) <= max_w for w in wrapped for l in w)) or size <= low:
@@ -356,6 +372,9 @@ def place_art(img, cast, choice, layout, title=False, short=False, few=False):
         return text, 'l'
     if layout == 'peek':
         art = art_for(cast, choice, 'L')
+        if pose and art.width > art.height * 1.1:  # a wide drawing in the corner leaves a hole: let it fill
+            cutout(img, art, (330, 700, 1120, 1350))  # the lower right and give the words the full width above it
+            return (SAFE + 10, top + 20, W - SAFE - 10, 690), 'l'
         if pose:
             cutout(img, art, (500, 640, 1120, 1350))
         else:
@@ -416,6 +435,8 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
         words = ' '.join(lines + [spec.get('caption', '')])
         ch = post_art.choose(cast, words, slide.get('mood', spec.get('mood')), key, hist, previous_layout=prev,
                              explicit=slide.get('pose'), scene=slide.get('scene_art'))
+        if slide.get('layout'):  # the post spec can fix a slide's layout (side, peek, banner, big, bottom)
+            ch['layout'] = hist[cast][-1]['layout'] = slide['layout']
         y = 170
         if slide.get('title'):
             bottom, fits = banner(d, clean(slide['title']), 'head', W - 2 * SAFE - 20, 170, 64, 38, W / 2, y, pad=24)

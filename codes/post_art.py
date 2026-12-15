@@ -21,6 +21,7 @@ REMEMBER = 8  # looks per character that must not repeat
 EXPRESSIONS = [
     "smug", "shocked", "panicked", "deadpan", "side_eye", "laughing", "crying", "cringe", "scheming",
     "sleepy", "proud", "confused", "delighted", "wistful", "facepalm", "furious", "melting", "soft_smile",
+    "stress_eating",
 ]
 MOOD = {
     "Chaos": ["panicked", "scheming", "laughing"], "Mischief": ["scheming", "smug", "laughing"],
@@ -47,7 +48,7 @@ CUES = [  # words in the line or caption that call for a specific face
 ]
 NEAR = {  # close-enough faces when the exact one hasn't been drawn yet
     "smug": ["proud", "scheming", "side_eye"], "proud": ["smug", "delighted"], "scheming": ["smug", "side_eye"],
-    "shocked": ["panicked", "confused"], "panicked": ["shocked", "cringe"], "cringe": ["panicked", "confused"],
+    "shocked": ["panicked", "confused"], "panicked": ["shocked", "cringe", "stress_eating"], "stress_eating": ["panicked", "cringe"], "cringe": ["panicked", "confused"],
     "deadpan": ["side_eye", "smug"], "side_eye": ["deadpan", "scheming"], "delighted": ["laughing", "proud"],
     "laughing": ["delighted"], "sleepy": ["melting", "soft_smile"], "melting": ["sleepy", "facepalm"],
     "wistful": ["soft_smile", "crying"], "soft_smile": ["wistful", "delighted"], "crying": ["wistful", "cringe"],

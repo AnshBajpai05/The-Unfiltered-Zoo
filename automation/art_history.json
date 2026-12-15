@@ -19,7 +19,20 @@
    "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#2"
   }
  ],
- "Coco": [],
+ "Coco": [
+  {
+   "art": "pose:sleepy_F.png:n",
+   "layout": "banner",
+   "expr": "sleepy",
+   "key": "2026-12-16_post_3_P-20261215-02#1"
+  },
+  {
+   "art": "pose:delighted_F.png:n",
+   "layout": "big",
+   "expr": "delighted",
+   "key": "2026-12-16_post_3_P-20261215-02#5"
+  }
+ ],
  "Frankie": [
   {
    "art": "pose:confused_F.png:n",
@@ -82,6 +95,24 @@
    "layout": "peek",
    "expr": "panicked",
    "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#3"
+  },
+  {
+   "art": "pose:scheming_F.png:m",
+   "layout": "side",
+   "expr": "scheming",
+   "key": "2026-12-16_post_1_P-20261215-01#1"
+  },
+  {
+   "art": "pose:stress_eating_F.png:n",
+   "layout": "bottom",
+   "expr": "stress_eating",
+   "key": "2026-12-16_post_1_P-20261215-01#2"
+  },
+  {
+   "art": "pose:laughing_F.png:n",
+   "layout": "big",
+   "expr": "laughing",
+   "key": "2026-12-16_post_3_P-20261215-02#3"
   }
  ],
  "Ginger": [
@@ -90,6 +121,18 @@
    "layout": "peek",
    "expr": "melting",
    "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#5"
+  },
+  {
+   "art": "pose:deadpan_F.png:m",
+   "layout": "banner",
+   "expr": "deadpan",
+   "key": "2026-12-16_post_3_P-20261215-02#2"
+  },
+  {
+   "art": "pose:side_eye_F.png:n",
+   "layout": "bottom",
+   "expr": "side_eye",
+   "key": "2026-12-16_post_3_P-20261215-02#4"
   }
  ],
  "Pablo": [
