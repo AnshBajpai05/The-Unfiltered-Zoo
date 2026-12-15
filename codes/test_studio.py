@@ -171,3 +171,21 @@ class ReactionTests(TestCase):
     def test_overwide_word_fails_layout(self):
         with patch.object(zoo_render, "width", return_value=1200):
             self.assertFalse(zoo_render.fit(["wide"], "bold", 880, 180, 40, 40)[-1])
+
+
+class PictureArtTests(TestCase):
+    def test_used_up_poses_fall_back_to_poster(self):
+        import post_art
+        poses = post_art.library("Rocky")
+        self.assertTrue(poses)
+        history = {"Rocky": [{"art": f"pose:{Path(p['path']).name}:n", "layout": "side", "expr": p["expr"], "key": "old"}
+                             for p in poses]}
+        pick = post_art.choose("Rocky", "trust me, it's a plan", "Mischief", "new", history)
+        self.assertEqual(pick["kind"], "poster")
+
+    def test_balanced_lines_keep_the_count_and_avoid_a_lone_word(self):
+        with patch.object(zoo_render, "width", side_effect=lambda s, face, size: 10 * len(s)):
+            greedy = zoo_render.wrap("He told no one", "hand", 88, 100)
+            even = zoo_render.balanced("He told no one", "hand", 88, 100)
+        self.assertEqual(greedy, ["He told no", "one"])
+        self.assertEqual(even, ["He told", "no one"])

@@ -141,14 +141,24 @@ def choose(cast, text, mood, key, history, previous_layout=None, explicit=None, 
                 for flip in ((False, True) if p["facing"] == "F" else (False,)):
                     options.append((rank, {"kind": "pose", "expr": expr, "path": p["path"], "facing": p["facing"],
                                            "flip": flip, "art": f"pose:{Path(p['path']).name}:{'m' if flip else 'n'}"}))
-    if not options:  # no pose drawn yet: vary the poster
-        for c in CROPS:
-            for flip in (False, True):
-                if flip and (cast, c) in NO_FLIP:
-                    continue
-                options.append((5, {"kind": "poster", "expr": wanted[0], "crop": c, "flip": flip,
-                                    "art": f"poster:{c}:{'m' if flip else 'n'}"}))
+    posters = []
+    for c in CROPS:
+        for flip in (False, True):
+            if flip and (cast, c) in NO_FLIP:
+                continue
+            posters.append((5, {"kind": "poster", "expr": wanted[0], "crop": c, "flip": flip,
+                                "art": f"poster:{c}:{'m' if flip else 'n'}"}))
     layouts = layouts_for(len(text or ""))
+    best = _best(options or posters, layouts, seen, seen_layouts, recent, previous_layout, key)
+    if best is None:  # every drawing that fits was used recently: the poster, which the critic caps
+        best = _best(posters, layouts, seen, seen_layouts, recent, previous_layout, key)
+    recent.append({"art": best["art"], "layout": best["layout"], "expr": best["expr"], "key": key})
+    history[cast] = recent[-24:]
+    return best
+
+
+def _best(options, layouts, seen, seen_layouts, recent, previous_layout, key):
+    """The lowest-scoring (option, layout) pair, never a drawing used in the recent looks; None if all were."""
     best, best_score = None, None
     for rank, opt in options:
         for layout in layouts:
@@ -166,6 +176,4 @@ def choose(cast, text, mood, key, history, previous_layout=None, explicit=None, 
             score += _seed(key, opt["art"], layout) % 7  # deterministic tie-break, keeps shuffling
             if best_score is None or score < best_score:
                 best, best_score = dict(opt, layout=layout), score
-    recent.append({"art": best["art"], "layout": best["layout"], "expr": best["expr"], "key": key})
-    history[cast] = recent[-24:]
     return best
