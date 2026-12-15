@@ -11,8 +11,18 @@
 
 Use a natural question when it adds value; no forced tagging or engagement bait. Add descriptive alt text for important visual information.
 ## Hashtags
-Use a small relevant set as a test, not a growth guarantee. Examples: #TheUnfilteredZoo #RelatableHumour #AnimalComics #CartoonComedy #CharacterComedy. Rotate specific tags such as #OverthinkingHumour or #CatComics when relevant. Avoid unrelated trending tags.
+Use exactly five: the brand tag plus four that match the post's topic and that people really search. The creator asked for about ten (15 Dec 2026), but Instagram has reportedly allowed only five per post since December 2025, so a longer list risks the post being refused. `codes/daily.py` picks the set from the words (`TOPIC_TAGS`); put `"hashtags"` in a post spec to choose your own. `daily.py check` stops anything above five.
+
+| Topic | Tags |
+| --- | --- |
+| Work | #TheUnfilteredZoo #CorporateMemes #OfficeHumor #WorkMemes #CorporateLife |
+| Exams and college | #TheUnfilteredZoo #ExamMemes #StudentLife #CollegeMemes #StudentMemes |
+| Job hunting | #TheUnfilteredZoo #JobSearch #JobHunt #CorporateMemes #WorkMemes |
+| Tech | #TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes |
+| Everything else | #TheUnfilteredZoo #RelatableMemes #FunnyMemes #RelatableHumor #AnimalComics |
+
+Avoid unrelated trending tags.
 ## Example
 “Coco has reviewed the agenda. Lunch remains the priority. 🐻
 
-#TheUnfilteredZoo #RelatableHumour #AnimalComics”
+#TheUnfilteredZoo #CorporateMemes #OfficeHumor #WorkMemes #CorporateLife”

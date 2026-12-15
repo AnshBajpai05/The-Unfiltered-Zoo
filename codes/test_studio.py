@@ -203,3 +203,12 @@ class PictureArtTests(TestCase):
         import pose_maker
         self.assertEqual(pose_maker.pose_file("Frankie", "panicked_2").name, "panicked_F_2.png")
         self.assertEqual(pose_maker.pose_file("Rocky", "side_eye").name, "side_eye_F.png")
+
+    def test_hashtags_match_the_topic_and_stay_within_the_limit(self):
+        work = {"slides": [{"quote": {"from": "MANAGER", "text": "Got two minutes?"}}]}
+        exam = {"slides": [{"sheet": {"head": "FINAL EXAM", "rows": []}}]}
+        self.assertIn("#OfficeHumor", daily.hashtags_for(work))
+        self.assertIn("#ExamMemes", daily.hashtags_for(exam))
+        self.assertIn("#RelatableMemes", daily.hashtags_for({"slides": [{"lines": ["The samosa was mine."]}]}))
+        for tags in [daily.HASHTAGS] + [t for _, _, t in daily.TOPIC_TAGS]:
+            self.assertEqual(len(tags.split()), daily.MAX_HASHTAGS)

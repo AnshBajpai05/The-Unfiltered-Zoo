@@ -26,7 +26,27 @@ CAST = ['Leo', 'Frankie', 'Rocky', 'Ginger', 'Pablo', 'Coco']
 SPECIES = {'Leo': 'a cartoon lion with a brown mane and crossed arms', 'Frankie': 'a cartoon green frog in an olive hoodie',
            'Rocky': 'a cartoon grey raccoon with a dark mask', 'Ginger': 'an orange tabby cartoon cat with a sideways glance',
            'Pablo': 'a cartoon penguin in a red scarf', 'Coco': 'a relaxed cartoon brown bear'}
-HASHTAGS = '#TheUnfilteredZoo #RelatableHumour #AnimalComics'
+HASHTAGS = '#TheUnfilteredZoo #RelatableMemes #FunnyMemes #RelatableHumor #AnimalComics'
+MAX_HASHTAGS = 5  # Instagram's reported limit per post since Dec 2025, caption and first comment together
+TOPIC_TAGS = [  # first match wins; every set is the brand tag plus four people actually search
+    ('exam', r'\b(exams?|viva|syllabus|professor|attendance|semester|hostel|marks|roll number|class|college|school|teacher|study)\b',
+     '#TheUnfilteredZoo #ExamMemes #StudentLife #CollegeMemes #StudentMemes'),
+    ('jobs', r'\b(cv|resume|recruiter|interview|candidates?|job (application|portal)s?)\b',
+     '#TheUnfilteredZoo #JobSearch #JobHunt #CorporateMemes #WorkMemes'),
+    ('tech', r'\b(git|code|developer|dev|deploy|production|bug|qa|checkout)\b',
+     '#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes'),
+    ('work', r'\b(manager|meeting|hr|client|salary|raise|office|stand-up|team|boss|promoted|leave|unread|self-review|work|monday|shift)\b',
+     '#TheUnfilteredZoo #CorporateMemes #OfficeHumor #WorkMemes #CorporateLife'),
+]
+
+
+def hashtags_for(spec, reel=False):
+    """A post's own hashtags, or the set that matches its words."""
+    if spec.get('hashtags'):
+        return spec['hashtags']
+    words = json.dumps([spec.get(k) for k in ('title', 'slides', 'beats', 'hook', 'caption')], ensure_ascii=False).lower()
+    tags = next((t for _, pattern, t in TOPIC_TAGS if re.search(pattern, words)), HASHTAGS)
+    return tags.replace('#AnimalComics', '#CartoonComedy') if reel else tags
 REELS_FIRST = ['R-20261213-02', 'Z122', 'R-20261213-04', 'R-20261213-01', 'R-20261213-03']
 POSTS_FIRST = ['P-20261213-11', 'Z076', 'P-20261213-02', 'Z134', 'P-20261213-09', 'Z083', 'Z127',
                'P-20261213-10', 'Z021', 'P-20261213-12']
@@ -379,6 +399,8 @@ def check(date):
             bad.append(f'{f.name}: caption is empty')
         if f.name.startswith('post') and not str(s.get('alt', '')).strip():
             bad.append(f'{f.name}: alt text is empty')
+        if hashtags_for(s).count('#') + str(s.get('caption', '')).count('#') > MAX_HASHTAGS:
+            bad.append(f'{f.name}: more than {MAX_HASHTAGS} hashtags; Instagram may refuse the post')
         if f.name.startswith('reel'):
             import zoo_render
             from studio.delivery import creative
@@ -426,7 +448,7 @@ def render(date):
             files, p = zr.render_post(s, out, stem, history)
             choices[f.stem] = {'slides': [sl.get('_art') for sl in s.get('slides', [])], 'problems': p}
         problems += [f'{f.name}: {x}' for x in p]
-        tags = s.get('hashtags') or (HASHTAGS + (' #CartoonComedy' if f.name.startswith('reel') else ''))
+        tags = hashtags_for(s, f.name.startswith('reel'))
         notes += [f'== {f.stem.upper().replace("_", " ")} · {s.get("id")} · {s.get("title", "")}',
                   'Files: ' + ', '.join(x.name for x in files if not x.name.endswith('_qc.png')),
                   '', 'Caption:', f'{s.get("caption", "").strip()}', '', tags, '']
@@ -570,7 +592,7 @@ def deliver(date):
         media = [stem + '.mp4'] if is_reel else [stem + f'_{j:02}.jpg' for j in range(1, len(s['slides']) + 1)]
         item = {'slot': slot, 'id': s.get('id', 'NEW'), 'title': s.get('title', ''), 'type': 'reel' if is_reel else 'post',
                 'at': times[i % len(times)], 'caption': s.get('caption', ''), 'alt': s.get('alt', ''),
-                'hashtags': s.get('hashtags') or cfg.get('hashtags_reel' if is_reel else 'hashtags_post', HASHTAGS),
+                'hashtags': hashtags_for(s, is_reel),
                 'media': [f'{base}/{m}' for m in media] if base else []}
         if is_reel and base and (out / f'{stem}_cover.jpg').exists():
             item['cover'] = f'{base}/{stem}_cover.jpg'

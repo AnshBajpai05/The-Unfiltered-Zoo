@@ -2,7 +2,5 @@
  "_note": "Auto-posting settings. Times are India time and must match the publisher's cron (CRON_TZ=Asia/Kolkata 15 12,17,21 * * *). See automation/INSTAGRAM_SETUP.md.",
  "api_version": "v27.0",
  "slot_times": ["12:15", "17:15", "21:15"],
- "is_ai_generated": true,
- "hashtags_reel": "#TheUnfilteredZoo #RelatableHumour #AnimalComics #CartoonComedy",
- "hashtags_post": "#TheUnfilteredZoo #RelatableHumour #AnimalComics"
+ "is_ai_generated": true
 }
