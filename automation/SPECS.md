@@ -23,6 +23,8 @@ Slide types:
 | `duo` with a room | add `scene_set`: `shared_bed` (night; `left` awake, `right` asleep), `bed_laptop` (night; `left` in bed, a worn-out laptop replies, so `right` has only `text`), `wake_up` (dawn; `left` in bed, `right` standing), `bedside` (dawn; `left` standing, `right` in bed), `flirt` (a rose and a Wi-Fi sign), `sniffle` (a rose and tissues), `dead_laptop` (smoke) or `left_on_read` (a phone with blue ticks); `clock`: `"3:07"`; `say`: `[side, words, top, tail_x, tail_y]` bubbles in reading order | Props come from `codes/scene_props.py`. See `P-20261217-10` to `-17` |
 | `notice` | `cast`, `pose`, `lines` (the last one gets a brush stroke), and `"format": "notice"` on the spec | A message to a friend: one character, one prop, plain lines. See `automation/CRITIC.md` section 2d |
 | `notice` as a question | the same, with `"format": "question"` on the spec and `"roomy": true` on the slide for a bigger character | One question that brings a person to mind. See `automation/CRITIC.md` section 2e |
+| share look (notices and questions) | `send` (words in the chat bar), `logo`, `tone`, and if needed `align: "l"`, `span: [x0, x1]` for the character, `show` below 1 to tuck legs behind the bar | Draws the send bar, moves the logo and tints the paper. See `P-20261217-22` to `-24` and `automation/CRITIC.md` section 2g |
+| `logo` on any other type | `top_left`, `top_right`, `bottom`, `bottom_left`, `bottom_right` | Moves the official mark |
 
 Card slides also take these, and they work best with a `"pose"`:
 

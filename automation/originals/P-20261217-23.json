@@ -18,7 +18,10 @@
      "Who always checks",
      "that you've eaten?"
     ],
-    "roomy": true
+    "roomy": true,
+    "send": "Send it to them. Then go eat something.",
+    "logo": "top_left",
+    "tone": "blush"
    }
   ],
   "caption": "That question is how some people say I love you.",

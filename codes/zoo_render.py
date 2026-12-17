@@ -249,6 +249,19 @@ def put_logo(img, cx, top, w, pill=False):
     return top + h
 
 
+def move_logo(img, spot, pill=False, w=290):
+    """The official mark in one of the corners or the middle, unchanged, so a day's posts don't all open the same way.
+    Drawn last, so nothing hides it. Returns False when the spot isn't empty."""
+    half, h = w / 2, logo().height * w / logo().width
+    x = {'left': SAFE + half, 'right': W - SAFE - half}.get(spot.rpartition('_')[2], W / 2)
+    top = H - 40 - int(h) if spot.startswith('bottom') else 40
+    under = img.crop((int(x - half - 14), int(top - 10), int(x + half + 14), int(top + h + 10))).convert('L').filter(ImageFilter.GaussianBlur(3))
+    low, high = under.getextrema()
+    put_logo(img, x, top, w, pill=pill)
+    return high - low <= 40
+
+
+
 def rounded_mask(size, radius):
     m = Image.new('L', size, 0)
     ImageDraw.Draw(m).rounded_rectangle((0, 0, size[0] - 1, size[1] - 1), radius=radius, fill=255)
@@ -464,7 +477,8 @@ def hash_side(choice):
 def post_slide(spec, slide, index, total, history=None, key='', prev=None):
     img = paper(W, H).copy()
     d = ImageDraw.Draw(img)
-    put_logo(img, W / 2, 40, 360)
+    if not slide.get('logo'):
+        put_logo(img, W / 2, 40, 360)
     kind = slide.get('type', 'card')
     cast = slide.get('cast', spec.get('cast'))
     pair = slide.get('pair', spec.get('pair'))
@@ -540,6 +554,8 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
         elif portrait == 'pair' and pair:
             card(img, crop(pair[0], 'close'), (170, 880, 520, 1230), circle=True)
             card(img, crop(pair[1], 'close'), (560, 880, 910, 1230), circle=True)
+    if slide.get('logo') and kind != 'notice':
+        slide['_logo_clear'] = move_logo(img, slide['logo'], pill=slide.get('scene_set') in ('shared_bed', 'wake_up', 'bed_laptop', 'bedside'))
     if total > 1:
         label = f'{index} / {total}'
         lw = width(label, 'bold', 34)
@@ -730,7 +746,8 @@ def duo(img, d, slide, history=None, key=''):
     if slide.get('scene_set'):
         stage(img, slide, cast)
         if slide['scene_set'] in ('shared_bed', 'wake_up', 'bed_laptop', 'bedside'):
-            put_logo(img, W / 2, 40, 330, pill=True)
+            if not slide.get('logo'):
+                put_logo(img, W / 2, 40, 330, pill=True)
     else:
         boxes = {'left': (24, 610, 552, 1312), 'right': (520, 720, 1050, 1312)}
         for side in ('left', 'right'):
@@ -751,8 +768,75 @@ def duo(img, d, slide, history=None, key=''):
     if history is not None:  # so later days know these drawings were used
         for u in used:
             history.setdefault(u['cast'], []).append({'art': u['art'], 'layout': 'duo', 'expr': u['expr'], 'key': key})
-    slide['_art'] = {'layout': 'duo', 'art': used[0]['art'], 'expr': used[0]['expr'], 'duo': used}
+    slide['_art'] = {'layout': 'duo', 'art': used[0]['art'], 'expr': used[0]['expr'], 'duo': used, 'logo': slide.get('logo', 'top')}
     return ok
+
+
+TONES = {'cream': CREAM, 'sage': (226, 229, 198), 'blush': (248, 219, 198), 'honey': (249, 220, 168)}  # soft cuts of the brand palette
+LOGO_SPOTS = ('top', 'top_left', 'top_right', 'bar_left', 'bar_right')
+
+
+def send_bar(img, words, logo=None):
+    """The foot of a share post: a chat bar with a send button, so the picture itself suggests the next tap.
+    logo 'bar_left' or 'bar_right' puts the official mark beside it."""
+    import scene_props as sp
+    import skia
+    top, x0, x1 = 1190, SAFE - 4, W - SAFE + 4
+    p = sp.Pen(W, H)
+    p.rrect(-20, top, W + 20, H + 40, 0, fill=PAPER, width=8)
+    if logo == 'bar_left':
+        x0 += 282
+    elif logo == 'bar_right':
+        x1 -= 282
+    p.rrect(x0, top + 32, x1, top + 130, 49, fill=(255, 255, 250), width=7)
+    cx, cy, r = x1 - 49, top + 81, 41
+    p.circle(cx, cy, r, fill=OLIVE, width=7)
+    plane = skia.Path()
+    for i, (a, b) in enumerate(((-19, -18), (25, 0), (-19, 18), (-11, 0))):
+        (plane.lineTo if i else plane.moveTo)(cx + a, cy + b)
+    plane.close()
+    p.shape(plane, fill=PAPER, line=PAPER, width=5)
+    q = skia.Path()
+    q.moveTo(cx - 11, cy)
+    q.lineTo(cx + 8, cy)
+    p.shape(q, line=OLIVE, width=5)
+    f = p.image()
+    img.paste(f, (0, 0), f)
+    d, size = ImageDraw.Draw(img), 46
+    room = x1 - x0 - 150
+    while width(words, 'bold', size) > room and size > 30:
+        size -= 1
+    draw_line(d, x0 + 42, top + 81 - cap('bold') * size / 2, words, 'bold', size, INK)
+    if logo in ('bar_left', 'bar_right'):
+        put_logo(img, SAFE + 122 if logo == 'bar_left' else W - SAFE - 122, top + 34, 256)
+    return width(words, 'bold', size) <= room
+
+
+def share_card(img, d, slide, cast, pose):
+    """A notice or question with a send bar. `logo` picks one of LOGO_SPOTS and `tone` the paper, so posts don't look alike."""
+    logo, left = slide.get('logo', 'top'), slide.get('align') == 'l'
+    img.paste(paper(W, H, TONES[slide.get('tone', 'cream')]), (0, 0))
+    y = 84
+    if logo in ('top', 'top_left', 'top_right'):
+        x = {'top': W / 2, 'top_left': SAFE + 145, 'top_right': W - SAFE - 145}[logo]
+        y = put_logo(img, x, 40, 300) + 34
+    *lead, last = [clean(x) for x in slide['lines']]
+    size, wrapped, h, ok = fit(lead + [last], 'hand', W - 2 * SAFE - 50, 400, 98, 54, gap=.3)
+    for i, lines in enumerate(wrapped):
+        for line in lines:
+            w = width(line, 'hand', size)
+            x = SAFE + 22 + w / 2 if left else W / 2
+            if i == len(wrapped) - 1:
+                brush(d, (x - w / 2 - 20, y - size * .2, x + w / 2 + 20, y + size * .93), HONEY if slide.get('tone') == 'honey' else HONEY_LIGHT)
+            draw_line(d, x, y, line, 'hand', size, INK, 'm')
+            y += size * 1.18
+        y += size * 1.18 * .3
+    art = Image.open(pose['path']).convert('RGBA')
+    x0, x1 = slide.get('span', (110, 970))
+    y0, y1 = max(y + 8, 430), slide.get('foot', 1196)
+    scale = min((x1 - x0) / art.width, (y1 - y0) / (art.height * slide.get('show', 1)))  # show < 1 tucks the legs behind the bar
+    put_art(img, art, (x0 + x1 - art.width * scale) / 2, y1 - art.height * scale * slide.get('show', 1), art.width * scale)
+    return ok & send_bar(img, clean(slide['send']), logo)
 
 
 def notice(img, d, slide, cast, history=None, key=''):
@@ -762,20 +846,23 @@ def notice(img, d, slide, cast, history=None, key=''):
     pose = poses.get(slide['pose']) or next((p for stem, p in poses.items() if stem.startswith(slide['pose'] + '_')), None)
     if not pose:
         raise ValueError(f"{cast} has no {slide['pose']} pose yet")
-    *lead, last = [clean(x) for x in slide['lines']]
-    size, wrapped, h, ok = fit(lead + [last], 'hand', W - 2 * SAFE - 50, 440, 86, 52, gap=.35)
-    y = 182
-    for i, lines in enumerate(wrapped):
-        for line in lines:
-            if i == len(wrapped) - 1:  # the turn gets a brush stroke behind it
-                w = width(line, 'hand', size)
-                brush(d, (W / 2 - w / 2 - 20, y - size * .2, W / 2 + w / 2 + 20, y + size * .93), HONEY_LIGHT)
-            draw_line(d, W / 2, y, line, 'hand', size, INK, 'm')
-            y += size * 1.18
-        y += size * 1.18 * .35
-    box = (110, int(max(y + 30, 470)), 970, 1318) if slide.get('roomy') else (170, int(max(y + 16, 600)), 910, 1318)
-    cutout(img, Image.open(pose['path']).convert('RGBA'), box)
-    art = {'art': f"pose:{Path(pose['path']).name}:n", 'layout': 'notice', 'expr': slide['pose']}
+    if slide.get('send'):
+        ok = share_card(img, d, slide, cast, pose)
+    else:
+        *lead, last = [clean(x) for x in slide['lines']]
+        size, wrapped, h, ok = fit(lead + [last], 'hand', W - 2 * SAFE - 50, 440, 86, 52, gap=.35)
+        y = 182
+        for i, lines in enumerate(wrapped):
+            for line in lines:
+                if i == len(wrapped) - 1:  # the turn gets a brush stroke behind it
+                    w = width(line, 'hand', size)
+                    brush(d, (W / 2 - w / 2 - 20, y - size * .2, W / 2 + w / 2 + 20, y + size * .93), HONEY_LIGHT)
+                draw_line(d, W / 2, y, line, 'hand', size, INK, 'm')
+                y += size * 1.18
+            y += size * 1.18 * .35
+        box = (110, int(max(y + 30, 470)), 970, 1318) if slide.get('roomy') else (170, int(max(y + 16, 600)), 910, 1318)
+        cutout(img, Image.open(pose['path']).convert('RGBA'), box)
+    art = {'art': f"pose:{Path(pose['path']).name}:n", 'layout': 'notice', 'expr': slide['pose'], 'logo': slide.get('logo', 'top')}
     if history is not None:
         history.setdefault(cast, []).append({**art, 'key': key})
     slide['_art'] = art
@@ -826,6 +913,8 @@ def render_post(spec, out_dir, stem, history=None):
         f = out_dir / f'{stem}_{i:02}.jpg'  # Instagram's API accepts JPEG only
         img.save(f, quality=93, optimize=True)
         files.append(f)
+        if not s.pop('_logo_clear', True):
+            problems.append(f"slide {i}: the logo at {s['logo']} covers part of the picture; choose an empty spot")
         if not ok:
             problems.append(f'slide {i}: text did not fit at the minimum size; shorten it')
     return files, problems

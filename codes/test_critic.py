@@ -98,7 +98,7 @@ class CriticTest(unittest.TestCase):
 
     def test_a_question_asks_one_thing_without_begging(self):
         spec = {"id": "Q1", "caption": "c", "alt": "a", "cast": "Coco", "mood": "Kindness", "format": "question",
-                "slides": [{"type": "notice", "cast": "Coco", "pose": "delighted", "lines": ["Who always checks", "that you've eaten?"]}]}
+                "slides": [{"type": "notice", "cast": "Coco", "pose": "delighted", "send": "Send it to them.", "lines": ["Who always checks", "that you've eaten?"]}]}
         blocks = lambda: (self.day / "post_1.json").write_text(json.dumps(spec)) and critic.facts("2030-01-01", self.auto)["post_1"]["blockers"]
         self.assertEqual(blocks(), [])
         spec["caption"] = "Tag them!"
@@ -106,6 +106,15 @@ class CriticTest(unittest.TestCase):
         spec["caption"], spec["slides"][0]["lines"] = "c", ["Who is it?", "Do you know?"]
         self.assertTrue(any("one question" in b for b in blocks()))
         self.assertEqual(critic.name_test({"name": {}})[0][:9], "name test")
+
+    def test_share_posts_need_a_send_bar_and_logos_move(self):
+        spec = {"id": "Q1", "caption": "c", "alt": "a", "cast": "Coco", "mood": "Kindness", "format": "question",
+                "slides": [{"type": "notice", "cast": "Coco", "pose": "delighted", "lines": ["Who always checks on you?"]}]}
+        for n in (1, 2):
+            (self.day / f"post_{n}.json").write_text(json.dumps(spec))
+        facts = critic.facts("2030-01-01", self.auto)
+        self.assertTrue(any("send bar" in b for b in facts["post_1"]["blockers"]))
+        self.assertTrue(any("logo is in the same place" in b for b in facts["post_2"]["blockers"]))
 
 
 if __name__ == "__main__":

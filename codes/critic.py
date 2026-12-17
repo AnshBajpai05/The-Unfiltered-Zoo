@@ -17,6 +17,8 @@ PASS = 8.0
 PASS_COMEDY = 8.5  # raised 17 Dec 2026: "jokes should be enough to bring a smile"
 MAX_WORDS, MAX_PUNCH = 14, 6  # longer than this and the laugh arrives late
 NOTICE_WORDS, NOTICE_PUNCH = 20, 8  # a note to a friend may take a little longer
+NEW_LOOK = "2026-12-19"  # send bars and moving logos start here
+BOOKED = {"P-20261217-19", "P-20261217-20", "P-20261217-21"}  # already on Instagram's schedule in the older look
 MIN_REJECTED = 8  # the first idea is the one everybody has
 FEELING = {"Tender", "Bittersweet", "Nostalgia", "Vulnerable", "Kindness", "Comfort", "Hope", "Soft pride"}
 WEIGHTS = {
@@ -191,13 +193,22 @@ def facts(date, auto=AUTO):
                 block.append("a question must be about the reader: use 'you'")
             if len(plain(ask)) > MAX_WORDS:
                 caps["hook"] = min(caps.get("hook", 10), 6)
-            if re.search(r"\b(tag|comment below|share this|send this)\b", (ask + " " + spec.get("caption", "")).lower()):
-                block.append("no 'tag someone' or 'share this': the question has to do that work")
+            if re.search(r"\btag\b", (ask + " " + spec.get("caption", "")).lower()):
+                block.append("no 'tag someone': the send bar does the asking")
+        if mode in ("notice", "question") and slides and date >= NEW_LOOK and spec.get("id") not in BOOKED:
+            if "send" not in str(slides[-1].get("send", "")).lower():
+                block.append("a share post needs a send bar in the character's voice, such as 'Send it to your accomplice.'")
         first = slides[0] if slides else {}
         words = " ".join(first.get("lines", []) + [first.get("top", ""), first.get("bottom", "")]).strip()
         if len(words) > 110 and not first.get("title"):
             caps["hook"] = min(caps.get("hook", 10), 6)
         out[f.stem] = {"id": spec.get("id"), "mode": mode_of(spec), "blockers": block, "caps": caps}
+    spots = {}
+    for slot in out if date >= NEW_LOOK else ():
+        spot = (load(folder / f"{slot}.json", {}).get("slides") or [{}])[0].get("logo", "top")
+        if spot in spots:
+            out[slot]["blockers"].append(f"logo is in the same place as {spots[spot]} ({spot}); move one so the day's posts look different")
+        spots.setdefault(spot, slot)
     (folder / "critic_facts.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf8")
     return out
 

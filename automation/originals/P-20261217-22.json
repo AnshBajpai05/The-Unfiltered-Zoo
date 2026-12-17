@@ -18,7 +18,10 @@
      "Who do you text first",
      "when something good happens?"
     ],
-    "roomy": true
+    "roomy": true,
+    "send": "Send it to them. Go on.",
+    "logo": "bar_right",
+    "tone": "sage"
    }
   ],
   "caption": "You thought of a name. They'd like to know.",

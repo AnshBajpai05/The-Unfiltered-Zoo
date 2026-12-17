@@ -124,7 +124,7 @@ The creator flagged a second loved type from another account: a plain question a
 2. A name must come to mind within a second. Ask about something small and specific ("Who always checks that you've eaten?"), not something grand.
 3. The answer must be a person the reader is glad to name. Nothing that points at loneliness, an ex, money or looks.
 4. Our character asks it their own way and holds something that shows the answer.
-5. The caption adds the push or the joke. Never write "tag someone" or "share this".
+5. The caption adds the push or the joke. The asking happens in the send bar (section 2g), never as "tag someone".
 6. Never reuse another account's question. Study the shape, write our own.
 
 Scored in `"mode": "question"`, bar 8.5. Instead of the smile test, write `"name"`: at least 3 different people it could mean, why they would be glad to get it, and at least 8 rejected questions.
@@ -138,6 +138,15 @@ Scored in `"mode": "question"`, bar 8.5. Instead of the smile test, write `"name
 ## 2f. The day's three posts: laugh, send, answer
 
 Trial from 19 Dec 2026: one joke (comedy), one notice, one question. After a week, compare sends, comments and likes by type and lean towards the winner.
+
+## 2g. The send bar and a logo that moves (creator, 17 Dec 2026)
+
+"In these sharing ones add send it to someone as well, and placement of logo can also be strategically placed so all posts feel different."
+
+- **Send bar.** Every notice and question ends in a drawn chat bar with a send button. Write `"send"` in the character's voice, six words or so: "Send it to your accomplice." (Rocky), "Send it to someone tolerable." (Ginger), "Send it to them. They knew." (Leo). Don't reuse a line within two weeks.
+- **Logo.** Set `"logo"` on the slide. Share posts: `top`, `top_left`, `top_right`, `bar_left`, `bar_right`. Jokes: `top`, `top_left`, `top_right`, `bottom`, `bottom_left`, `bottom_right`. Put it where the picture is empty, never over a face or the joke. No two posts on one day may share a spot. Never stretch, tilt or recolour it.
+- **Paper.** Set `"tone"` on share posts: `cream`, `sage`, `blush` or `honey`. Vary it from the post before.
+- The critic blocks a share post without a send bar, and two posts on one day with the logo in the same place.
 
 ## 3. Rules that keep the critic honest
 

@@ -18,7 +18,11 @@
      "Who was annoyingly right",
      "about you this year?"
     ],
-    "roomy": true
+    "roomy": true,
+    "send": "Send it to them. They knew.",
+    "logo": "bar_left",
+    "tone": "honey",
+    "show": 0.985
    }
   ],
   "caption": "Tell them. They'll be unbearable, but tell them.",
