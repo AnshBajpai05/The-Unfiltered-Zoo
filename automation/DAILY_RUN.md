@@ -27,6 +27,8 @@ echo "Working on $DATE"
 
 If `automation/days/$DATE/status.json` exists for that date too, there is nothing to make. Reply "Already delivered up to $DATE" and stop.
 
+**Already scheduled slots:** if `automation/days/$DATE/picsart.json` exists without a `status.json`, the posts listed in it are approved and booked on Instagram. Keep them in their slot, never change or offer them again, and make only the remaining posts. Plan those for times other than the booked ones, and say in the report which slot was already booked.
+
 ### 2. Plan
 
 ```bash

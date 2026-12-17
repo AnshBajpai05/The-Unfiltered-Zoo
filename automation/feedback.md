@@ -9,9 +9,9 @@ Write either line anywhere in this file, at the start of a line.
 - `AUTO-POST: OFF` stops all publishing until you delete the line.
 - `HOLD: <ID or date>, …` skips those items, for example `HOLD: Z076, 2026-12-20`. Today's IDs and times are in `automation/days/<date>/publish_plan.json`.
 
-HOLD: 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18
+HOLD: 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, P-20261217-19, P-20261217-20, P-20261217-21
 
-(14 Dec went out through Picsart, see `automation/days/2026-12-14/picsart.json`. 15 to 18 Dec go out through Picsart too. The hold stops the other publisher from posting those days again.)
+(14 Dec went out through Picsart, see `automation/days/2026-12-14/picsart.json`. 15 to 18 Dec go out through Picsart too. The hold stops the other publisher from posting those days again. The three notices for 19, 20 and 21 Dec are already scheduled for 12:00, so only those IDs are held.)
 
 ## Sound notes
 
