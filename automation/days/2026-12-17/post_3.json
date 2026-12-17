@@ -1,0 +1,42 @@
+{
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "slides": [
+  {
+   "type": "duo",
+   "scene_set": "bed_laptop",
+   "clock": "3:07",
+   "left": {
+    "cast": "Frankie",
+    "pose": "melting",
+    "text": "Am I overthinking?"
+   },
+   "right": {
+    "text": "I need some space."
+   },
+   "say": [
+    [
+     "left",
+     "Am I overthinking?",
+     180,
+     280,
+     400
+    ],
+    [
+     "right",
+     "I need some space.",
+     420,
+     800,
+     650
+    ]
+   ]
+  }
+ ],
+ "caption": "It was his 412th question tonight.",
+ "hashtags": "#TheUnfilteredZoo #OverthinkingMemes #CantSleep #AIMemes #RelatableMemes",
+ "alt": "3:07 AM. A tired frog with his hood up sits in bed beside a laptop with an exhausted face on its screen. Frog: 'Am I overthinking?' Laptop: 'I need some space.'",
+ "send_to": "the friend who asks AI everything at 3 AM",
+ "id": "P-20261217-15",
+ "title": "I need some space",
+ "lead": "Frankie"
+}

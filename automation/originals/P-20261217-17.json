@@ -1,0 +1,49 @@
+{
+ "id": "P-20261217-17",
+ "kind": "post",
+ "title": "A reader",
+ "cast": "Coco",
+ "mood": "Wry",
+ "topic": "friends",
+ "spec": {
+  "cast": "Coco",
+  "mood": "Wry",
+  "slides": [
+   {
+    "type": "duo",
+    "scene_set": "left_on_read",
+    "left": {
+     "cast": "Frankie",
+     "pose": "crying",
+     "text": "She left me on read."
+    },
+    "right": {
+     "cast": "Coco",
+     "pose": "delighted",
+     "flip": true,
+     "text": "Aww. A reader."
+    },
+    "say": [
+     [
+      "left",
+      "She left me on read.",
+      180,
+      260,
+      410
+     ],
+     [
+      "right",
+      "Aww. A reader.",
+      420,
+      820,
+      670
+     ]
+    ]
+   }
+  ],
+  "caption": "Coco has asked which books.",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #DatingMemes #RelatableMemes #AnimalComics",
+  "alt": "A tearful frog and a cheerful bear eating a burger either side of a phone showing messages with blue ticks and no reply. Frog: 'She left me on read.' Bear: 'Aww. A reader.'",
+  "send_to": "the friend waiting for a reply"
+ }
+}

@@ -100,7 +100,7 @@ Open every `automation/days/$DATE/out/*_qc.png` (one frame per beat) and every p
 
 Review the encoded MP4 too. Watch on mute and identify the setup, evidence and final choice. Check the sound after every pause. Compare the first and final frames. Report what you could actually inspect. Never deliver a failed render or a missed visual gag. Fix the spec and re-render. Stop after three rounds and report anything still wrong.
 
-### 5b. Critic loop (required): every post must reach 8.0
+### 5b. Critic loop (required): comedy 8.5, feeling 8.0
 
 Read `automation/CRITIC.md`. For each post, open its images as a scroller would: first slide, then the rest. Write `automation/days/$DATE/critique.json` with the mode (comedy or feeling), a score per category, a one-line evidence reason for each, the weakest category and the exact fix. Then:
 
@@ -108,7 +108,7 @@ Read `automation/CRITIC.md`. For each post, open its images as a scroller would:
 python codes/daily.py critic $DATE
 ```
 
-Any FAIL: apply the fix (sharper line, better pose or `"pose"` override, scene art, layout, a real theme title for clusters), re-render, re-score. Up to three rounds. If a post still fails, replace it with another bank idea that suits the day and score that. Never deliver a post under 8.0. Delivery refuses to run until the critic passes.
+Any FAIL: apply the fix (sharper line, better pose or `"pose"` override, scene art, layout, a real theme title for clusters), re-render, re-score. Up to three rounds. If a post still fails, replace it with another bank idea that suits the day and score that. Comedy posts need the smile test in `automation/CRITIC.md` section 2c: write at least 8 alternatives, then duel the winner against an earlier post. Never deliver a post under its bar. Delivery refuses to run until the critic passes.
 
 ### 6. Deliver and record
 

@@ -1,4 +1,4 @@
-"""The critic gate: caps from facts win over opinions, and nothing under 8.0 passes."""
+"""The critic gate: caps from facts win over opinions, nothing under the bar passes, and a joke must pass the smile test."""
 import json
 import tempfile
 import unittest
@@ -20,11 +20,16 @@ class CriticTest(unittest.TestCase):
         (self.day / "art_choices.json").write_text(json.dumps({"posts": {"post_1": {"slides": [
             {"art": "poster:face:n", "layout": "big", "expr": "proud"}], "problems": []}}, "history_before": {}}))
 
-    def write(self, **scores):
+    SMILE = {"guess": "He says he is right", "punchline": "So is a cold", "target": "self-praise",
+             "rejected": [f"joke {i}" for i in range(8)], "acting": {},
+             "duel": {"against": "Z2", "wins_because": "four words instead of nine, same turn"}}
+
+    def write(self, smile=None, **scores):
         base = dict(humour=9, surprise=9, relatability=9, character=9, visual=9, hook=9, readability=9, freshness=9, share=9)
         base.update(scores)
         reasons = {k: "a concrete, quoted reason" for k in base}
-        (self.day / "critique.json").write_text(json.dumps({"post_1": {"mode": "comedy", "scores": base, "reasons": reasons}}))
+        (self.day / "critique.json").write_text(json.dumps({"post_1": {"mode": "comedy", "scores": base, "reasons": reasons,
+                                                                   "smile": self.SMILE if smile is None else smile}}))
 
     def test_cap_from_poster_art(self):
         self.write()  # claims visual 9, but the art is the plain poster
@@ -52,6 +57,26 @@ class CriticTest(unittest.TestCase):
         (self.day / "art_choices.json").write_text(json.dumps(choices))
         self.write(visual=6)
         self.assertFalse(critic.check("2030-01-01", self.auto, quiet=True))
+
+    def test_comedy_needs_the_smile_test(self):
+        self.write(visual=6, smile={})
+        self.assertFalse(critic.check("2030-01-01", self.auto, quiet=True))
+
+    def test_a_guessable_punchline_fails(self):
+        self.write(visual=6, smile=dict(self.SMILE, guess="So is a cold!"))
+        self.assertFalse(critic.check("2030-01-01", self.auto, quiet=True))
+
+    def test_a_long_punchline_caps_surprise(self):
+        spec = json.loads((self.day / "post_1.json").read_text())
+        spec["slides"][0]["lines"] = ["one two three four five six seven eight"]
+        (self.day / "post_1.json").write_text(json.dumps(spec))
+        self.assertEqual(critic.facts("2030-01-01", self.auto)["post_1"]["caps"]["surprise"], 7)
+
+    def test_a_story_across_slides_blocks(self):
+        spec = json.loads((self.day / "post_1.json").read_text())
+        spec["slides"] *= 2
+        (self.day / "post_1.json").write_text(json.dumps(spec))
+        self.assertTrue(any("one picture" in b for b in critic.facts("2030-01-01", self.auto)["post_1"]["blockers"]))
 
 
 if __name__ == "__main__":

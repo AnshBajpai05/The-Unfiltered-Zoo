@@ -483,6 +483,8 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
         ok &= text_block(d, [clean(slide.get('bottom', '')).upper()], 'head', (SAFE, 1095, W - SAFE, 1290), INK, 76, 40, spacing=1.08)
     elif kind == 'chat':
         ok &= chat(img, d, slide)
+    elif kind == 'duo':
+        ok &= duo(img, d, slide, history, key)
     elif slide.get('portrait', 'auto') == 'auto' and cast in CAST:
         import post_art
         hist = history if history is not None else {}
@@ -547,6 +549,207 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
         d.rounded_rectangle((right - lw - 32, H - 74, right, H - 22), radius=24, fill=PAPER)
         draw_line(d, right - 14, H - 64, label, 'bold', 34, INK, 'r')
     return img, ok
+
+
+def bubble(d, text, box, tail, start=84, low=44, anchor='l', outline=6):
+    """A speech bubble sized to its words, anchored to the left or right edge of box, tail pointing at `tail`."""
+    x0, y0, x1, y1 = box
+    pad = 34
+    size, wrapped, h, ok = fit([clean(text)], 'hand', x1 - x0 - 2 * pad, y1 - y0 - 2 * pad, start, low, spacing=1.1)
+    lines = wrapped[0]
+    bw = max(width(l, 'hand', size) for l in lines) + 2 * pad
+    bh = visual('hand', size, len(lines), 1.1) + 2 * pad
+    bx = x0 if anchor == 'l' else x1 - bw
+    r = (bx, y0, bx + bw, y0 + bh)
+    tx, ty = tail
+    ty = min(ty, r[3] + 74)  # a short tail reads cleaner than a long spike
+    root = min(max(tx, r[0] + 70), r[2] - 70)
+    tx = root + max(-30, min(30, tx - root))
+    tri = [(root - 26, r[3] - outline), (root + 26, r[3] - outline), (tx, ty)]
+    d.rounded_rectangle(r, radius=42, fill=PAPER, outline=INK, width=outline)
+    d.polygon(tri, fill=PAPER)
+    d.line([tri[0], tri[2], tri[1]], fill=INK, width=outline, joint='curve')
+    lines_at(d, lines, 'hand', size, bx + bw / 2, y0 + pad, INK, spacing=1.1)
+    return r[3], ok
+
+
+def laptop(img, rows, cx, foot, w=300):
+    """A small open laptop. rows: up to three short screen lines as [text, 'ok'|'bad'|'plain']."""
+    k = 3  # drawn large, then reduced, so the edges are smooth
+    h = int(w * .66)
+    im = Image.new('RGBA', ((w + 60) * k, (h + 50) * k), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((30 * k, 4 * k, (30 + w) * k, h * k), radius=16 * k, fill=(60, 52, 46), outline=INK, width=6 * k)
+    d.rounded_rectangle((46 * k, 20 * k, (14 + w) * k, (h - 14) * k), radius=8 * k, fill=(30, 24, 20))
+    d.polygon([(30 * k, h * k), ((30 + w) * k, h * k), ((56 + w) * k, (h + 34) * k), (4 * k, (h + 34) * k)], fill=(178, 166, 150), outline=INK)
+    d.line([(30 * k, h * k), ((30 + w) * k, h * k), ((56 + w) * k, (h + 34) * k), (4 * k, (h + 34) * k), (30 * k, h * k)], fill=INK, width=6 * k, joint='curve')
+    tone = {'ok': (150, 205, 110), 'bad': (240, 110, 85), 'plain': (246, 225, 190)}
+    size = int(min(54, (h - 60) / len(rows) / 1.15))
+    while size > 16 and max(width(t, 'bold', size) for t, _ in rows) > w - 56:
+        size -= 1
+    y = 20 + (h - 34 - visual('bold', size, len(rows))) / 2
+    for i, (text, mark) in enumerate(rows):
+        draw_line(d, (30 + w / 2) * k, (y + i * size * 1.18) * k, text, 'bold', size * k, tone[mark], 'm')
+    im = im.resize((w + 60, h + 50), Image.LANCZOS)
+    img.paste(im, (int(cx - im.width / 2), int(foot - h - 36)), im)
+
+
+def tinted(art, tone):
+    """Put a drawing in the room's light: multiply its colours by tone, keep its outline and edges."""
+    r, g, b, a = art.split()
+    r, g, b = (c.point(lambda v, t=t: int(v * t)) for c, t in zip((r, g, b), tone))
+    return Image.merge('RGBA', (r, g, b, a))
+
+
+ROOMS = {  # wall top, wall bottom, light on the characters
+    'night': ((40, 40, 74), (66, 58, 96), (.86, .85, .98)),
+    'dawn': ((104, 84, 124), (196, 138, 124), (.97, .93, .95)),
+}
+
+
+def duo_cast(slide):
+    """The two drawings a duo uses, loaded and turned the way the scene wants them."""
+    import post_art
+    out, used = {}, []
+    for side in ('left', 'right'):
+        who = slide.get(side)
+        if not who or not who.get('cast'):
+            continue  # the other half of the exchange is an object, such as the laptop
+        pose = next((p for p in post_art.library(who['cast']) if Path(p['path']).stem.startswith(who['pose'] + '_')), None)
+        if not pose:
+            raise ValueError(f"{who['cast']} has no {who['pose']} pose yet")
+        art = Image.open(pose['path']).convert('RGBA')
+        out[side] = ImageOps.mirror(art) if who.get('flip') else art
+        used.append({'cast': who['cast'], 'art': f"pose:{Path(pose['path']).name}:{'m' if who.get('flip') else 'n'}", 'expr': who['pose']})
+    return out, used
+
+
+def put_art(img, art, x, y, w):
+    a = art.resize((int(w), int(art.height * w / art.width)), Image.LANCZOS)
+    img.paste(a, (int(x), int(y)), a)
+
+
+def stage(img, slide, cast):
+    """Draw the room, the cast in it and whatever covers them. Scenes: shared_bed, wake_up, flirt."""
+    import scene_props as sp
+    name = slide['scene_set']
+    back, front = sp.Pen(W, H), sp.Pen(W, H)
+    clock = None
+    if name in ('shared_bed', 'wake_up', 'bed_laptop', 'bedside'):
+        top, bottom, light = ROOMS['night' if name in ('shared_bed', 'bed_laptop') else 'dawn']
+        img.paste(sp.wall(W, H, top, bottom), (0, 0))
+        cast = {k: tinted(v, light) for k, v in cast.items()}
+        cloth = tuple(int(v * l) for v, l in zip((252, 243, 226), light))
+    if name == 'shared_bed':
+        sp.window(back, 812, 150, 996, 310, (34, 38, 72))
+        sp.headboard(back, 14, W - 14, 764, H, fill=(112, 76, 60))
+        sp.pillow(back, 52, 838, 520, 1080, fill=cloth)
+        sp.clock_box(back, 434, 668)
+        clock = (539, 720)
+        lay = [('left', 62, 792, 470), ('right', 496, 812, 570)]
+        sp.duvet(front, -20, W + 20, 1112, H + 20, fill=(98, 112, 92), fold=cloth, bumps=(16, -24, 10, 34, 4, 40, 30))
+    elif name == 'wake_up':
+        sp.window(back, 812, 168, 1010, 392, (124, 98, 140), moon=False, sun=(255, 176, 120))
+        sp.headboard(back, -40, 566, 790, H, fill=(132, 88, 64))
+        sp.pillow(back, 34, 846, 506, 1086, fill=cloth)
+        sp.clock_box(back, 160, 694)
+        clock = (265, 746)
+        lay = [('left', 0, 800, 560)]
+        sp.duvet(front, -30, 596, 1124, H + 20, fill=(112, 126, 98), fold=cloth, bumps=(10, -20, -26, 4, 20))
+    elif name == 'bed_laptop':  # left sits up in bed; a worn-out laptop answers from the right
+        sp.window(back, 812, 150, 996, 310, (34, 38, 72))
+        sp.headboard(back, 14, W - 14, 740, H, fill=(112, 76, 60))
+        sp.pillow(back, 60, 800, 560, 1060, fill=cloth)
+        sp.clock_box(back, 440, 644)
+        clock = (545, 696)
+        lay = [('left', 44, 700, 500)]
+        sp.duvet(front, -20, W + 20, 1150, H + 20, fill=(98, 112, 92), fold=cloth, bumps=(10, -14, -10, 26, 20, 24, 20))
+        sp.tired_laptop(front, 610, 878, 390)
+    elif name == 'bedside':  # left stands beside the bed; right is in it
+        sp.window(back, 812, 150, 1010, 340, (124, 98, 140), moon=False, sun=(255, 176, 120))
+        sp.headboard(back, 470, W + 40, 770, H, fill=(132, 88, 64))
+        sp.clock_box(back, 690, 674)
+        clock = (795, 726)
+        lay = [('right', 492, 822, 580)]
+        sp.duvet(front, 440, W + 30, 1128, H + 20, fill=(112, 126, 98), fold=cloth, bumps=(14, -14, 6, -10, 12))
+    elif name == 'sniffle':
+        lay = []
+        sp.heart(front, 92, 640, 1.15, lean=-14)
+        sp.heart(front, 152, 568, .8, lean=10)
+        sp.tissues(front, 822, 1178, 200)
+    elif name == 'dead_laptop':
+        lay = []
+        sp.dead_laptop(front, 372, 1072, 320)
+    elif name == 'left_on_read':
+        lay = []
+        sp.phone(front, 424, 928, 214)
+    else:  # flirt
+        lay = []
+        sp.heart(front, 92, 700, 1.15, lean=-14)
+        sp.heart(front, 150, 628, .8, lean=10)
+        sp.wifi(front, 800, 762, .84)
+    b = back.image()
+    img.paste(b, (0, 0), b)
+    for side, x, y, w in lay:
+        put_art(img, cast[side], x, y, w)
+    if name == 'flirt':
+        cutout(img, cast['left'], (40, 690, 560, 1312))
+        sp.rose(front, 556, 872, 1.08, 56)
+        cutout(img, cast['right'], (590, 806, 1040, 1312))
+    if name == 'sniffle':
+        cutout(img, cast['left'], (30, 640, 570, 1312))
+        sp.rose(front, 566, 832, 1.1, 56)
+        cutout(img, cast['right'], (590, 700, 1060, 1312))
+    if name == 'dead_laptop':
+        cutout(img, cast['left'], (14, 700, 470, 1312))
+        cutout(img, cast['right'], (560, 690, 1076, 1312))
+    if name == 'left_on_read':
+        cutout(img, cast['left'], (10, 660, 480, 1312))
+        cutout(img, cast['right'], (580, 760, 1072, 1312))
+    f = front.image()
+    if name == 'bedside':
+        img.paste(f, (0, 0), f)
+        cutout(img, cast['left'], (4, 690, 520, 1322))
+    elif name == 'wake_up':
+        img.paste(f, (0, 0), f)
+        cutout(img, cast['right'], (548, 700, 1076, 1322))
+    else:
+        img.paste(f, (0, 0), f)
+    if clock:
+        draw_line(ImageDraw.Draw(img), clock[0], clock[1] - cap('head') * 60 / 2, slide['clock'], 'head', 60, (255, 120, 92), 'm')
+
+
+def duo(img, d, slide, history=None, key=''):
+    """Two characters, one exchange, one frame. Each side: {"cast", "pose", "text", "flip"}; `left` speaks first.
+    `scene_set` puts them in a room; `say` overrides the texts with [side, words, top, size] bubbles in reading order."""
+    ok = True
+    cast, used = duo_cast(slide)
+    if slide.get('scene_set'):
+        stage(img, slide, cast)
+        if slide['scene_set'] in ('shared_bed', 'wake_up', 'bed_laptop', 'bedside'):
+            put_logo(img, W / 2, 40, 330, pill=True)
+    else:
+        boxes = {'left': (24, 610, 552, 1312), 'right': (520, 720, 1050, 1312)}
+        for side in ('left', 'right'):
+            cutout(img, cast[side], tuple(slide[side].get('box', boxes[side])))
+    if slide.get('screen'):
+        laptop(img, slide['screen'], slide.get('screen_x', W / 2), slide.get('screen_foot', 1318), slide.get('screen_w', 300))
+    tails = slide.get('tails', [[300, 712], [780, 712]])
+    if slide.get('say'):
+        for side, words, top, tx, low in slide['say']:
+            x = (SAFE, top, W - SAFE - 150, low - 30) if side == 'left' else (SAFE + 150, top, W - SAFE, low - 30)
+            _, fits = bubble(d, words, x, (tx, low), anchor='l' if side == 'left' else 'r')
+            ok &= fits
+    else:
+        bottom, fits = bubble(d, slide['left']['text'], (SAFE, 168, W - SAFE - 110, 430), tails[0], anchor='l')
+        ok &= fits
+        _, fits = bubble(d, slide['right']['text'], (SAFE + 110, max(bottom + 34, 400), W - SAFE, 690), tails[1], anchor='r')
+        ok &= fits
+    if history is not None:  # so later days know these drawings were used
+        for u in used:
+            history.setdefault(u['cast'], []).append({'art': u['art'], 'layout': 'duo', 'expr': u['expr'], 'key': key})
+    slide['_art'] = {'layout': 'duo', 'art': used[0]['art'], 'expr': used[0]['expr'], 'duo': used}
+    return ok
 
 
 def chat(img, d, slide):

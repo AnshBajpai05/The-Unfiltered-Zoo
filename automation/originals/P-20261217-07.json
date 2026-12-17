@@ -1,0 +1,54 @@
+{
+ "id": "P-20261217-07",
+ "kind": "post",
+ "title": "The password",
+ "cast": "Frankie",
+ "mood": "Mischief",
+ "topic": "code",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Mischief",
+  "slides": [
+   {
+    "type": "duo",
+    "left": {
+     "cast": "Frankie",
+     "pose": "shocked",
+     "text": "How did you guess my password?!",
+     "box": [
+      0,
+      640,
+      600,
+      1312
+     ]
+    },
+    "right": {
+     "cast": "Rocky",
+     "pose": "scheming",
+     "flip": true,
+     "text": "You think of me every day."
+    },
+    "screen": [
+     [
+      "Password:",
+      "plain"
+     ],
+     [
+      "RockyIsAnIdiot1",
+      "plain"
+     ],
+     [
+      "ACCEPTED",
+      "ok"
+     ]
+    ],
+    "screen_w": 390,
+    "screen_x": 505
+   }
+  ],
+  "caption": "Frankie has changed it. The new one is also about Rocky.",
+  "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #CodingMemes #BestFriends #FriendshipMemes",
+  "alt": "A startled frog with his hands up and a flattered raccoon beside a laptop. The password on screen is 'RockyIsAnIdiot1', accepted. Frog: 'How did you guess my password?!' Raccoon: 'You think of me every day.'",
+  "send_to": "the friend who is definitely in your password"
+ }
+}

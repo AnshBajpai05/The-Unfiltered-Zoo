@@ -1,0 +1,45 @@
+{
+ "cast": "Coco",
+ "mood": "Wry",
+ "slides": [
+  {
+   "type": "duo",
+   "scene_set": "bedside",
+   "clock": "5:00",
+   "left": {
+    "cast": "Leo",
+    "pose": "proud",
+    "text": "Sleep is for the weak."
+   },
+   "right": {
+    "cast": "Coco",
+    "pose": "sleepy",
+    "flip": true,
+    "text": "I am so weak."
+   },
+   "say": [
+    [
+     "left",
+     "Sleep is for the weak.",
+     180,
+     260,
+     420
+    ],
+    [
+     "right",
+     "I am so weak.",
+     420,
+     820,
+     650
+    ]
+   ]
+  }
+ ],
+ "caption": "Leo was also weak by 5:20.",
+ "hashtags": "#TheUnfilteredZoo #HustleCulture #SleepMemes #WorkMemes #RelatableMemes",
+ "alt": "5:00 AM. A proud lion with his fist up stands over a bear yawning in bed with a pillow. Lion: 'Sleep is for the weak.' Bear: 'I am so weak.'",
+ "send_to": "the friend who has never seen a sunrise",
+ "id": "P-20261217-14",
+ "title": "So weak",
+ "lead": "Coco"
+}

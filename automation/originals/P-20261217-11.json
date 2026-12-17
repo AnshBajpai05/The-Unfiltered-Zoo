@@ -1,0 +1,57 @@
+{
+ "id": "P-20261217-11",
+ "kind": "post",
+ "title": "Are you asleep",
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "topic": "sleepless",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Awkward",
+  "slides": [
+   {
+    "type": "duo",
+    "scene_set": "shared_bed",
+    "clock": "3:07",
+    "left": {
+     "cast": "Frankie",
+     "pose": "side_eye",
+     "text": "Are you asleep?"
+    },
+    "right": {
+     "cast": "Coco",
+     "pose": "sleepy",
+     "flip": true,
+     "text": "Yes."
+    },
+    "say": [
+     [
+      "left",
+      "Are you asleep?",
+      168,
+      250,
+      360
+     ],
+     [
+      "right",
+      "Yes.",
+      346,
+      900,
+      560
+     ],
+     [
+      "left",
+      "Good. So, in 2019...",
+      508,
+      250,
+      716
+     ]
+    ]
+   }
+  ],
+  "caption": "He said \"you too\" to a waiter. The case remains open.",
+  "hashtags": "#TheUnfilteredZoo #OverthinkingMemes #CantSleep #BestFriends #RelatableMemes",
+  "alt": "3:07 AM. A wide-awake frog and a yawning bear share a bed. Frog: 'Are you asleep?' Bear: 'Yes.' Frog: 'Good. So, in 2019...'",
+  "send_to": "the friend who starts deep talks at 3 AM"
+ }
+}

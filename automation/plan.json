@@ -6,5 +6,5 @@
  ],
  "default": {"reels": 0, "posts": 3,
    "why": "Reels stay off until the creator approves the new Reel model. To turn them back on, set reels to 2 here (or add a phase), then rebuild the schedule."},
- "shapes": [1, 1, 1, 2, 2, 3, 3, 4, 5, 5]
+ "shapes": [1]
 }

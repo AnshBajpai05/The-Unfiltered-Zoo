@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261217-13",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-13",
+    "kind": "post",
+    "title": "So is a cold",
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "topic": "rizz",
+    "spec": {
+     "cast": "Rocky",
+     "mood": "Mischief",
+     "slides": [
+      {
+       "type": "duo",
+       "scene_set": "sniffle",
+       "left": {
+        "cast": "Rocky",
+        "pose": "scheming",
+        "text": "I'm a catch."
+       },
+       "right": {
+        "cast": "Ginger",
+        "pose": "side_eye",
+        "flip": true,
+        "text": "So is a cold."
+       },
+       "say": [
+        [
+         "left",
+         "I'm a catch.",
+         180,
+         290,
+         400
+        ],
+        [
+         "right",
+         "So is a cold.",
+         400,
+         850,
+         630
+        ]
+       ]
+      }
+     ],
+     "caption": "He has been going around.",
+     "hashtags": "#TheUnfilteredZoo #RizzMemes #PickupLines #RelatableMemes #AnimalComics",
+     "alt": "A smirking raccoon offers a rose to a cat who is glaring at him beside a box of tissues. Raccoon: 'I'm a catch.' Cat: 'So is a cold.'",
+     "send_to": "the friend who says it about himself"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "P-20261217-14",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-14",
+    "kind": "post",
+    "title": "So weak",
+    "cast": "Coco",
+    "mood": "Wry",
+    "topic": "grind",
+    "spec": {
+     "cast": "Coco",
+     "mood": "Wry",
+     "slides": [
+      {
+       "type": "duo",
+       "scene_set": "bedside",
+       "clock": "5:00",
+       "left": {
+        "cast": "Leo",
+        "pose": "proud",
+        "text": "Sleep is for the weak."
+       },
+       "right": {
+        "cast": "Coco",
+        "pose": "sleepy",
+        "flip": true,
+        "text": "I am so weak."
+       },
+       "say": [
+        [
+         "left",
+         "Sleep is for the weak.",
+         180,
+         260,
+         420
+        ],
+        [
+         "right",
+         "I am so weak.",
+         420,
+         820,
+         650
+        ]
+       ]
+      }
+     ],
+     "caption": "Leo was also weak by 5:20.",
+     "hashtags": "#TheUnfilteredZoo #HustleCulture #SleepMemes #WorkMemes #RelatableMemes",
+     "alt": "5:00 AM. A proud lion with his fist up stands over a bear yawning in bed with a pillow. Lion: 'Sleep is for the weak.' Bear: 'I am so weak.'",
+     "send_to": "the friend who has never seen a sunrise"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "P-20261217-15",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-15",
+    "kind": "post",
+    "title": "I need some space",
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "topic": "sleepless",
+    "spec": {
+     "cast": "Frankie",
+     "mood": "Awkward",
+     "slides": [
+      {
+       "type": "duo",
+       "scene_set": "bed_laptop",
+       "clock": "3:07",
+       "left": {
+        "cast": "Frankie",
+        "pose": "melting",
+        "text": "Am I overthinking?"
+       },
+       "right": {
+        "text": "I need some space."
+       },
+       "say": [
+        [
+         "left",
+         "Am I overthinking?",
+         180,
+         280,
+         400
+        ],
+        [
+         "right",
+         "I need some space.",
+         420,
+         800,
+         650
+        ]
+       ]
+      }
+     ],
+     "caption": "It was his 412th question tonight.",
+     "hashtags": "#TheUnfilteredZoo #OverthinkingMemes #CantSleep #AIMemes #RelatableMemes",
+     "alt": "3:07 AM. A tired frog with his hood up sits in bed beside a laptop with an exhausted face on its screen. Frog: 'Am I overthinking?' Laptop: 'I need some space.'",
+     "send_to": "the friend who asks AI everything at 3 AM"
+    },
+    "source": "daily-originals"
+   }
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "P-20261217-08",
+ "kind": "post",
+ "title": "Who checked it",
+ "cast": "Ginger",
+ "mood": "Dry",
+ "topic": "code",
+ "spec": {
+  "cast": "Ginger",
+  "mood": "Dry",
+  "slides": [
+   {
+    "type": "duo",
+    "left": {
+     "cast": "Ginger",
+     "pose": "facepalm",
+     "text": "AI wrote it.\nWho checked it?"
+    },
+    "right": {
+     "cast": "Coco",
+     "pose": "delighted",
+     "flip": true,
+     "text": "Another AI. They were so nice to each other."
+    },
+    "screen": [
+     [
+      "+4,000 lines",
+      "plain"
+     ],
+     [
+      "Looks great!",
+      "ok"
+     ]
+    ],
+    "screen_w": 350,
+    "screen_x": 520,
+    "tails": [
+     [
+      170,
+      712
+     ],
+     [
+      800,
+      712
+     ]
+    ]
+   }
+  ],
+  "caption": "Production did not agree with either of them.",
+  "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes",
+  "alt": "A cat with a paw over her face and a happy bear eating a burger at a laptop that says '+4,000 lines. Looks great!' Cat: 'AI wrote it. Who checked it?' Bear: 'Another AI. They were so nice to each other.'",
+  "send_to": "the teammate who approves everything"
+ }
+}

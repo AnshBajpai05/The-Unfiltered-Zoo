@@ -1,0 +1,37 @@
+{
+ "id": "P-20261217-09",
+ "kind": "post",
+ "title": "In confidence",
+ "cast": "Leo",
+ "mood": "Pride",
+ "topic": "friends",
+ "spec": {
+  "cast": "Leo",
+  "mood": "Pride",
+  "slides": [
+   {
+    "type": "duo",
+    "left": {
+     "cast": "Pablo",
+     "pose": "wistful",
+     "text": "I told you that in confidence."
+    },
+    "right": {
+     "cast": "Leo",
+     "pose": "proud",
+     "text": "And I repeated it with confidence.",
+     "box": [
+      505,
+      672,
+      1065,
+      1312
+     ]
+    }
+   }
+  ],
+  "caption": "He also added a few details.",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #RelatableMemes #AnimalComics",
+  "alt": "A penguin in a red scarf giving a flat sideways look, and a proud lion punching the air. Penguin: 'I told you that in confidence.' Lion: 'And I repeated it with confidence.'",
+  "send_to": "the friend who cannot keep a secret"
+ }
+}

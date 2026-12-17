@@ -7,7 +7,7 @@
     python daily.py check DATE             fail if any spec is unfinished (TODO, missing caption or alt text)
     python daily.py done DATE LINK         record delivery in status.json and automation/log.md
     python daily.py art DATE               draw scene art for slides with a scene note (free GPU quota)
-    python daily.py critic DATE            score gate: every post needs 8.0+ and no blocker (automation/CRITIC.md)
+    python daily.py critic DATE            score gate: comedy needs 8.5+, feeling 8.0+, and no blocker (automation/CRITIC.md)
     python daily.py deliver DATE           host media publicly, write the shuffled publish plan, record the day
     python daily.py media-branch DATE      fallback delivery: push the day's media to the daily-media branch
     python daily.py today                  print today's date in India time

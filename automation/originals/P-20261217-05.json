@@ -1,0 +1,42 @@
+{
+ "id": "P-20261217-05",
+ "kind": "post",
+ "title": "Six hours, one bug",
+ "cast": "Frankie",
+ "mood": "Comfort",
+ "topic": "code",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Wry",
+  "slides": [
+   {
+    "type": "duo",
+    "left": {
+     "cast": "Frankie",
+     "pose": "melting",
+     "text": "Six hours. One bug."
+    },
+    "right": {
+     "cast": "Coco",
+     "pose": "delighted",
+     "flip": true,
+     "text": "Eat. It'll still be broken after lunch."
+    },
+    "screen": [
+     [
+      "ERROR",
+      "bad"
+     ],
+     [
+      "line 1",
+      "plain"
+     ]
+    ]
+   }
+  ],
+  "caption": "It was a missing comma. Coco is waiting until dessert to tell him.",
+  "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes",
+  "alt": "A worn-out frog slumped in his hoodie beside a laptop that says 'Error, line 1', and a happy bear eating a burger. Frog: 'Six hours. One bug.' Bear: 'Eat. It'll still be broken after lunch.'",
+  "send_to": "the friend who forgets lunch while debugging"
+ }
+}

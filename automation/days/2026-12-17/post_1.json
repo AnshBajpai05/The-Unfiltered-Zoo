@@ -1,0 +1,44 @@
+{
+ "cast": "Rocky",
+ "mood": "Mischief",
+ "slides": [
+  {
+   "type": "duo",
+   "scene_set": "sniffle",
+   "left": {
+    "cast": "Rocky",
+    "pose": "scheming",
+    "text": "I'm a catch."
+   },
+   "right": {
+    "cast": "Ginger",
+    "pose": "side_eye",
+    "flip": true,
+    "text": "So is a cold."
+   },
+   "say": [
+    [
+     "left",
+     "I'm a catch.",
+     180,
+     290,
+     400
+    ],
+    [
+     "right",
+     "So is a cold.",
+     400,
+     850,
+     630
+    ]
+   ]
+  }
+ ],
+ "caption": "He has been going around.",
+ "hashtags": "#TheUnfilteredZoo #RizzMemes #PickupLines #RelatableMemes #AnimalComics",
+ "alt": "A smirking raccoon offers a rose to a cat who is glaring at him beside a box of tissues. Raccoon: 'I'm a catch.' Cat: 'So is a cold.'",
+ "send_to": "the friend who says it about himself",
+ "id": "P-20261217-13",
+ "title": "So is a cold",
+ "lead": "Rocky"
+}

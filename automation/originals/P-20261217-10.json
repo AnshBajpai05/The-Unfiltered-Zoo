@@ -1,0 +1,49 @@
+{
+ "id": "P-20261217-10",
+ "kind": "post",
+ "title": "Connected, no internet",
+ "cast": "Rocky",
+ "mood": "Mischief",
+ "topic": "rizz",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Mischief",
+  "slides": [
+   {
+    "type": "duo",
+    "scene_set": "flirt",
+    "left": {
+     "cast": "Rocky",
+     "pose": "scheming",
+     "text": "Are you Wi-Fi? I feel a connection."
+    },
+    "right": {
+     "cast": "Ginger",
+     "pose": "deadpan",
+     "flip": true,
+     "text": "Connected. No internet."
+    },
+    "say": [
+     [
+      "left",
+      "Are you Wi-Fi?\nI feel a connection.",
+      168,
+      300,
+      470
+     ],
+     [
+      "right",
+      "Connected.\nNo internet.",
+      424,
+      966,
+      706
+     ]
+    ]
+   }
+  ],
+  "caption": "Ginger has forgotten this network.",
+  "hashtags": "#TheUnfilteredZoo #RizzMemes #PickupLines #ProgrammerHumor #RelatableMemes",
+  "alt": "A smirking raccoon holds out a rose to an unimpressed cat. A full Wi-Fi sign with a red warning mark floats above her. Raccoon: 'Are you Wi-Fi? I feel a connection.' Cat: 'Connected. No internet.'",
+  "send_to": "the friend with confident, terrible pickup lines"
+ }
+}

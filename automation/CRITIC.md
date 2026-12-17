@@ -1,16 +1,16 @@
 # Post critic
 
-Every picture post is scored before it can be published. Bar: **8.0 / 10 overall, and no blocker**. The standard comes from the creator's V4 review (`automation/run_v4_review_&_suggestion.md`).
+Every picture post is scored before it can be published. Bar: **8.5 / 10 for comedy, 8.0 for feeling, and no blocker**. The standard comes from the creator's V4 review (`automation/run_v4_review_&_suggestion.md`).
 
 | Score | Decision |
 | --- | --- |
 | below 5 | Reject: swap in another idea |
 | 5–6.9 | Rethink: new copy, new art or new structure |
 | 7–7.9 | Revise the weakest category, re-render, re-score |
-| 8–8.4 | Publishable |
+| 8–8.4 | Publishable for a feeling post; a comedy post needs a better joke |
 | 8.5+ | Strong; note what worked in `automation/feedback.md` |
 
-Up to three revision rounds per post. If it still scores under 8, swap in the next bank idea that fits the day and score that one. Never publish under 8.
+Up to three revision rounds per post. If it still scores under 8, swap in the next bank idea that fits the day and score that one. Never publish under the bar.
 
 ## 1. What kind of post is it?
 
@@ -21,12 +21,12 @@ Not every post is a joke. Pick the mode from the content, then use that column's
 
 | Category | comedy | feeling | What it asks |
 | --- | ---: | ---: | --- |
-| Humour or Resonance | 25 | 25 | Comedy: would a stranger actually laugh? Feeling: would they feel it in the chest? |
-| Surprise or Specificity | 15 | 15 | Comedy: does the turn land somewhere unexpected? Feeling: is there one concrete, true detail (the extra spoon, the seating chart)? |
+| Humour or Resonance | 30 | 25 | Comedy: would a stranger actually laugh? Feeling: would they feel it in the chest? |
+| Surprise or Specificity | 20 | 15 | Comedy: does the turn land somewhere unexpected? Feeling: is there one concrete, true detail (the extra spoon, the seating chart)? |
 | Relatability | 15 | 15 | "That's literally me / my friend" within 2 seconds |
-| Character truth | 10 | 10 | Cover the name: does it still sound like this animal (bible voice)? |
+| Character truth | 5 | 10 | Cover the name: does it still sound like this animal (bible voice)? |
 | Visual storytelling | 10 | 10 | Does the picture *add* (expression, pose, scene), not just decorate? |
-| Hook | 10 | 5 | Would the first slide or the grid thumbnail stop a thumb? |
+| Hook | 5 | 5 | Would the first slide or the grid thumbnail stop a thumb? |
 | Restraint | — | 10 | No moral, no explaining; the last beat is left to the reader |
 | Readability and layout | 5 | 5 | Phone-size legible, breathing room, punchline emphasised, clear of the 3:4 crop |
 | Freshness | 5 | 5 | No repeated look, layout, premise or ending from the last 7 days |
@@ -58,6 +58,36 @@ Fail any of the three and humour is **5 at most**, whatever else works. Every sl
 | "Coco is up. Someone said breakfast." | Auto-reply: "If it's urgent, have a snack. If it's still urgent, have another." |
 | "It was Section B's timetable." | Exam paper: "Q3. Why did you skip Unit 4? (20 marks)" |
 
+## 2c. The smile test (comedy posts, since 17 Dec 2026)
+
+The creator asked for jokes that "bring a smile", after sets this critic would have passed. A score alone no longer counts. Write this block first, under `"smile"` in the post's critique. `critic.py` refuses the post without it.
+
+1. **`guess`**: read only the setup and write the answer most people would predict. If your punchline is close to it, the joke is dead.
+2. **`punchline`** and **`target`**: the exact words, and who or what gets poked.
+3. **`rejected`**: at least 8 other jokes or punchlines you tried for this slot. The first idea is the one everybody has.
+4. **`acting`**: what each character is physically doing while the line is said. If the drawing contradicts it (a pillow in an office chat), change the scene or the pose.
+5. **`duel`**: name an earlier post on the same topic and say why this one wins. If it doesn't, post nothing from this slot and write again.
+
+**Shape that works:** one setup, one answer, then stop. 14 words or fewer on the picture and 6 or fewer in the punchline. Stop on the funniest word. Best turns so far:
+
+| Turn | Example |
+| --- | --- |
+| Agree too much | "Sleep is for the weak." / "I am so weak." |
+| Same word, worse meaning | "I'm a catch." / "So is a cold." |
+| The wrong one breaks first | "Am I overthinking?" / the laptop: "I need some space." |
+| One honest word | "Did you turn it off and on again?" / "Halfway." |
+| Sweet misunderstanding | "She left me on read." / "Aww. A reader." |
+
+**The creator is the final judge.** These scores come from the same writer who made the joke, so they run high. When the creator picks or rejects a post, add it here and re-tune.
+
+| Date | Set | Creator's verdict |
+| --- | --- | --- |
+| 15 Dec | Old 16 Dec set | Rejected: "not even jokes" |
+| 17 Dec | Friday deploy, Six hours, Be on time | "Increase the joke level" |
+| 17 Dec | The password, Who checked it, In confidence | "Improve the jokes"; poses didn't match |
+| 17 Dec | Connected no internet, 5 AM grind, Are you asleep | Approved, then "level up on jokes" |
+| 17 Dec | So is a cold, So weak, I need some space | Approved: "Good job" |
+
 ## 3. Rules that keep the critic honest
 
 - **Evidence or it didn't happen.** Every category gets a one-line reason quoting the actual words or naming the visible detail. "Funny" is not a reason.
@@ -78,6 +108,10 @@ Fail any of the three and humour is **5 at most**, whatever else works. Every sl
 | Picture is the plain poster (no pose or scene art) | Visual storytelling ≤ 6 |
 | Line depends on a scene the picture doesn't show | Visual storytelling ≤ 4, Hook ≤ 6 |
 | Slide 1 has more than 110 characters and no title | Hook ≤ 6 |
+| Comedy post with more than one slide (no `creator_ok_carousel`) | **Blocker** |
+| More than 14 words on the picture | Humour ≤ 7 |
+| Punchline longer than 6 words | Surprise ≤ 7 |
+| Smile test missing, guessable, or without a duel | **Blocker** |
 | Same layout as this character's previous post | Freshness ≤ 6 |
 
 ## 5. Write the scores
@@ -91,4 +125,4 @@ Save `automation/days/<DATE>/critique.json`:
   "weakest": "visual", "fix": "generate scene art: Rocky on four books, laptop on the floor", "round": 1}}
 ```
 
-(Feeling posts use `resonance`, `specificity` and `restraint` in place of humour, surprise and share.) Then run `python codes/daily.py critic DATE`. Delivery is blocked until every post shows **≥ 8.0 and no blocker**.
+(Feeling posts use `resonance`, `specificity` and `restraint` in place of humour, surprise and share.) Then run `python codes/daily.py critic DATE`. Comedy posts also need the `"smile"` block from section 2c. Delivery is blocked until every post clears its bar with no blocker.

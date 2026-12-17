@@ -1,0 +1,50 @@
+{
+ "id": "P-20261217-12",
+ "kind": "post",
+ "title": "The 5 AM grind",
+ "cast": "Leo",
+ "mood": "Pride",
+ "topic": "grind",
+ "spec": {
+  "cast": "Leo",
+  "mood": "Pride",
+  "slides": [
+   {
+    "type": "duo",
+    "scene_set": "wake_up",
+    "clock": "5:00",
+    "left": {
+     "cast": "Pablo",
+     "pose": "wistful",
+     "text": "You woke up at 5 AM? To do what?"
+    },
+    "right": {
+     "cast": "Leo",
+     "pose": "proud",
+     "flip": true,
+     "text": "To tell you."
+    },
+    "say": [
+     [
+      "left",
+      "You woke up at 5 AM?\nTo do what?",
+      168,
+      250,
+      480
+     ],
+     [
+      "right",
+      "To tell you.",
+      470,
+      800,
+      680
+     ]
+    ]
+   }
+  ],
+  "caption": "He was asleep again by 5:20.",
+  "hashtags": "#TheUnfilteredZoo #HustleCulture #MorningRoutine #WorkMemes #RelatableMemes",
+  "alt": "5:00 AM. A half-awake penguin in bed stares at a lion standing beside him, fist in the air. Penguin: 'You woke up at 5 AM? To do what?' Lion: 'To tell you.'",
+  "send_to": "the friend with a morning routine and no off switch"
+ }
+}

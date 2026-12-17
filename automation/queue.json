@@ -1,6 +1,6 @@
 {
- "built": "2026-12-15",
- "count": 221,
+ "built": "2026-12-17",
+ "count": 235,
  "items": [
   {
    "id": "Z001",
@@ -4132,6 +4132,686 @@
     "send_to": "the colleague who runs everything on last year's salary"
    },
    "adapted_from": "Z136",
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-04",
+   "kind": "post",
+   "title": "Friday deploy",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "topic": "code",
+   "spec": {
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "slides": [
+     {
+      "type": "duo",
+      "left": {
+       "cast": "Ginger",
+       "pose": "deadpan",
+       "text": "You deployed on a Friday evening?"
+      },
+      "right": {
+       "cast": "Rocky",
+       "pose": "scheming",
+       "flip": true,
+       "text": "Relax. You're the one on call."
+      },
+      "screen": [
+       [
+        "DEPLOYED",
+        "ok"
+       ],
+       [
+        "Fri 6:02 PM",
+        "plain"
+       ]
+      ]
+     }
+    ],
+    "caption": "Ginger has muted the group. The alerts have not muted Ginger.",
+    "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes",
+    "alt": "A deadpan orange cat and a smirking raccoon either side of a laptop that says 'Deployed, Fri 6:02 PM'. Cat: 'You deployed on a Friday evening?' Raccoon: 'Relax. You're the one on call.'",
+    "send_to": "the teammate who deploys and leaves"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-05",
+   "kind": "post",
+   "title": "Six hours, one bug",
+   "cast": "Frankie",
+   "mood": "Comfort",
+   "topic": "code",
+   "spec": {
+    "cast": "Frankie",
+    "mood": "Wry",
+    "slides": [
+     {
+      "type": "duo",
+      "left": {
+       "cast": "Frankie",
+       "pose": "melting",
+       "text": "Six hours. One bug."
+      },
+      "right": {
+       "cast": "Coco",
+       "pose": "delighted",
+       "flip": true,
+       "text": "Eat. It'll still be broken after lunch."
+      },
+      "screen": [
+       [
+        "ERROR",
+        "bad"
+       ],
+       [
+        "line 1",
+        "plain"
+       ]
+      ]
+     }
+    ],
+    "caption": "It was a missing comma. Coco is waiting until dessert to tell him.",
+    "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes",
+    "alt": "A worn-out frog slumped in his hoodie beside a laptop that says 'Error, line 1', and a happy bear eating a burger. Frog: 'Six hours. One bug.' Bear: 'Eat. It'll still be broken after lunch.'",
+    "send_to": "the friend who forgets lunch while debugging"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-06",
+   "kind": "post",
+   "title": "What would you do without me",
+   "cast": "Leo",
+   "mood": "Pride",
+   "topic": "friends",
+   "spec": {
+    "cast": "Leo",
+    "mood": "Pride",
+    "slides": [
+     {
+      "type": "duo",
+      "left": {
+       "cast": "Pablo",
+       "pose": "soft_smile",
+       "text": "What would you do without me?"
+      },
+      "right": {
+       "cast": "Leo",
+       "pose": "smug",
+       "text": "Be on time.",
+       "box": [
+        500,
+        630,
+        1066,
+        1312
+       ]
+      }
+     }
+    ],
+    "caption": "Leo still waited. He would like that noted.",
+    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #RelatableMemes #AnimalComics",
+    "alt": "A smiling penguin in a red scarf holding a hot drink, and a smug lion with crossed arms. Penguin: 'What would you do without me?' Lion: 'Be on time.'",
+    "send_to": "the friend who is 'five minutes away'"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-07",
+   "kind": "post",
+   "title": "The password",
+   "cast": "Frankie",
+   "mood": "Mischief",
+   "topic": "code",
+   "spec": {
+    "cast": "Frankie",
+    "mood": "Mischief",
+    "slides": [
+     {
+      "type": "duo",
+      "left": {
+       "cast": "Frankie",
+       "pose": "shocked",
+       "text": "How did you guess my password?!",
+       "box": [
+        0,
+        640,
+        600,
+        1312
+       ]
+      },
+      "right": {
+       "cast": "Rocky",
+       "pose": "scheming",
+       "flip": true,
+       "text": "You think of me every day."
+      },
+      "screen": [
+       [
+        "Password:",
+        "plain"
+       ],
+       [
+        "RockyIsAnIdiot1",
+        "plain"
+       ],
+       [
+        "ACCEPTED",
+        "ok"
+       ]
+      ],
+      "screen_w": 390,
+      "screen_x": 505
+     }
+    ],
+    "caption": "Frankie has changed it. The new one is also about Rocky.",
+    "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #CodingMemes #BestFriends #FriendshipMemes",
+    "alt": "A startled frog with his hands up and a flattered raccoon beside a laptop. The password on screen is 'RockyIsAnIdiot1', accepted. Frog: 'How did you guess my password?!' Raccoon: 'You think of me every day.'",
+    "send_to": "the friend who is definitely in your password"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-08",
+   "kind": "post",
+   "title": "Who checked it",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "topic": "code",
+   "spec": {
+    "cast": "Ginger",
+    "mood": "Dry",
+    "slides": [
+     {
+      "type": "duo",
+      "left": {
+       "cast": "Ginger",
+       "pose": "facepalm",
+       "text": "AI wrote it.\nWho checked it?"
+      },
+      "right": {
+       "cast": "Coco",
+       "pose": "delighted",
+       "flip": true,
+       "text": "Another AI. They were so nice to each other."
+      },
+      "screen": [
+       [
+        "+4,000 lines",
+        "plain"
+       ],
+       [
+        "Looks great!",
+        "ok"
+       ]
+      ],
+      "screen_w": 350,
+      "screen_x": 520,
+      "tails": [
+       [
+        170,
+        712
+       ],
+       [
+        800,
+        712
+       ]
+      ]
+     }
+    ],
+    "caption": "Production did not agree with either of them.",
+    "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes",
+    "alt": "A cat with a paw over her face and a happy bear eating a burger at a laptop that says '+4,000 lines. Looks great!' Cat: 'AI wrote it. Who checked it?' Bear: 'Another AI. They were so nice to each other.'",
+    "send_to": "the teammate who approves everything"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-09",
+   "kind": "post",
+   "title": "In confidence",
+   "cast": "Leo",
+   "mood": "Pride",
+   "topic": "friends",
+   "spec": {
+    "cast": "Leo",
+    "mood": "Pride",
+    "slides": [
+     {
+      "type": "duo",
+      "left": {
+       "cast": "Pablo",
+       "pose": "wistful",
+       "text": "I told you that in confidence."
+      },
+      "right": {
+       "cast": "Leo",
+       "pose": "proud",
+       "text": "And I repeated it with confidence.",
+       "box": [
+        505,
+        672,
+        1065,
+        1312
+       ]
+      }
+     }
+    ],
+    "caption": "He also added a few details.",
+    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #RelatableMemes #AnimalComics",
+    "alt": "A penguin in a red scarf giving a flat sideways look, and a proud lion punching the air. Penguin: 'I told you that in confidence.' Lion: 'And I repeated it with confidence.'",
+    "send_to": "the friend who cannot keep a secret"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-10",
+   "kind": "post",
+   "title": "Connected, no internet",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "topic": "rizz",
+   "spec": {
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "slides": [
+     {
+      "type": "duo",
+      "scene_set": "flirt",
+      "left": {
+       "cast": "Rocky",
+       "pose": "scheming",
+       "text": "Are you Wi-Fi? I feel a connection."
+      },
+      "right": {
+       "cast": "Ginger",
+       "pose": "deadpan",
+       "flip": true,
+       "text": "Connected. No internet."
+      },
+      "say": [
+       [
+        "left",
+        "Are you Wi-Fi?\nI feel a connection.",
+        168,
+        300,
+        470
+       ],
+       [
+        "right",
+        "Connected.\nNo internet.",
+        424,
+        966,
+        706
+       ]
+      ]
+     }
+    ],
+    "caption": "Ginger has forgotten this network.",
+    "hashtags": "#TheUnfilteredZoo #RizzMemes #PickupLines #ProgrammerHumor #RelatableMemes",
+    "alt": "A smirking raccoon holds out a rose to an unimpressed cat. A full Wi-Fi sign with a red warning mark floats above her. Raccoon: 'Are you Wi-Fi? I feel a connection.' Cat: 'Connected. No internet.'",
+    "send_to": "the friend with confident, terrible pickup lines"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-11",
+   "kind": "post",
+   "title": "Are you asleep",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "topic": "sleepless",
+   "spec": {
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "slides": [
+     {
+      "type": "duo",
+      "scene_set": "shared_bed",
+      "clock": "3:07",
+      "left": {
+       "cast": "Frankie",
+       "pose": "side_eye",
+       "text": "Are you asleep?"
+      },
+      "right": {
+       "cast": "Coco",
+       "pose": "sleepy",
+       "flip": true,
+       "text": "Yes."
+      },
+      "say": [
+       [
+        "left",
+        "Are you asleep?",
+        168,
+        250,
+        360
+       ],
+       [
+        "right",
+        "Yes.",
+        346,
+        900,
+        560
+       ],
+       [
+        "left",
+        "Good. So, in 2019...",
+        508,
+        250,
+        716
+       ]
+      ]
+     }
+    ],
+    "caption": "He said \"you too\" to a waiter. The case remains open.",
+    "hashtags": "#TheUnfilteredZoo #OverthinkingMemes #CantSleep #BestFriends #RelatableMemes",
+    "alt": "3:07 AM. A wide-awake frog and a yawning bear share a bed. Frog: 'Are you asleep?' Bear: 'Yes.' Frog: 'Good. So, in 2019...'",
+    "send_to": "the friend who starts deep talks at 3 AM"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-12",
+   "kind": "post",
+   "title": "The 5 AM grind",
+   "cast": "Leo",
+   "mood": "Pride",
+   "topic": "grind",
+   "spec": {
+    "cast": "Leo",
+    "mood": "Pride",
+    "slides": [
+     {
+      "type": "duo",
+      "scene_set": "wake_up",
+      "clock": "5:00",
+      "left": {
+       "cast": "Pablo",
+       "pose": "wistful",
+       "text": "You woke up at 5 AM? To do what?"
+      },
+      "right": {
+       "cast": "Leo",
+       "pose": "proud",
+       "flip": true,
+       "text": "To tell you."
+      },
+      "say": [
+       [
+        "left",
+        "You woke up at 5 AM?\nTo do what?",
+        168,
+        250,
+        480
+       ],
+       [
+        "right",
+        "To tell you.",
+        470,
+        800,
+        680
+       ]
+      ]
+     }
+    ],
+    "caption": "He was asleep again by 5:20.",
+    "hashtags": "#TheUnfilteredZoo #HustleCulture #MorningRoutine #WorkMemes #RelatableMemes",
+    "alt": "5:00 AM. A half-awake penguin in bed stares at a lion standing beside him, fist in the air. Penguin: 'You woke up at 5 AM? To do what?' Lion: 'To tell you.'",
+    "send_to": "the friend with a morning routine and no off switch"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-13",
+   "kind": "post",
+   "title": "So is a cold",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "topic": "rizz",
+   "spec": {
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "slides": [
+     {
+      "type": "duo",
+      "scene_set": "sniffle",
+      "left": {
+       "cast": "Rocky",
+       "pose": "scheming",
+       "text": "I'm a catch."
+      },
+      "right": {
+       "cast": "Ginger",
+       "pose": "side_eye",
+       "flip": true,
+       "text": "So is a cold."
+      },
+      "say": [
+       [
+        "left",
+        "I'm a catch.",
+        180,
+        290,
+        400
+       ],
+       [
+        "right",
+        "So is a cold.",
+        400,
+        850,
+        630
+       ]
+      ]
+     }
+    ],
+    "caption": "He has been going around.",
+    "hashtags": "#TheUnfilteredZoo #RizzMemes #PickupLines #RelatableMemes #AnimalComics",
+    "alt": "A smirking raccoon offers a rose to a cat who is glaring at him beside a box of tissues. Raccoon: 'I'm a catch.' Cat: 'So is a cold.'",
+    "send_to": "the friend who says it about himself"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-14",
+   "kind": "post",
+   "title": "So weak",
+   "cast": "Coco",
+   "mood": "Wry",
+   "topic": "grind",
+   "spec": {
+    "cast": "Coco",
+    "mood": "Wry",
+    "slides": [
+     {
+      "type": "duo",
+      "scene_set": "bedside",
+      "clock": "5:00",
+      "left": {
+       "cast": "Leo",
+       "pose": "proud",
+       "text": "Sleep is for the weak."
+      },
+      "right": {
+       "cast": "Coco",
+       "pose": "sleepy",
+       "flip": true,
+       "text": "I am so weak."
+      },
+      "say": [
+       [
+        "left",
+        "Sleep is for the weak.",
+        180,
+        260,
+        420
+       ],
+       [
+        "right",
+        "I am so weak.",
+        420,
+        820,
+        650
+       ]
+      ]
+     }
+    ],
+    "caption": "Leo was also weak by 5:20.",
+    "hashtags": "#TheUnfilteredZoo #HustleCulture #SleepMemes #WorkMemes #RelatableMemes",
+    "alt": "5:00 AM. A proud lion with his fist up stands over a bear yawning in bed with a pillow. Lion: 'Sleep is for the weak.' Bear: 'I am so weak.'",
+    "send_to": "the friend who has never seen a sunrise"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-15",
+   "kind": "post",
+   "title": "I need some space",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "topic": "sleepless",
+   "spec": {
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "slides": [
+     {
+      "type": "duo",
+      "scene_set": "bed_laptop",
+      "clock": "3:07",
+      "left": {
+       "cast": "Frankie",
+       "pose": "melting",
+       "text": "Am I overthinking?"
+      },
+      "right": {
+       "text": "I need some space."
+      },
+      "say": [
+       [
+        "left",
+        "Am I overthinking?",
+        180,
+        280,
+        400
+       ],
+       [
+        "right",
+        "I need some space.",
+        420,
+        800,
+        650
+       ]
+      ]
+     }
+    ],
+    "caption": "It was his 412th question tonight.",
+    "hashtags": "#TheUnfilteredZoo #OverthinkingMemes #CantSleep #AIMemes #RelatableMemes",
+    "alt": "3:07 AM. A tired frog with his hood up sits in bed beside a laptop with an exhausted face on its screen. Frog: 'Am I overthinking?' Laptop: 'I need some space.'",
+    "send_to": "the friend who asks AI everything at 3 AM"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-16",
+   "kind": "post",
+   "title": "Halfway",
+   "cast": "Leo",
+   "mood": "Awkward",
+   "topic": "tech",
+   "spec": {
+    "cast": "Leo",
+    "mood": "Awkward",
+    "slides": [
+     {
+      "type": "duo",
+      "scene_set": "dead_laptop",
+      "left": {
+       "cast": "Pablo",
+       "pose": "soft_smile",
+       "text": "Did you turn it off and on again?"
+      },
+      "right": {
+       "cast": "Leo",
+       "pose": "shocked",
+       "flip": true,
+       "text": "Halfway."
+      },
+      "say": [
+       [
+        "left",
+        "Did you turn it off\nand on again?",
+        180,
+        240,
+        490
+       ],
+       [
+        "right",
+        "Halfway.",
+        470,
+        810,
+        660
+       ]
+      ]
+     }
+    ],
+    "caption": "The \"on\" part is now with a specialist.",
+    "hashtags": "#TheUnfilteredZoo #TechMemes #ProgrammerHumor #WorkMemes #RelatableMemes",
+    "alt": "A calm penguin with a mug and a horrified lion either side of a smoking, dead laptop. Penguin: 'Did you turn it off and on again?' Lion: 'Halfway.'",
+    "send_to": "the friend you fix computers for"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-17",
+   "kind": "post",
+   "title": "A reader",
+   "cast": "Coco",
+   "mood": "Wry",
+   "topic": "friends",
+   "spec": {
+    "cast": "Coco",
+    "mood": "Wry",
+    "slides": [
+     {
+      "type": "duo",
+      "scene_set": "left_on_read",
+      "left": {
+       "cast": "Frankie",
+       "pose": "crying",
+       "text": "She left me on read."
+      },
+      "right": {
+       "cast": "Coco",
+       "pose": "delighted",
+       "flip": true,
+       "text": "Aww. A reader."
+      },
+      "say": [
+       [
+        "left",
+        "She left me on read.",
+        180,
+        260,
+        410
+       ],
+       [
+        "right",
+        "Aww. A reader.",
+        420,
+        820,
+        670
+       ]
+      ]
+     }
+    ],
+    "caption": "Coco has asked which books.",
+    "hashtags": "#TheUnfilteredZoo #BestFriends #DatingMemes #RelatableMemes #AnimalComics",
+    "alt": "A tearful frog and a cheerful bear eating a burger either side of a phone showing messages with blue ticks and no reply. Frog: 'She left me on read.' Bear: 'Aww. A reader.'",
+    "send_to": "the friend waiting for a reply"
+   },
    "source": "daily-originals"
   },
   {

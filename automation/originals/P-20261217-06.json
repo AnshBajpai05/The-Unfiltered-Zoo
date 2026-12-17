@@ -1,0 +1,37 @@
+{
+ "id": "P-20261217-06",
+ "kind": "post",
+ "title": "What would you do without me",
+ "cast": "Leo",
+ "mood": "Pride",
+ "topic": "friends",
+ "spec": {
+  "cast": "Leo",
+  "mood": "Pride",
+  "slides": [
+   {
+    "type": "duo",
+    "left": {
+     "cast": "Pablo",
+     "pose": "soft_smile",
+     "text": "What would you do without me?"
+    },
+    "right": {
+     "cast": "Leo",
+     "pose": "smug",
+     "text": "Be on time.",
+     "box": [
+      500,
+      630,
+      1066,
+      1312
+     ]
+    }
+   }
+  ],
+  "caption": "Leo still waited. He would like that noted.",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #RelatableMemes #AnimalComics",
+  "alt": "A smiling penguin in a red scarf holding a hot drink, and a smug lion with crossed arms. Penguin: 'What would you do without me?' Lion: 'Be on time.'",
+  "send_to": "the friend who is 'five minutes away'"
+ }
+}

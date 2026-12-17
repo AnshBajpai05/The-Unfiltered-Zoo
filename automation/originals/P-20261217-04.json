@@ -1,0 +1,42 @@
+{
+ "id": "P-20261217-04",
+ "kind": "post",
+ "title": "Friday deploy",
+ "cast": "Rocky",
+ "mood": "Mischief",
+ "topic": "code",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Mischief",
+  "slides": [
+   {
+    "type": "duo",
+    "left": {
+     "cast": "Ginger",
+     "pose": "deadpan",
+     "text": "You deployed on a Friday evening?"
+    },
+    "right": {
+     "cast": "Rocky",
+     "pose": "scheming",
+     "flip": true,
+     "text": "Relax. You're the one on call."
+    },
+    "screen": [
+     [
+      "DEPLOYED",
+      "ok"
+     ],
+     [
+      "Fri 6:02 PM",
+      "plain"
+     ]
+    ]
+   }
+  ],
+  "caption": "Ginger has muted the group. The alerts have not muted Ginger.",
+  "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes",
+  "alt": "A deadpan orange cat and a smirking raccoon either side of a laptop that says 'Deployed, Fri 6:02 PM'. Cat: 'You deployed on a Friday evening?' Raccoon: 'Relax. You're the one on call.'",
+  "send_to": "the teammate who deploys and leaves"
+ }
+}
