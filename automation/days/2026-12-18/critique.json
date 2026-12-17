@@ -1,0 +1,155 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 9,
+   "surprise": 9,
+   "relatability": 9,
+   "character": 9,
+   "visual": 10,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 9,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Halfway' admits the whole disaster in a word",
+   "surprise": "expected yes or no, got a status report",
+   "relatability": "everyone has been tech support for family",
+   "character": "Leo's pride finally cracks",
+   "visual": "headset, staff badge, soot and smoke tell the whole call",
+   "hook": "the most famous advice in computing",
+   "readability": "setup is eight words, punchline is one",
+   "freshness": "first support-desk joke; both drawings are new remixes",
+   "share": "goes to whoever calls you about computers"
+  },
+  "smile": {
+   "guess": "Yes, it didn't work.",
+   "punchline": "Halfway.",
+   "target": "tech support's favourite question",
+   "rejected": [
+    "It works on my machine. / Ship your machine.",
+    "I fixed the bug. / It's a feature now.",
+    "Who wrote this? / Past me.",
+    "Is it plugged in? / Into what?",
+    "Did you save it? / Emotionally.",
+    "Did you restart it? / It restarted me.",
+    "Is it the cloud? / It's raining.",
+    "Did you try Google? / Google tried me."
+   ],
+   "acting": {
+    "Pablo": "on support with a headset and badge, sipping from his mug, unimpressed",
+    "Leo": "covered in soot, eyes popping, frozen next to the laptop he killed"
+   },
+   "duel": {
+    "against": "P-20261217-08",
+    "wins_because": "one-word punchline instead of nine, and non-coders get it"
+   }
+  },
+  "weakest": "hook",
+  "fix": "none needed: the setup is meant to be the line everyone knows",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 9,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 10,
+   "visual": 10,
+   "hook": 9,
+   "readability": 10,
+   "freshness": 9,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'And miss this?' treats a bad meeting as a show",
+   "surprise": "expected agreement, got an audience member",
+   "relatability": "the email line is said in every office",
+   "character": "Ginger is done, Rocky lives for the chaos",
+   "visual": "popcorn and sunglasses are the punchline before you read it",
+   "hook": "the sentence everyone has muttered in a meeting",
+   "readability": "eight words, two bubbles",
+   "freshness": "first joke about enjoying the mess",
+   "share": "goes to the colleague who lives for meeting drama"
+  },
+  "smile": {
+   "guess": "I know, right?",
+   "punchline": "And miss this?",
+   "target": "pointless meetings",
+   "rejected": [
+    "Let's take this offline. / I was never online.",
+    "Any questions? / Why?",
+    "Can everyone see my screen? / Sadly.",
+    "You're on mute. / On purpose.",
+    "Quick sync? / Define quick.",
+    "Let's circle back. / Let's not.",
+    "Who called this meeting? / We may never know.",
+    "I'll be brief. / You won't."
+   ],
+   "acting": {
+    "Ginger": "slumped behind a giant coffee with a sleep mask on her forehead",
+    "Rocky": "leaning back in sunglasses, eating popcorn, enjoying the show"
+   },
+   "duel": {
+    "against": "P-20261216-01",
+    "wins_because": "one picture instead of three slides, and the popcorn lands before the words do"
+   }
+  },
+  "weakest": "surprise",
+  "fix": "keep the popcorn visible at thumbnail size",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 9,
+   "surprise": 9,
+   "relatability": 9,
+   "character": 10,
+   "visual": 10,
+   "hook": 9,
+   "readability": 10,
+   "freshness": 9,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'A reader' is so kind it hurts",
+   "surprise": "takes 'read' at its sweetest meaning",
+   "relatability": "being left on read is universal",
+   "character": "Coco misses the point with love",
+   "visual": "Coco is literally reading; blanket and broken-heart ice cream sell the tragedy",
+   "hook": "heartbreak in five words",
+   "readability": "eight words, two bubbles",
+   "freshness": "first kind misunderstanding here",
+   "share": "goes to the friend waiting for a reply"
+  },
+  "smile": {
+   "guess": "Forget her, bro.",
+   "punchline": "Aww. A reader.",
+   "target": "the drama of blue ticks",
+   "rejected": [
+    "She left me on read. / At least she can read.",
+    "She said she'd think about it. / She's thinking.",
+    "She's typing. / Since Tuesday.",
+    "We should hang out. / When? / Whoa.",
+    "She said haha. / With how many ha's?",
+    "He said k. / Just k?",
+    "I double texted. / Bravely.",
+    "She liked my story. / Pick a wedding hall."
+   ],
+   "acting": {
+    "Frankie": "wrapped in a blanket, crying into a tub of broken-heart ice cream",
+    "Coco": "in reading glasses with a book, delighted to meet a fellow reader"
+   },
+   "duel": {
+    "against": "P-20261217-09",
+    "wins_because": "a sweet misunderstanding feels fresher than a pun, and it has a heart"
+   }
+  },
+  "weakest": "visual",
+  "fix": "done: the bear now reads a book instead of eating",
+  "round": 1
+ }
+}

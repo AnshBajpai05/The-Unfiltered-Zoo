@@ -1,0 +1,267 @@
+"""Free new poses: redraw the face, outfit and props of a drawing we already own.
+
+No AI service, no credits. Each recipe starts from an approved cut-out in 02_Characters/<Name>/poses and draws
+new eyes, clothes or objects over it in the house style (flat fill, thick ink line), so the character gets a new
+expression and something new to do. Recipes are code, so a new look is a few lines.
+
+    python codes/pose_remix.py            draw every recipe that is missing
+    python codes/pose_remix.py all        redraw every recipe
+
+Each result records how much of the picture changed in 02_Characters/remixes.json. The critic counts a remix as a
+new drawing only when at least 15% of it changed; below that it is still the old one.
+"""
+
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+import skia
+from PIL import Image
+
+import scene_props as sp
+
+ROOT = Path(__file__).resolve().parents[1]
+BOOK = ROOT / "02_Characters" / "remixes.json"
+INK = sp.INK
+WHITE = (255, 252, 244)
+
+
+def path(*pts, close=False):
+    """('m'/'l'/'q'/'c', numbers...) steps to a skia path."""
+    p = skia.Path()
+    for k, *n in pts:
+        {"m": p.moveTo, "l": p.lineTo, "q": p.quadTo, "c": p.cubicTo}[k](*n)
+    if close:
+        p.close()
+    return p
+
+
+def oval(p, cx, cy, rx, ry, rot=0, **k):
+    q = skia.Path()
+    q.addOval(skia.Rect.MakeLTRB(-rx, -ry, rx, ry))
+    q.transform(skia.Matrix().preTranslate(cx, cy).preRotate(rot))
+    p.shape(q, **k)
+
+
+def eye(p, cx, cy, r, look=(0, 0), lid=0.0, lid_fill=None, pupil=.42, w=8, shine=True, bags=None):
+    """One open eye. lid 0..1 closes it from the top; look shifts the pupil; bags draws a tired crease."""
+    p.circle(cx, cy, r, fill=WHITE, width=w)
+    px, py, pr = cx + look[0] * r * .5, cy + look[1] * r * .5, r * pupil
+    p.c.save()
+    clip = skia.Path()
+    clip.addCircle(cx, cy, r - w * .4)
+    p.c.clipPath(clip, skia.ClipOp.kIntersect, True)
+    p.circle(px, py, pr, fill=(30, 18, 12), width=0, line=None)
+    if shine:
+        p.circle(px - pr * .34, py - pr * .36, pr * .34, fill=WHITE, width=0, line=None)
+        p.circle(px + pr * .34, py + pr * .34, pr * .16, fill=WHITE, width=0, line=None)
+    if lid:
+        y = cy - r + 2 * r * lid
+        p.c.drawRect(skia.Rect.MakeLTRB(cx - r, cy - r, cx + r, y), skia.Paint(Color=skia.Color(*lid_fill), AntiAlias=True))
+        p.shape(path(("m", cx - r, y), ("l", cx + r, y)), width=w)
+    p.c.restore()
+    p.circle(cx, cy, r, width=w)
+    if bags:
+        p.shape(path(("m", cx - r * .75, cy + r * 1.22), ("q", cx, cy + r * 1.62, cx + r * .75, cy + r * 1.22)), line=bags, width=w * .75)
+
+
+def steam(p, x, y, s, w):
+    for dx in (-16 * s, 16 * s):
+        p.shape(path(("m", x + dx, y), ("c", x + dx - 22 * s, y - 24 * s, x + dx + 22 * s, y - 44 * s, x + dx, y - 70 * s)), width=w * 2.1)
+        p.shape(path(("m", x + dx, y), ("c", x + dx - 22 * s, y - 24 * s, x + dx + 22 * s, y - 44 * s, x + dx, y - 70 * s)), line=(250, 240, 222), width=w)
+
+
+def tech_support(p, w, h):  # Pablo: calm, headset on, has seen this before
+    cream = (254, 237, 206)
+    oval(p, 432, 420, 112, 64, -8, fill=cream, width=0, line=None)
+    oval(p, 745, 340, 92, 56, -8, fill=cream, width=0, line=None)
+    eye(p, 425, 400, 84, look=(.72, .2), lid=.42, lid_fill=(44, 37, 35), w=13)
+    eye(p, 742, 328, 72, look=(.72, .2), lid=.42, lid_fill=(44, 37, 35), w=13)
+    band = path(("m", 130, 400), ("c", 150, 190, 320, 92, 520, 92), ("c", 720, 92, 872, 190, 908, 356))
+    p.shape(band, width=58)
+    p.shape(band, line=(92, 104, 118), width=32)
+    boom = path(("m", 150, 470), ("c", 190, 620, 380, 590, 520, 540))
+    p.shape(boom, width=26)
+    p.shape(boom, line=(92, 104, 118), width=10)
+    oval(p, 540, 532, 36, 25, -18, fill=(60, 52, 50), width=11)
+    oval(p, 132, 432, 62, 96, 6, fill=(234, 180, 109), width=14)
+    oval(p, 128, 432, 32, 58, 6, fill=(92, 104, 118), width=10)
+    for a, b in (((470, 900), (560, 1010)), ((860, 900), (760, 1010))):  # staff badge on a lanyard
+        q = path(("m", *a), ("l", *b))
+        p.shape(q, width=24)
+        p.shape(q, line=(92, 134, 160), width=10)
+    p.rrect(536, 1004, 784, 1180, 24, fill=(250, 244, 230), width=13)
+    p.rrect(536, 1004, 784, 1060, 24, fill=(92, 134, 160), width=13)
+    p.circle(598, 1118, 30, fill=(234, 180, 109), width=9)
+    for k in (0, 1, 2):
+        p.shape(path(("m", 650, 1092 + k * 27), ("l", 748 - k * 22, 1092 + k * 27)), line=(120, 104, 92), width=10)
+
+
+def blown_up(p, w, h):  # Leo: the laptop won
+    gold = (244, 184, 84)
+    oval(p, 381, 300, 46, 40, 0, fill=gold, width=0, line=None)
+    oval(p, 477, 286, 40, 36, 0, fill=gold, width=0, line=None)
+    eye(p, 372, 292, 56, pupil=.2, w=7, shine=False)
+    eye(p, 484, 276, 49, pupil=.2, w=7, shine=False)
+    soot = (54, 42, 38)
+    for x, y, rx, ry, a in ((300, 372, 44, 26, -20), (430, 222, 42, 20, 8), (545, 372, 26, 34, 10), (250, 520, 66, 36, 24), (560, 520, 54, 32, -30),
+                            (180, 330, 50, 30, -40), (330, 700, 42, 28, 10), (500, 780, 30, 44, 0), (620, 300, 36, 26, 30)):
+        c = skia.Path()
+        c.addOval(skia.Rect.MakeLTRB(-rx, -ry, rx, ry))
+        c.transform(skia.Matrix().preTranslate(x, y).preRotate(a))
+        p.c.drawPath(c, skia.Paint(Color=skia.Color(*soot, 165), AntiAlias=True, MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 7)))
+    for x, y, r in ((200, 96, 30), (238, 46, 40), (178, 18, 26), (398, 70, 26), (430, 24, 34)):
+        p.circle(x, y, r, fill=(190, 182, 176), width=6)
+
+
+def bookworm(p, w, h):  # Coco: reading glasses and a book instead of the burger
+    fur = (203, 134, 78)
+    oval(p, 215, 220, 50, 32, -22, fill=fur, width=0, line=None)
+    oval(p, 405, 158, 38, 22, 16, fill=fur, width=0, line=None)
+    eye(p, 214, 218, 33, look=(.45, .5), pupil=.64, w=6)
+    eye(p, 408, 160, 28, look=(0, .6), pupil=.64, w=6)
+    for x, y, r in ((214, 218, 56), (408, 160, 49)):
+        p.circle(x, y, r, width=17)
+        p.circle(x, y, r, line=(176, 62, 54), width=8)
+    for q in (path(("m", 266, 198), ("q", 306, 128, 360, 152)), path(("m", 160, 234), ("l", 108, 226))):
+        p.shape(q, width=17)
+        p.shape(q, line=(176, 62, 54), width=8)
+    cover = path(("m", 286, 240), ("q", 376, 200, 450, 236), ("q", 520, 188, 612, 214), ("l", 618, 398), ("q", 530, 378, 456, 420), ("q", 384, 386, 296, 414), close=True)
+    p.shape(cover, fill=(88, 120, 138), width=10)
+    p.shape(path(("m", 450, 236), ("l", 456, 418)), width=8)
+    sp.heart(p, 534, 326, 1.7, fill=(236, 206, 150))
+    p.shape(path(("m", 334, 300), ("l", 414, 296)), line=(236, 206, 150), width=9)
+    p.shape(path(("m", 336, 330), ("l", 398, 328)), line=(236, 206, 150), width=9)
+    for x, y, a in ((296, 356, 12), (612, 336, -12)):
+        oval(p, x, y, 40, 50, a, fill=fur, width=10)
+        for k in (-14, 8):
+            p.shape(path(("m", x - 24 if x > 450 else x + 24, y + k), ("l", x - 4 if x > 450 else x + 4, y + k - 2)), width=7)
+
+
+def heartbroken(p, w, h):  # Frankie: blanket cape, ice cream, full tears
+    for x, y, n in ((256, 420, 150), (764, 338, 190)):  # tears that mean it
+        t = path(("m", x - 34, y - 8), ("c", x - 46, y + n * .4, x - 34, y + n * .7, x - 40, y + n), ("c", x - 42, y + n + 46, x + 36, y + n + 46, x + 34, y + n),
+                 ("c", x + 26, y + n * .7, x + 40, y + n * .4, x + 34, y - 8), close=True)
+        p.shape(t, fill=(176, 220, 242), width=9, line=(84, 138, 176))
+        p.shape(path(("m", x - 12, y + 30), ("q", x - 18, y + n * .5, x - 12, y + n * .8)), line=(232, 246, 252), width=10)
+    rug, dark = (206, 120, 104), (178, 94, 82)
+    body = path(("m", 120, 560), ("c", 250, 640, 380, 650, 470, 720), ("c", 560, 650, 660, 620, 770, 540), ("c", 900, 660, 900, 1100, 880, 1392),
+                ("q", 450, 1440, 20, 1392), ("c", 0, 1100, 0, 680, 120, 560), close=True)
+    p.shape(body, fill=rug, width=14)
+    p.c.save()
+    p.c.clipPath(body, skia.ClipOp.kIntersect, True)
+    for k in range(-6, 14):
+        p.shape(path(("m", k * 110, 500), ("l", k * 110 + 260, 1440)), line=dark, width=12)
+        p.shape(path(("m", k * 110 + 260, 500), ("l", k * 110, 1440)), line=dark, width=12)
+    p.c.restore()
+    p.shape(body, width=14)
+    p.shape(path(("m", 470, 720), ("c", 476, 960, 450, 1180, 470, 1412)), width=12)
+    tub = path(("m", 318, 828), ("l", 640, 828), ("l", 604, 1096), ("l", 354, 1096), close=True)
+    for x, r, c in ((390, 70, (250, 214, 220)), (486, 84, (252, 240, 214)), (576, 66, (190, 224, 196))):
+        p.circle(x, 818, r, fill=c, width=12)
+    spoon = path(("m", 590, 800), ("l", 700, 628))
+    p.shape(spoon, width=34)
+    p.shape(spoon, line=(206, 206, 210), width=14)
+    oval(p, 712, 610, 34, 48, 32, fill=(206, 206, 210), width=12)
+    p.shape(tub, fill=(126, 176, 188), width=14)
+    p.rrect(296, 806, 662, 858, 20, fill=(248, 236, 212), width=13)
+    sp.heart(p, 478, 1000, 2.5, fill=(226, 86, 78))
+    p.shape(path(("m", 478, 944), ("l", 462, 972), ("l", 492, 992), ("l", 474, 1026)), line=(255, 244, 226), width=9)
+    for x, a in ((316, 16), (642, -16)):
+        oval(p, x, 968, 58, 74, a, fill=(183, 205, 84), width=13)
+        for k in (-26, 4):
+            p.shape(path(("m", x + (36 if x < 478 else -36), 968 + k), ("l", x + (4 if x < 478 else -4), 964 + k)), width=9)
+
+
+def no_sleep(p, w, h):  # Ginger: sleep mask up, eye bags, one enormous coffee
+    fur, lid = (246, 158, 62), (228, 138, 50)
+    oval(p, 248, 268, 78, 46, -6, fill=fur, width=0, line=None)
+    oval(p, 424, 226, 72, 44, -8, fill=fur, width=0, line=None)
+    eye(p, 246, 262, 52, look=(.1, .4), lid=.5, lid_fill=lid, pupil=.34, w=7, shine=False, bags=(186, 98, 44))
+    eye(p, 420, 222, 48, look=(.1, .4), lid=.34, lid_fill=lid, pupil=.34, w=7, shine=False, bags=(186, 98, 44))
+    strap = path(("m", 92, 190), ("q", 300, 60, 478, 128))
+    p.shape(strap, width=22)
+    p.shape(strap, line=(96, 92, 138), width=10)
+    mask = path(("m", 168, 146), ("c", 190, 78, 290, 70, 318, 106), ("c", 356, 62, 444, 72, 446, 124), ("c", 446, 176, 372, 178, 330, 146), ("c", 300, 196, 168, 210, 168, 146), close=True)
+    p.shape(mask, fill=(120, 116, 168), width=8)
+    for x, y in ((236, 138), (388, 122)):
+        p.shape(path(("m", x - 28, y), ("q", x, y + 26, x + 28, y - 4)), line=(244, 234, 250), width=7)
+    p.rrect(196, 486, 440, 700, 26, fill=(250, 240, 222), width=9)
+    p.shape(path(("m", 440, 540), ("c", 520, 530, 520, 660, 440, 650)), width=34)
+    p.shape(path(("m", 440, 540), ("c", 520, 530, 520, 660, 440, 650)), line=(250, 240, 222), width=17)
+    oval(p, 318, 490, 120, 24, 0, fill=(92, 56, 34), width=9)
+    steam(p, 318, 462, .9, 8)
+    for x, a in ((206, 14), (428, -14)):
+        oval(p, x, 600, 36, 44, a, fill=(255, 246, 224), width=8)
+        for k in (-12, 10):
+            p.shape(path(("m", x + (20 if x < 318 else -20), 600 + k), ("l", x + (2 if x < 318 else -2), 598 + k)), width=5)
+
+
+def too_cool(p, w, h):  # Rocky: sunglasses, popcorn, here for the drama
+    for q in (path(("m", 300, 170), ("l", 452, 152), ("l", 448, 208), ("q", 440, 262, 382, 266), ("q", 318, 266, 304, 218), close=True),
+              path(("m", 474, 148), ("l", 610, 124), ("l", 606, 172), ("q", 596, 224, 544, 230), ("q", 488, 234, 478, 196), close=True)):
+        p.shape(q, fill=(28, 24, 30), width=8)
+    p.shape(path(("m", 450, 166), ("l", 476, 162)), width=14)
+    p.shape(path(("m", 300, 182), ("l", 214, 176)), width=13)
+    for x, y in ((334, 190), (504, 162)):
+        p.shape(path(("m", x, y), ("l", x + 34, y + 44)), line=(150, 160, 190), width=10)
+    for x, y, r in ((424, 432, 27), (468, 414, 31), (516, 418, 29), (556, 436, 25), (446, 394, 24), (498, 384, 25), (594, 340, 20), (410, 350, 17)):
+        p.circle(x, y, r, fill=(255, 244, 206), width=6)
+        p.circle(x - r * .2, y + r * .1, r * .3, fill=(246, 212, 132), width=0, line=None)
+    tub = path(("m", 398, 440), ("l", 586, 440), ("l", 560, 620), ("l", 424, 620), close=True)
+    p.shape(tub, fill=(250, 240, 222), width=7)
+    p.c.save()
+    p.c.clipPath(tub, skia.ClipOp.kIntersect, True)
+    for k in range(4):
+        x = 412 + k * 48
+        p.shape(path(("m", x, 436), ("l", x + 24, 436), ("l", x + 20, 624), ("l", x + 6, 624), close=True), fill=(206, 66, 58), width=0, line=None)
+    p.c.restore()
+    p.shape(tub, width=7)
+    for x, a in ((406, 20), (580, -20)):
+        oval(p, x, 530, 27, 36, a, fill=(80, 68, 64), width=6)
+
+
+RECIPES = {  # new file: (character, base drawing, recipe)
+    "Pablo/deadpan_F": ("soft_smile_F", tech_support),
+    "Leo/shocked_F_2": ("shocked_F", blown_up),
+    "Coco/soft_smile_F": ("delighted_F", bookworm),
+    "Frankie/crying_F_2": ("crying_F", heartbroken),
+    "Ginger/sleepy_F": ("side_eye_F", no_sleep),
+    "Rocky/smug_F": ("laughing_F", too_cool),
+}
+
+
+def make(key):
+    name, stem = key.split("/")
+    base, recipe = RECIPES[key]
+    folder = ROOT / "02_Characters" / name / "poses"
+    src = Image.open(folder / f"{base}.png").convert("RGBA")
+    pad = 70  # room for hats, smoke and headsets above the drawing
+    page = Image.new("RGBA", (src.width + 2 * pad, src.height + pad), (0, 0, 0, 0))
+    page.paste(src, (pad, pad))
+    pen = sp.Pen(page.width, page.height)
+    pen.c.translate(pad, pad)
+    recipe(pen, src.width, src.height)
+    out = Image.alpha_composite(page, pen.image())
+    a, b = (np.asarray(x.convert("RGBA")).astype(int) for x in (page, out))
+    body = (a[..., 3] > 128) | (b[..., 3] > 128)
+    changed = float(((np.abs(a - b).sum(-1) > 60) & body).sum() / body.sum())
+    box = out.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
+    bottom = box[3] if out.getchannel("A").crop((0, out.height - 4, out.width, out.height)).getbbox() is None else out.height
+    out.crop((box[0], box[1], box[2], bottom)).save(folder / f"{stem}.png")
+    return {"base": f"{base}.png", "changed": round(changed, 3)}
+
+
+def main(force=False):
+    book = json.loads(BOOK.read_text()) if BOOK.exists() else {}
+    for key in RECIPES:
+        name, stem = key.split("/")
+        if force or not (ROOT / "02_Characters" / name / "poses" / f"{stem}.png").exists():
+            book[f"{key}.png"] = make(key)
+            print(key, book[f"{key}.png"])
+    BOOK.write_text(json.dumps(book, indent=1) + "\n")
+
+
+if __name__ == "__main__":
+    main("all" in sys.argv[1:])

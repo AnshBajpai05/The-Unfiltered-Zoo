@@ -1,0 +1,44 @@
+{
+ "cast": "Leo",
+ "mood": "Awkward",
+ "slides": [
+  {
+   "type": "duo",
+   "scene_set": "dead_laptop",
+   "left": {
+    "cast": "Pablo",
+    "pose": "deadpan_F",
+    "text": "Did you turn it off and on again?"
+   },
+   "right": {
+    "cast": "Leo",
+    "pose": "shocked_F_2",
+    "flip": true,
+    "text": "Halfway."
+   },
+   "say": [
+    [
+     "left",
+     "Did you turn it off\nand on again?",
+     180,
+     240,
+     490
+    ],
+    [
+     "right",
+     "Halfway.",
+     440,
+     830,
+     610
+    ]
+   ]
+  }
+ ],
+ "caption": "The \"on\" part is now with a specialist.",
+ "hashtags": "#TheUnfilteredZoo #TechMemes #ProgrammerHumor #WorkMemes #RelatableMemes",
+ "alt": "A penguin in a support headset, holding a mug, and a lion covered in soot beside a smoking, dead laptop. Penguin: 'Did you turn it off and on again?' Lion: 'Halfway.'",
+ "send_to": "the friend you fix computers for",
+ "id": "P-20261217-16",
+ "title": "Halfway",
+ "lead": "Leo"
+}

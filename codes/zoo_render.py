@@ -615,7 +615,8 @@ def duo_cast(slide):
         who = slide.get(side)
         if not who or not who.get('cast'):
             continue  # the other half of the exchange is an object, such as the laptop
-        pose = next((p for p in post_art.library(who['cast']) if Path(p['path']).stem.startswith(who['pose'] + '_')), None)
+        poses = {Path(p['path']).stem: p for p in post_art.library(who['cast'])}
+        pose = poses.get(who['pose']) or next((p for stem, p in poses.items() if stem.startswith(who['pose'] + '_')), None)
         if not pose:
             raise ValueError(f"{who['cast']} has no {who['pose']} pose yet")
         art = Image.open(pose['path']).convert('RGBA')

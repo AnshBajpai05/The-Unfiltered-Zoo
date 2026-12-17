@@ -1,0 +1,26 @@
+{
+ "Pablo/deadpan_F.png": {
+  "base": "soft_smile_F.png",
+  "changed": 0.161
+ },
+ "Leo/shocked_F_2.png": {
+  "base": "shocked_F.png",
+  "changed": 0.171
+ },
+ "Coco/soft_smile_F.png": {
+  "base": "delighted_F.png",
+  "changed": 0.283
+ },
+ "Frankie/crying_F_2.png": {
+  "base": "crying_F.png",
+  "changed": 0.658
+ },
+ "Ginger/sleepy_F.png": {
+  "base": "side_eye_F.png",
+  "changed": 0.271
+ },
+ "Rocky/smug_F.png": {
+  "base": "laughing_F.png",
+  "changed": 0.202
+ }
+}

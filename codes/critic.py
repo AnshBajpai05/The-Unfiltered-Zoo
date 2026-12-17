@@ -77,6 +77,17 @@ def smile_test(spec, crit):
     return why
 
 
+MIN_CHANGED = .15  # a remix (codes/pose_remix.py) must redraw this much to count as a new drawing
+
+
+def drawing(cast, art):
+    """Which drawing this really is: a remix that barely changed its base is still the base."""
+    kind, _, rest = art.partition(":")
+    name = rest.split(":")[0]
+    r = load(ROOT / "02_Characters" / "remixes.json", {}).get(f"{cast}/{name}")
+    return f"{kind}:{r['base']}" if r and r["changed"] < MIN_CHANGED else f"{kind}:{name}"
+
+
 def facts(date, auto=AUTO):
     folder = Path(auto) / "days" / date
     choices = load(folder / "art_choices.json", {"posts": {}, "history_before": {}})
@@ -115,10 +126,10 @@ def facts(date, auto=AUTO):
                 continue
             if ch.get("duo"):  # two characters in one frame: check each drawing on its own
                 for u in ch["duo"]:
-                    pose = u["art"].split(":")[:2]
-                    if any(r["art"].split(":")[:2] == pose for r in before.get(u["cast"], [])[-8:]):
+                    pose = drawing(u["cast"], u["art"])
+                    if any(drawing(u["cast"], r["art"]) == pose for r in before.get(u["cast"], [])[-8:]):
                         block.append(f"slide {i}: {u['cast']} repeats a recent drawing ({u['art']})")
-                    if any(a.split(":")[:2] == pose for a in seen_today.setdefault(u["cast"], [])):
+                    if any(drawing(u["cast"], a) == pose for a in seen_today.setdefault(u["cast"], [])):
                         block.append(f"slide {i}: {u['cast']} uses the same pose twice today ({u['art']})")
                     seen_today[u["cast"]].append(u["art"])
                 continue

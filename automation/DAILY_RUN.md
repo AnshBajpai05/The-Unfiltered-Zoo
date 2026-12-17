@@ -83,7 +83,7 @@ python codes/daily.py art $DATE        # draws each slide's scene note in the ch
 
 Open every new `automation/days/$DATE/art/*.jpg`. If one is off-model (wrong species or colours, extra limbs, text in the image), delete it and remove that slide's `scene_art` line. Then grow the pose library with what's left: `python codes/pose_maker.py`. Open each new `02_Characters/*/poses/*.png` and delete any off-model ones. If the quota is used up or the Space can't be reached, carry on; the renderer falls back to poses, then to the poster.
 
-**No new art today?** Don't force a picture-dependent idea through with the plain poster. Build the post around what exists, the way 14 Dec did: list `02_Characters/*/poses/`, skip every pose already in that character's last 8 looks in `automation/art_history.json`, and write a short sequence where the change of face *is* the punchline (smug, then shocked). A `"type": "chat"` slide with all six characters also works without poses. Move the displaced idea to a later date in `automation/schedule.json` so it isn't lost.
+**No new art today?** First try a free remix: add a recipe to `codes/pose_remix.py` (new face, outfit or prop that acts out the line), run `python codes/pose_remix.py`, and open the result. Don't force a picture-dependent idea through with the plain poster. Build the post around what exists, the way 14 Dec did: list `02_Characters/*/poses/`, skip every pose already in that character's last 8 looks in `automation/art_history.json`, and write a short sequence where the change of face *is* the punchline (smug, then shocked). A `"type": "chat"` slide with all six characters also works without poses. Move the displaced idea to a later date in `automation/schedule.json` so it isn't lost.
 
 ### 5. Render and check
 

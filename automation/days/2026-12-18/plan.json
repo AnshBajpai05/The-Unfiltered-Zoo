@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261217-16",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-16",
+    "kind": "post",
+    "title": "Halfway",
+    "cast": "Leo",
+    "mood": "Awkward",
+    "topic": "tech",
+    "spec": {
+     "cast": "Leo",
+     "mood": "Awkward",
+     "slides": [
+      {
+       "type": "duo",
+       "scene_set": "dead_laptop",
+       "left": {
+        "cast": "Pablo",
+        "pose": "deadpan_F",
+        "text": "Did you turn it off and on again?"
+       },
+       "right": {
+        "cast": "Leo",
+        "pose": "shocked_F_2",
+        "flip": true,
+        "text": "Halfway."
+       },
+       "say": [
+        [
+         "left",
+         "Did you turn it off\nand on again?",
+         180,
+         240,
+         490
+        ],
+        [
+         "right",
+         "Halfway.",
+         440,
+         830,
+         610
+        ]
+       ]
+      }
+     ],
+     "caption": "The \"on\" part is now with a specialist.",
+     "hashtags": "#TheUnfilteredZoo #TechMemes #ProgrammerHumor #WorkMemes #RelatableMemes",
+     "alt": "A penguin in a support headset, holding a mug, and a lion covered in soot beside a smoking, dead laptop. Penguin: 'Did you turn it off and on again?' Lion: 'Halfway.'",
+     "send_to": "the friend you fix computers for"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "P-20261217-18",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-18",
+    "kind": "post",
+    "title": "And miss this",
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "topic": "work",
+    "spec": {
+     "cast": "Rocky",
+     "mood": "Mischief",
+     "slides": [
+      {
+       "type": "duo",
+       "left": {
+        "cast": "Ginger",
+        "pose": "sleepy_F",
+        "text": "This could've been an email.",
+        "box": [
+         10,
+         600,
+         540,
+         1312
+        ]
+       },
+       "right": {
+        "cast": "Rocky",
+        "pose": "smug_F",
+        "flip": true,
+        "text": "And miss this?",
+        "box": [
+         486,
+         770,
+         1076,
+         1312
+        ]
+       },
+       "say": [
+        [
+         "left",
+         "This could've\nbeen an email.",
+         180,
+         250,
+         490
+        ],
+        [
+         "right",
+         "And miss this?",
+         450,
+         820,
+         680
+        ]
+       ]
+      }
+     ],
+     "caption": "Hour three. Rocky has asked a follow-up question.",
+     "hashtags": "#TheUnfilteredZoo #CorporateMemes #OfficeHumor #WorkMemes #MeetingMemes",
+     "alt": "An exhausted cat with a sleep mask on her forehead and a giant coffee, next to a raccoon in sunglasses eating popcorn. Cat: 'This could've been an email.' Raccoon: 'And miss this?'",
+     "send_to": "the colleague who enjoys a messy meeting"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "P-20261217-17",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-17",
+    "kind": "post",
+    "title": "A reader",
+    "cast": "Coco",
+    "mood": "Wry",
+    "topic": "friends",
+    "spec": {
+     "cast": "Coco",
+     "mood": "Wry",
+     "slides": [
+      {
+       "type": "duo",
+       "scene_set": "left_on_read",
+       "left": {
+        "cast": "Frankie",
+        "pose": "crying_F_2",
+        "text": "She left me on read."
+       },
+       "right": {
+        "cast": "Coco",
+        "pose": "soft_smile_F",
+        "flip": true,
+        "text": "Aww. A reader."
+       },
+       "say": [
+        [
+         "left",
+         "She left me on read.",
+         180,
+         260,
+         410
+        ],
+        [
+         "right",
+         "Aww. A reader.",
+         420,
+         820,
+         670
+        ]
+       ]
+      }
+     ],
+     "caption": "Coco has asked which books.",
+     "hashtags": "#TheUnfilteredZoo #BestFriends #DatingMemes #RelatableMemes #AnimalComics",
+     "alt": "A tearful frog wrapped in a blanket with a tub of ice cream, and a cheerful bear in reading glasses holding a book. Between them, a phone with blue ticks and no reply. Frog: 'She left me on read.' Bear: 'Aww. A reader.'",
+     "send_to": "the friend waiting for a reply"
+    },
+    "source": "daily-originals"
+   }
+  }
+ ]
+}

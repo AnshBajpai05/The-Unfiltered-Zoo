@@ -23,6 +23,12 @@
    "layout": "duo",
    "expr": "proud",
    "key": "2026-12-17_post_2_P-20261217-14#1"
+  },
+  {
+   "art": "pose:shocked_F_2.png:m",
+   "layout": "duo",
+   "expr": "shocked_F_2",
+   "key": "2026-12-18_post_1_P-20261217-16#1"
   }
  ],
  "Coco": [
@@ -43,6 +49,12 @@
    "layout": "duo",
    "expr": "sleepy",
    "key": "2026-12-17_post_2_P-20261217-14#1"
+  },
+  {
+   "art": "pose:soft_smile_F.png:m",
+   "layout": "duo",
+   "expr": "soft_smile_F",
+   "key": "2026-12-18_post_3_P-20261217-17#1"
   }
  ],
  "Frankie": [
@@ -105,6 +117,12 @@
    "layout": "duo",
    "expr": "melting",
    "key": "2026-12-17_post_3_P-20261217-15#1"
+  },
+  {
+   "art": "pose:crying_F_2.png:n",
+   "layout": "duo",
+   "expr": "crying_F_2",
+   "key": "2026-12-18_post_3_P-20261217-17#1"
   }
  ],
  "Rocky": [
@@ -137,6 +155,12 @@
    "layout": "duo",
    "expr": "scheming",
    "key": "2026-12-17_post_1_P-20261217-13#1"
+  },
+  {
+   "art": "pose:smug_F.png:m",
+   "layout": "duo",
+   "expr": "smug_F",
+   "key": "2026-12-18_post_2_P-20261217-18#1"
   }
  ],
  "Ginger": [
@@ -169,6 +193,12 @@
    "layout": "duo",
    "expr": "side_eye",
    "key": "2026-12-17_post_1_P-20261217-13#1"
+  },
+  {
+   "art": "pose:sleepy_F.png:n",
+   "layout": "duo",
+   "expr": "sleepy_F",
+   "key": "2026-12-18_post_2_P-20261217-18#1"
   }
  ],
  "Pablo": [
@@ -189,6 +219,12 @@
    "layout": "side",
    "expr": "soft_smile",
    "key": "2026-12-15_post_2_Z083#3"
+  },
+  {
+   "art": "pose:deadpan_F.png:n",
+   "layout": "duo",
+   "expr": "deadpan_F",
+   "key": "2026-12-18_post_1_P-20261217-16#1"
   }
  ]
 }

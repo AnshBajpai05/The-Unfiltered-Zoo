@@ -1,0 +1,60 @@
+{
+ "id": "P-20261217-18",
+ "kind": "post",
+ "title": "And miss this",
+ "cast": "Rocky",
+ "mood": "Mischief",
+ "topic": "work",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Mischief",
+  "slides": [
+   {
+    "type": "duo",
+    "left": {
+     "cast": "Ginger",
+     "pose": "sleepy_F",
+     "text": "This could've been an email.",
+     "box": [
+      10,
+      600,
+      540,
+      1312
+     ]
+    },
+    "right": {
+     "cast": "Rocky",
+     "pose": "smug_F",
+     "flip": true,
+     "text": "And miss this?",
+     "box": [
+      486,
+      770,
+      1076,
+      1312
+     ]
+    },
+    "say": [
+     [
+      "left",
+      "This could've\nbeen an email.",
+      180,
+      250,
+      490
+     ],
+     [
+      "right",
+      "And miss this?",
+      450,
+      820,
+      680
+     ]
+    ]
+   }
+  ],
+  "caption": "Hour three. Rocky has asked a follow-up question.",
+  "hashtags": "#TheUnfilteredZoo #CorporateMemes #OfficeHumor #WorkMemes #MeetingMemes",
+  "alt": "An exhausted cat with a sleep mask on her forehead and a giant coffee, next to a raccoon in sunglasses eating popcorn. Cat: 'This could've been an email.' Raccoon: 'And miss this?'",
+  "send_to": "the colleague who enjoys a messy meeting"
+ }
+}

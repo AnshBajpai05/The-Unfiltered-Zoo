@@ -78,6 +78,13 @@ class CriticTest(unittest.TestCase):
         (self.day / "post_1.json").write_text(json.dumps(spec))
         self.assertTrue(any("one picture" in b for b in critic.facts("2030-01-01", self.auto)["post_1"]["blockers"]))
 
+    def test_a_barely_changed_remix_is_the_old_drawing(self):
+        book = {"Leo/smug_F_9.png": {"base": "smug_F.png", "changed": .05}, "Leo/smug_F_8.png": {"base": "smug_F.png", "changed": .4}}
+        real, critic.load = critic.load, lambda p, default=None: book
+        self.addCleanup(setattr, critic, "load", real)
+        self.assertEqual(critic.drawing("Leo", "pose:smug_F_9.png:n"), "pose:smug_F.png")
+        self.assertEqual(critic.drawing("Leo", "pose:smug_F_8.png:m"), "pose:smug_F_8.png")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,44 @@
+{
+ "cast": "Coco",
+ "mood": "Wry",
+ "slides": [
+  {
+   "type": "duo",
+   "scene_set": "left_on_read",
+   "left": {
+    "cast": "Frankie",
+    "pose": "crying_F_2",
+    "text": "She left me on read."
+   },
+   "right": {
+    "cast": "Coco",
+    "pose": "soft_smile_F",
+    "flip": true,
+    "text": "Aww. A reader."
+   },
+   "say": [
+    [
+     "left",
+     "She left me on read.",
+     180,
+     260,
+     410
+    ],
+    [
+     "right",
+     "Aww. A reader.",
+     420,
+     820,
+     670
+    ]
+   ]
+  }
+ ],
+ "caption": "Coco has asked which books.",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #DatingMemes #RelatableMemes #AnimalComics",
+ "alt": "A tearful frog wrapped in a blanket with a tub of ice cream, and a cheerful bear in reading glasses holding a book. Between them, a phone with blue ticks and no reply. Frog: 'She left me on read.' Bear: 'Aww. A reader.'",
+ "send_to": "the friend waiting for a reply",
+ "id": "P-20261217-17",
+ "title": "A reader",
+ "lead": "Coco"
+}

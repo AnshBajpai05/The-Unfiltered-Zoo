@@ -87,6 +87,7 @@ The creator asked for jokes that "bring a smile", after sets this critic would h
 | 17 Dec | The password, Who checked it, In confidence | "Improve the jokes"; poses didn't match |
 | 17 Dec | Connected no internet, 5 AM grind, Are you asleep | Approved, then "level up on jokes" |
 | 17 Dec | So is a cold, So weak, I need some space | Approved: "Good job" |
+| 17 Dec | Halfway, And miss this, A reader (18 Dec set, remixed poses) | Approved first time |
 
 ## 3. Rules that keep the critic honest
 
@@ -102,7 +103,7 @@ The creator asked for jokes that "bring a smile", after sets this critic would h
 | Fact | Effect |
 | --- | --- |
 | Text overflowed, caption or alt missing, logo missing | **Blocker** |
-| A character repeats one of its last 8 looks | **Blocker** |
+| A character repeats one of its last 8 looks (a remix with under 15% changed counts as its base drawing) | **Blocker** |
 | A character's plain poster appears on more than one slide in a day, in any crop | **Blocker** |
 | Cluster of 3+ images with no theme title | **Blocker** |
 | Picture is the plain poster (no pose or scene art) | Visual storytelling ≤ 6 |
