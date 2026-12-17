@@ -1,0 +1,27 @@
+{
+ "cast": "Pablo",
+ "mood": "Hope",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Pablo",
+   "pose": "delighted_F",
+   "lines": [
+    "Who do you text first",
+    "when something good happens?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. Go on.",
+   "logo": "bar_right",
+   "tone": "sage"
+  }
+ ],
+ "caption": "You thought of a name. They'd like to know.",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #SendThisToThem #GoodNews",
+ "alt": "A penguin with sparkling eyes and confetti around him holds up a phone that says 'Guess what!!'. Text: 'Who do you text first when something good happens?'",
+ "send_to": "the first person who hears your good news",
+ "id": "P-20261217-22",
+ "title": "Who hears it first",
+ "lead": "Pablo"
+}

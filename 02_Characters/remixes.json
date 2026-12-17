@@ -46,5 +46,9 @@
  "Coco/delighted_F_2.png": {
   "base": "delighted_F.png",
   "changed": 0.205
+ },
+ "Ginger/deadpan_F_3.png": {
+  "base": "deadpan_F.png",
+  "changed": 0.365
  }
 }

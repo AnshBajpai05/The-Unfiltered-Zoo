@@ -1,0 +1,150 @@
+{
+ "post_1": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 9
+  },
+  "reasons": {
+   "relatability": "'Who do you text first when something good happens?' brings one name up in a second",
+   "share": "sent straight to that person; the bar says 'Send it to them. Go on.'",
+   "character": "Pablo's wide-eyed delight and the phone reading 'GUESS WHAT!!'",
+   "visual": "confetti and the held phone act out the good news; a new remix",
+   "hook": "a plain question with a name attached stops a thumb",
+   "restraint": "no moral; the reader answers in their head",
+   "readability": "two big lines on sage paper, character clear of the text",
+   "freshness": "first question post; logo bottom right, unlike today's other two"
+  },
+  "name": {
+   "answers": [
+    "best friend",
+    "mum",
+    "sibling",
+    "partner",
+    "oldest school friend"
+   ],
+   "feels": "They'd be glad to learn they are the first person you want to tell.",
+   "rejected": [
+    "Who knows you best?",
+    "Who would you call at 3 AM?",
+    "Who made you laugh this week?",
+    "Who do you owe a message?",
+    "Who would come if you asked?",
+    "Who remembers your birthday first?",
+    "Who do you miss most?",
+    "Who was there at the start?"
+   ]
+  },
+  "weakest": "hook",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 9,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 10,
+   "visual": 9,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 9,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'I tolerate you' on an official certificate: cold wording hiding real affection",
+   "surprise": "expected a thank-you, got 'tolerated, keep for your records'",
+   "relatability": "everyone has a friend they'd only ever say this to as a joke",
+   "character": "Ginger in reading glasses, understating love as tolerance",
+   "visual": "framed 'TOLERATED' certificate and glasses carry the second laugh",
+   "hook": "'This is to confirm that I tolerate you.' is a clear thumb-stopper",
+   "readability": "four lines, last two on a brush stroke, certificate legible",
+   "freshness": "first certificate notice; logo at top",
+   "share": "goes to the friend you love and would never tell"
+  },
+  "smile": {
+   "guess": "I appreciate you.",
+   "punchline": "Please keep this for your records.",
+   "target": "official confirmation letters",
+   "rejected": [
+    "This is to confirm we are friends. Terms apply.",
+    "You are approved as my friend. Appeals are not accepted.",
+    "Receipt: one friendship, no refunds.",
+    "Reminder: I like you. This is your only reminder.",
+    "I am contractually obliged to like you.",
+    "Your friendship has been renewed for another year.",
+    "I would answer your call. Do not test it.",
+    "You are my emergency contact. Do not make it an emergency."
+   ],
+   "acting": {
+    "Ginger": "holding up her framed 'TOLERATED' certificate, glasses on, eyes half-lidded at the reader"
+   },
+   "duel": {
+    "against": "P-20261217-08",
+    "wins_because": "a message you can send as is, and the formal voice is the joke"
+   }
+  },
+  "weakest": "surprise",
+  "fix": "none needed; already booked on Instagram",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 9,
+   "surprise": 9,
+   "relatability": 9,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 9,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'3. Why us?' answered with 'Which one is this?' admits she has applied to everywhere",
+   "surprise": "expected 'money' or 'passion', got a cat who has lost track of the company",
+   "relatability": "anyone who has applied through eleven portals knows this",
+   "character": "Ginger understates: no rant, just a flat question over a tired face",
+   "visual": "new remix: heavy lids, eye bags and a laptop wall, so the tiredness adds a second laugh",
+   "hook": "'1. Upload CV. 2. Retype CV.' is a thumb-stopper for job seekers",
+   "readability": "form in big type, punchline alone on its own line, cat clear of the text",
+   "freshness": "first job-portal joke this week; new Ginger drawing, new layout",
+   "share": "goes to anyone with eleven portal passwords"
+  },
+  "smile": {
+   "guess": "Money.",
+   "punchline": "Which one is this?",
+   "target": "job portals and their 'why us?' questions",
+   "rejected": [
+    "Rent.",
+    "Passion.",
+    "Because you were first.",
+    "Please see attached CV.",
+    "See attached.",
+    "I'll tell you in the interview. If there is one.",
+    "Same reason as the other ten.",
+    "Is this the one with the bean bags?",
+    "Your logo is nice.",
+    "Tab seven."
+   ],
+   "acting": {
+    "Ginger": "slumped behind her laptop, eyes half shut, paws on the keys, typing her answer without looking"
+   },
+   "duel": {
+    "against": "P-20261216-01",
+    "wins_because": "one honest line aimed at one form, and the picture shows the exhaustion"
+   }
+  },
+  "weakest": "hook",
+  "fix": "none needed",
+  "round": 1
+ }
+}

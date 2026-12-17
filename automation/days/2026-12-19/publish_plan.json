@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-19",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_3",
+   "id": "P-20261219-03",
+   "title": "Job portals",
+   "type": "post",
+   "at": "15:30",
+   "caption": "Step 4: we'll be in touch. (We won't.)",
+   "alt": "A tired cat with heavy eyelids behind a laptop, in front of a job application form: '1. Upload your CV. 2. Retype your CV. 3. Why us?' Cat: 'Which one is this?'",
+   "hashtags": "#TheUnfilteredZoo #JobSearch #CorporateHumor #JobHuntingMemes #WorkMemes",
+   "media": [],
+   "note": "suggested time, two or more hours clear of the booked 12:00 and 19:00"
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261217-19",
+   "title": "Certificate of tolerance",
+   "type": "post",
+   "at": "12:00",
+   "caption": "Please do not ask for it in writing again.",
+   "alt": "An unimpressed cat in reading glasses holds a framed certificate that says 'Tolerated'. Text: 'This is to confirm that I tolerate you. Please keep this for your records.'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+   "media": [],
+   "note": "already scheduled through Picsart (see picsart.json); do not offer again"
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261217-22",
+   "title": "Who hears it first",
+   "type": "post",
+   "at": "19:00",
+   "caption": "You thought of a name. They'd like to know.",
+   "alt": "A penguin with sparkling eyes and confetti around him holds up a phone that says 'Guess what!!'. Text: 'Who do you text first when something good happens?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #SendThisToThem #GoodNews",
+   "media": [],
+   "note": "already scheduled through Picsart (see picsart.json); do not offer again"
+  }
+ ]
+}

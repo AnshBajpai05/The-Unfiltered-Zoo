@@ -1,0 +1,35 @@
+{
+ "cast": "Ginger",
+ "mood": "Dry",
+ "slides": [
+  {
+   "pose": "deadpan",
+   "layout": "banner",
+   "sheet": {
+    "head": "APPLY",
+    "rows": [
+     [
+      "1. Upload CV."
+     ],
+     [
+      "2. Retype CV."
+     ],
+     [
+      "3. Why us?"
+     ]
+    ]
+   },
+   "lines": [
+    "“Which one is this?”"
+   ],
+   "logo": "top_right"
+  }
+ ],
+ "caption": "Step 4: we'll be in touch. (We won't.)",
+ "alt": "A tired cat with heavy eyelids behind a laptop, in front of a job application form: '1. Upload your CV. 2. Retype your CV. 3. Why us?' Cat: 'Which one is this?'",
+ "send_to": "anyone with eleven portal passwords",
+ "id": "P-20261219-03",
+ "title": "Job portals",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #JobSearch #CorporateHumor #JobHuntingMemes #WorkMemes"
+}

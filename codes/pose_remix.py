@@ -367,6 +367,23 @@ def packed_lunch(p, w, h):  # Coco: a steel tiffin, still warm, for you
     steam(p, 618, 250, 1.0, 9)
 
 
+def job_hunt(p, w, h):  # Ginger: eleven portal tabs deep, half-lidded, laptop between her and the world
+    cream = (253, 238, 208)
+    oval(p, 246, 284, 76, 48, -4, fill=cream, width=0, line=None)
+    oval(p, 440, 238, 70, 46, -14, fill=cream, width=0, line=None)
+    eye(p, 246, 280, 62, look=(.1, .55), lid=.5, lid_fill=(238, 160, 76), w=11, bags=(170, 110, 70))
+    eye(p, 440, 236, 56, look=(.1, .55), lid=.5, lid_fill=(238, 160, 76), w=11, bags=(170, 110, 70))
+    steel = (150, 160, 172)
+    p.shape(path(("m", 34, 620), ("l", 616, 620), ("l", 640, 760), ("l", 10, 760), close=True), fill=steel, width=11)
+    p.rrect(120, 640, 530, 664, 8, fill=(112, 120, 132), width=6)
+    p.circle(322, 700, 22, fill=(236, 240, 244), width=7)
+    for k, (x, y, c) in enumerate(((78, 666, (236, 118, 98)), (548, 676, (96, 154, 190)), (468, 720, (244, 196, 84)))):
+        p.rrect(x - 26, y - 16, x + 26, y + 16, 6, fill=c, width=5)
+    for x in (40, 600):
+        p.shape(path(("m", x, 700), ("l", x + (-18 if x < 300 else 18), 700)), width=8)
+    mitts(p, ((86, 600, 40, 46, 10, 1), (556, 600, 40, 46, -10, -1)), (255, 246, 224), 9)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -380,6 +397,7 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/delighted_F": ("wistful_F", good_news),
     "Leo/smug_F_2": ("smug_F", was_right),
     "Coco/delighted_F_2": ("delighted_F", packed_lunch),
+    "Ginger/deadpan_F_3": ("deadpan_F", job_hunt),
 }
 
 

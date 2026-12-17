@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261217-22",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-22",
+    "kind": "post",
+    "title": "Who hears it first",
+    "cast": "Pablo",
+    "mood": "Hope",
+    "topic": "friends",
+    "spec": {
+     "cast": "Pablo",
+     "mood": "Hope",
+     "format": "question",
+     "slides": [
+      {
+       "type": "notice",
+       "cast": "Pablo",
+       "pose": "delighted_F",
+       "lines": [
+        "Who do you text first",
+        "when something good happens?"
+       ],
+       "roomy": true,
+       "send": "Send it to them. Go on.",
+       "logo": "bar_right",
+       "tone": "sage"
+      }
+     ],
+     "caption": "You thought of a name. They'd like to know.",
+     "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #SendThisToThem #GoodNews",
+     "alt": "A penguin with sparkling eyes and confetti around him holds up a phone that says 'Guess what!!'. Text: 'Who do you text first when something good happens?'",
+     "send_to": "the first person who hears your good news"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "P-20261217-19",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-19",
+    "kind": "post",
+    "title": "Certificate of tolerance",
+    "cast": "Ginger",
+    "mood": "Dry",
+    "topic": "friends",
+    "spec": {
+     "cast": "Ginger",
+     "mood": "Dry",
+     "format": "notice",
+     "slides": [
+      {
+       "type": "notice",
+       "cast": "Ginger",
+       "pose": "deadpan_F_2",
+       "lines": [
+        "This is to confirm that I tolerate you.",
+        "Please keep this for your records."
+       ]
+      }
+     ],
+     "caption": "Please do not ask for it in writing again.",
+     "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+     "alt": "An unimpressed cat in reading glasses holds a framed certificate that says 'Tolerated'. Text: 'This is to confirm that I tolerate you. Please keep this for your records.'",
+     "send_to": "the friend you love and would never tell"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "P-20261219-03",
+   "kind": "post",
+   "source": {
+    "id": "P-20261219-03",
+    "kind": "post",
+    "title": "Job portals",
+    "cast": "Ginger",
+    "mood": "Dry",
+    "topic": "work",
+    "spec": {
+     "cast": "Ginger",
+     "mood": "Dry",
+     "slides": [
+      {
+       "pose": "deadpan",
+       "layout": "banner",
+       "sheet": {
+        "head": "JOB APPLICATION",
+        "rows": [
+         [
+          "1. Upload your CV."
+         ],
+         [
+          "2. Now type out your whole CV."
+         ],
+         [
+          "3. How was your experience?"
+         ]
+        ]
+       },
+       "lines": [
+        "“See attached CV.”"
+       ]
+      }
+     ],
+     "caption": "Step 4: never hear from us again.",
+     "alt": "A dead-eyed cat above a job application form: '1. Upload your CV. 2. Now type out your whole CV. 3. How was your experience?' Cat: 'See attached CV.'",
+     "send_to": "anyone with eleven portal passwords"
+    },
+    "adapted_from": "Z028",
+    "source": "daily-originals"
+   }
+  }
+ ]
+}

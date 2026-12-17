@@ -199,6 +199,19 @@
    "layout": "duo",
    "expr": "sleepy_F",
    "key": "2026-12-18_post_2_P-20261217-18#1"
+  },
+  {
+   "art": "pose:deadpan_F_2.png:n",
+   "layout": "notice",
+   "expr": "deadpan_F_2",
+   "logo": "top",
+   "key": "2026-12-19_post_2_P-20261217-19#1"
+  },
+  {
+   "art": "pose:deadpan_F_3.png:m",
+   "layout": "banner",
+   "expr": "deadpan",
+   "key": "2026-12-19_post_3_P-20261219-03#1"
   }
  ],
  "Pablo": [
@@ -225,6 +238,13 @@
    "layout": "duo",
    "expr": "deadpan_F",
    "key": "2026-12-18_post_1_P-20261217-16#1"
+  },
+  {
+   "art": "pose:delighted_F.png:n",
+   "layout": "notice",
+   "expr": "delighted_F",
+   "logo": "bar_right",
+   "key": "2026-12-19_post_1_P-20261217-22#1"
   }
  ]
 }
