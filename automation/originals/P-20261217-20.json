@@ -1,0 +1,28 @@
+{
+ "id": "P-20261217-20",
+ "kind": "post",
+ "title": "Next bad idea",
+ "cast": "Rocky",
+ "mood": "Mischief",
+ "topic": "friends",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Mischief",
+  "format": "notice",
+  "slides": [
+   {
+    "type": "notice",
+    "cast": "Rocky",
+    "pose": "scheming_F_2",
+    "lines": [
+     "You have been added to my next bad idea.",
+     "No further action is needed."
+    ]
+   }
+  ],
+  "caption": "Bring a helmet.",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+  "alt": "A grinning raccoon in a yellow hard hat holds a clipboard that says 'Bad idea No. 47'. Text: 'You have been added to my next bad idea. No further action is needed.'",
+  "send_to": "the friend who always gets dragged along"
+ }
+}

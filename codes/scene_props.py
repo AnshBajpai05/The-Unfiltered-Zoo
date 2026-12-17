@@ -43,6 +43,17 @@ class Pen:
         sh = skia.GradientShader.MakeRadial(center=(x, y), radius=r, colors=[_c(rgb, a), _c(rgb, 0)])
         self.c.drawCircle(x, y, r, skia.Paint(Shader=sh, AntiAlias=True))
 
+    def text(self, x, y, words, face, size, rgb):
+        """Lettering in the house fonts, centred on x with its capitals starting at y."""
+        from PIL import ImageDraw
+        import zoo_render as zr
+        pad, k = 12, 3
+        im = Image.new('RGBA', (int(zr.width(words, face, size * k)) + pad * 2, int(size * k * 1.5)), (0, 0, 0, 0))
+        zr.draw_line(ImageDraw.Draw(im), im.width / 2, pad, words, face, size * k, tuple(rgb) + (255,), 'm')
+        sk = skia.Image.fromarray(np.asarray(im).copy(), colorType=skia.kRGBA_8888_ColorType)
+        self.c.drawImageRect(sk, skia.Rect.MakeXYWH(x - im.width / k / 2, y - pad / k, im.width / k, im.height / k),
+                             skia.SamplingOptions(skia.CubicResampler.Mitchell()), skia.Paint(AntiAlias=True))
+
     def image(self):
         a = self.s.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)
         return Image.fromarray(np.asarray(a), 'RGBA')

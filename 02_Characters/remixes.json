@@ -22,5 +22,17 @@
  "Rocky/smug_F.png": {
   "base": "laughing_F.png",
   "changed": 0.202
+ },
+ "Ginger/deadpan_F_2.png": {
+  "base": "deadpan_F.png",
+  "changed": 0.382
+ },
+ "Rocky/scheming_F_2.png": {
+  "base": "scheming_F.png",
+  "changed": 0.35
+ },
+ "Frankie/soft_smile_F_2.png": {
+  "base": "soft_smile_F.png",
+  "changed": 0.277
  }
 }

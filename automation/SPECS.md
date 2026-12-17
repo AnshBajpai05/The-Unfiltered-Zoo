@@ -21,6 +21,7 @@ Slide types:
 | `chat` | `header`, `chat`: `[["Rocky", "text"], …]` | Fictional group-chat screenshot with avatars |
 | `duo` | `left` and `right`: `{"cast", "pose", "text", "flip"}`; optional `screen`: up to three laptop lines as `["ERROR", "bad"]` (`ok`, `bad` or `plain`) | Two characters, one exchange, one frame. `left` speaks first. `flip` mirrors a drawing so the two face each other |
 | `duo` with a room | add `scene_set`: `shared_bed` (night; `left` awake, `right` asleep), `bed_laptop` (night; `left` in bed, a worn-out laptop replies, so `right` has only `text`), `wake_up` (dawn; `left` in bed, `right` standing), `bedside` (dawn; `left` standing, `right` in bed), `flirt` (a rose and a Wi-Fi sign), `sniffle` (a rose and tissues), `dead_laptop` (smoke) or `left_on_read` (a phone with blue ticks); `clock`: `"3:07"`; `say`: `[side, words, top, tail_x, tail_y]` bubbles in reading order | Props come from `codes/scene_props.py`. See `P-20261217-10` to `-17` |
+| `notice` | `cast`, `pose`, `lines` (the last one gets a brush stroke), and `"format": "notice"` on the spec | A message to a friend: one character, one prop, plain lines. See `automation/CRITIC.md` section 2d |
 
 Card slides also take these, and they work best with a `"pose"`:
 

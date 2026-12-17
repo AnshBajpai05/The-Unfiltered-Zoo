@@ -222,6 +222,81 @@ def too_cool(p, w, h):  # Rocky: sunglasses, popcorn, here for the drama
         oval(p, x, 530, 27, 36, a, fill=(80, 68, 64), width=6)
 
 
+def mitts(p, spots, fill, w, knuckle=True):
+    """Paws in front of whatever is being held: (x, y, rx, ry, tilt, which way the fingers point)."""
+    for x, y, rx, ry, a, d in spots:
+        oval(p, x, y, rx, ry, a, fill=fill, width=w)
+        if knuckle:
+            for k in (-.28, .2):
+                p.shape(path(("m", x + d * rx * .62, y + ry * k), ("l", x + d * rx * .06, y + ry * k - 2)), width=w * .7)
+
+
+def certificate(p, w, h):  # Ginger: reading glasses, one official certificate of tolerance
+    gold = (214, 160, 74)
+    for x, y, r in ((247, 284, 70), (424, 246, 62)):
+        p.circle(x, y, r, width=15)
+        p.circle(x, y, r, line=gold, width=7)
+    for q in (path(("m", 314, 268), ("q", 340, 238, 366, 252)), path(("m", 178, 290), ("l", 118, 276)), path(("m", 484, 232), ("l", 512, 224))):
+        p.shape(q, width=15)
+        p.shape(q, line=gold, width=7)
+    p.rrect(106, 470, 534, 744, 14, fill=(122, 82, 54), width=9)
+    p.rrect(130, 494, 510, 720, 8, fill=(255, 248, 230), width=6)
+    p.rrect(144, 508, 496, 706, 4, line=gold, width=4)
+    p.text(320, 534, "CERTIFICATE", "bold", 30, (140, 112, 84))
+    p.text(320, 580, "TOLERATED", "head", 56, INK)
+    for k, x0, x1 in ((652, 178, 340), (678, 178, 300)):
+        p.shape(path(("m", x0, k), ("l", x1, k)), line=(176, 156, 132), width=5)
+    for dx in (-16, 16):
+        p.shape(path(("m", 440 + dx, 670), ("l", 440 + dx * 1.9, 732), ("l", 440 + dx * .9, 718), ("l", 440 + dx * .1, 730), close=True), fill=(190, 62, 54), width=5)
+    p.circle(440, 660, 33, fill=(206, 74, 64), width=6)
+    p.circle(440, 660, 19, line=(250, 220, 190), width=4)
+    mitts(p, ((112, 610, 36, 46, 12, 1), (528, 610, 36, 46, -12, -1)), (255, 246, 224), 8)
+
+
+def safety_officer(p, w, h):  # Rocky: hard hat, clipboard, no plan
+    yellow = (246, 196, 60)
+    dome = path(("m", 330, 112), ("c", 336, -6, 560, -36, 590, 78), close=True)
+    p.shape(dome, fill=yellow, width=9)
+    p.shape(path(("m", 428, 88), ("c", 424, 48, 436, 26, 448, 14)), width=7)
+    p.shape(path(("m", 494, 78), ("c", 498, 42, 490, 22, 480, 12)), width=7)
+    brim = path(("m", 296, 124), ("c", 400, 84, 520, 66, 622, 74), ("c", 634, 90, 628, 98, 616, 104), ("c", 520, 98, 410, 116, 312, 148), ("c", 298, 144, 292, 134, 296, 124), close=True)
+    p.shape(brim, fill=(255, 212, 88), width=8)
+    p.c.save()
+    p.c.rotate(5, 470, 540)
+    p.rrect(322, 384, 618, 716, 18, fill=(150, 102, 64), width=9)
+    p.rrect(342, 414, 598, 696, 8, fill=(255, 250, 238), width=6)
+    p.rrect(414, 366, 526, 410, 12, fill=(176, 180, 186), width=7)
+    p.text(470, 436, "BAD IDEA", "head", 46, (196, 62, 54))
+    p.text(470, 488, "No. 47", "bold", 32, INK)
+    for k, done in ((548, True), (592, True), (636, False)):
+        p.rrect(364, k, 392, k + 28, 5, fill=(255, 255, 255), width=5)
+        if done:
+            p.shape(path(("m", 368, k + 12), ("l", 377, k + 22), ("l", 396, k - 4)), line=(88, 140, 74), width=8)
+        p.shape(path(("m", 410, k + 15), ("l", 570 if done else 520, k + 15)), line=(172, 158, 146), width=7)
+    p.c.restore()
+    mitts(p, ((322, 560, 32, 44, 14, 1), (612, 590, 32, 44, -10, -1)), (80, 66, 62), 7, knuckle=False)
+
+
+def still_friends(p, w, h):  # Frankie: enormous eyes, phone in both hands, already typing again
+    skin = (183, 205, 84)
+    for x, y, r, lid in ((296, 278, 112, 126), (640, 196, 98, 112)):
+        p.circle(x, y, lid, fill=skin, width=13)
+        eye(p, x, y + 6, r, look=(0, .12), pupil=.72, w=13)
+    for x, y, a in ((268, 134, -14), (640, 62, 6)):
+        c = skia.Path()
+        c.moveTo(-58, 12)
+        c.quadTo(0, -24, 58, 12)
+        c.transform(skia.Matrix().preTranslate(x, y).preRotate(a))
+        p.shape(c, width=15)
+    p.rrect(360, 660, 660, 1120, 44, fill=(60, 52, 50), width=13)
+    p.rrect(384, 690, 636, 1090, 26, fill=(250, 240, 222), width=0, line=None)
+    for k, (a, b) in enumerate(((440, 616), (470, 616), (420, 616))):
+        p.rrect(a, 722 + k * 84, b, 786 + k * 84, 26, fill=(150, 178, 106), width=8)
+    for k in range(3):
+        p.circle(436 + k * 40, 1030, 11, fill=(150, 132, 116), width=0, line=None)
+    mitts(p, ((366, 940, 56, 74, 14, 1), (654, 940, 56, 74, -14, -1)), skin, 13)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -229,6 +304,9 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Frankie/crying_F_2": ("crying_F", heartbroken),
     "Ginger/sleepy_F": ("side_eye_F", no_sleep),
     "Rocky/smug_F": ("laughing_F", too_cool),
+    "Ginger/deadpan_F_2": ("deadpan_F", certificate),
+    "Rocky/scheming_F_2": ("scheming_F", safety_officer),
+    "Frankie/soft_smile_F_2": ("soft_smile_F", still_friends),
 }
 
 

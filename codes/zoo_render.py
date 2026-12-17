@@ -483,6 +483,8 @@ def post_slide(spec, slide, index, total, history=None, key='', prev=None):
         ok &= text_block(d, [clean(slide.get('bottom', '')).upper()], 'head', (SAFE, 1095, W - SAFE, 1290), INK, 76, 40, spacing=1.08)
     elif kind == 'chat':
         ok &= chat(img, d, slide)
+    elif kind == 'notice':
+        ok &= notice(img, d, slide, cast, history, key)
     elif kind == 'duo':
         ok &= duo(img, d, slide, history, key)
     elif slide.get('portrait', 'auto') == 'auto' and cast in CAST:
@@ -750,6 +752,32 @@ def duo(img, d, slide, history=None, key=''):
         for u in used:
             history.setdefault(u['cast'], []).append({'art': u['art'], 'layout': 'duo', 'expr': u['expr'], 'key': key})
     slide['_art'] = {'layout': 'duo', 'art': used[0]['art'], 'expr': used[0]['expr'], 'duo': used}
+    return ok
+
+
+def notice(img, d, slide, cast, history=None, key=''):
+    """A message one friend sends another: a few plain lines, the last one marked, and one character who means it."""
+    import post_art
+    poses = {Path(p['path']).stem: p for p in post_art.library(cast)}
+    pose = poses.get(slide['pose']) or next((p for stem, p in poses.items() if stem.startswith(slide['pose'] + '_')), None)
+    if not pose:
+        raise ValueError(f"{cast} has no {slide['pose']} pose yet")
+    *lead, last = [clean(x) for x in slide['lines']]
+    size, wrapped, h, ok = fit(lead + [last], 'hand', W - 2 * SAFE - 50, 440, 86, 52, gap=.35)
+    y = 182
+    for i, lines in enumerate(wrapped):
+        for line in lines:
+            if i == len(wrapped) - 1:  # the turn gets a brush stroke behind it
+                w = width(line, 'hand', size)
+                brush(d, (W / 2 - w / 2 - 20, y - size * .2, W / 2 + w / 2 + 20, y + size * .93), HONEY_LIGHT)
+            draw_line(d, W / 2, y, line, 'hand', size, INK, 'm')
+            y += size * 1.18
+        y += size * 1.18 * .35
+    cutout(img, Image.open(pose['path']).convert('RGBA'), (170, int(max(y + 16, 600)), 910, 1318))
+    art = {'art': f"pose:{Path(pose['path']).name}:n", 'layout': 'notice', 'expr': slide['pose']}
+    if history is not None:
+        history.setdefault(cast, []).append({**art, 'key': key})
+    slide['_art'] = art
     return ok
 
 

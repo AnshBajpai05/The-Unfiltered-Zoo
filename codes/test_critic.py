@@ -85,6 +85,17 @@ class CriticTest(unittest.TestCase):
         self.assertEqual(critic.drawing("Leo", "pose:smug_F_9.png:n"), "pose:smug_F.png")
         self.assertEqual(critic.drawing("Leo", "pose:smug_F_8.png:m"), "pose:smug_F_8.png")
 
+    def test_a_notice_must_speak_to_the_friend(self):
+        spec = {"id": "N1", "caption": "c", "alt": "a", "cast": "Leo", "mood": "Dry", "format": "notice",
+                "slides": [{"type": "notice", "cast": "Leo", "pose": "smug", "lines": ["I am very pleased.", "Keep this safe."]}]}
+        (self.day / "post_1.json").write_text(json.dumps(spec))
+        facts = critic.facts("2030-01-01", self.auto)["post_1"]
+        self.assertEqual(facts["mode"], "notice")
+        self.assertTrue(any("friend who receives it" in b for b in facts["blockers"]))
+        spec["slides"][0]["lines"][0] = "I am pleased with you."
+        (self.day / "post_1.json").write_text(json.dumps(spec))
+        self.assertFalse(any("friend who receives it" in b for b in critic.facts("2030-01-01", self.auto)["post_1"]["blockers"]))
+
 
 if __name__ == "__main__":
     unittest.main()

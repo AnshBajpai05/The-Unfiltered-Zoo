@@ -1,6 +1,6 @@
 {
  "built": "2026-12-17",
- "count": 236,
+ "count": 239,
  "items": [
   {
    "id": "Z001",
@@ -4872,6 +4872,93 @@
     "hashtags": "#TheUnfilteredZoo #CorporateMemes #OfficeHumor #WorkMemes #MeetingMemes",
     "alt": "An exhausted cat with a sleep mask on her forehead and a giant coffee, next to a raccoon in sunglasses eating popcorn. Cat: 'This could've been an email.' Raccoon: 'And miss this?'",
     "send_to": "the colleague who enjoys a messy meeting"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-19",
+   "kind": "post",
+   "title": "Certificate of tolerance",
+   "cast": "Ginger",
+   "mood": "Dry",
+   "topic": "friends",
+   "spec": {
+    "cast": "Ginger",
+    "mood": "Dry",
+    "format": "notice",
+    "slides": [
+     {
+      "type": "notice",
+      "cast": "Ginger",
+      "pose": "deadpan_F_2",
+      "lines": [
+       "This is to confirm that I tolerate you.",
+       "Please keep this for your records."
+      ]
+     }
+    ],
+    "caption": "Please do not ask for it in writing again.",
+    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+    "alt": "An unimpressed cat in reading glasses holds a framed certificate that says 'Tolerated'. Text: 'This is to confirm that I tolerate you. Please keep this for your records.'",
+    "send_to": "the friend you love and would never tell"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-20",
+   "kind": "post",
+   "title": "Next bad idea",
+   "cast": "Rocky",
+   "mood": "Mischief",
+   "topic": "friends",
+   "spec": {
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "format": "notice",
+    "slides": [
+     {
+      "type": "notice",
+      "cast": "Rocky",
+      "pose": "scheming_F_2",
+      "lines": [
+       "You have been added to my next bad idea.",
+       "No further action is needed."
+      ]
+     }
+    ],
+    "caption": "Bring a helmet.",
+    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+    "alt": "A grinning raccoon in a yellow hard hat holds a clipboard that says 'Bad idea No. 47'. Text: 'You have been added to my next bad idea. No further action is needed.'",
+    "send_to": "the friend who always gets dragged along"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-21",
+   "kind": "post",
+   "title": "Still friends?",
+   "cast": "Frankie",
+   "mood": "Awkward",
+   "topic": "friends",
+   "spec": {
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "format": "notice",
+    "slides": [
+     {
+      "type": "notice",
+      "cast": "Frankie",
+      "pose": "soft_smile_F_2",
+      "lines": [
+       "Hi. Just checking we're still friends.",
+       "I'll ask again in 20 minutes."
+      ]
+     }
+    ],
+    "caption": "It has been four minutes.",
+    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+    "alt": "A frog with enormous worried eyes grips a phone full of sent messages. Text: 'Hi. Just checking we're still friends. I'll ask again in 20 minutes.'",
+    "send_to": "the friend who needs to hear it, again"
    },
    "source": "daily-originals"
   },

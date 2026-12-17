@@ -89,6 +89,29 @@ The creator asked for jokes that "bring a smile", after sets this critic would h
 | 17 Dec | So is a cold, So weak, I need some space | Approved: "Good job" |
 | 17 Dec | Halfway, And miss this, A reader (18 Dec set, remixed poses) | Approved first time |
 
+## 2d. Notices: posts people send (since 17 Dec 2026)
+
+The creator flagged a post from another account as "another humor that is loved". In 9 hours it had **35.2K sends against 22K likes**, with 785 reposts and 60 comments. More people sent it than liked it, because it is a message to a friend with the writing already done. One simple drawn animal, one prop, a few plain lines, a four-word caption.
+
+**What makes it work:** cold, official language wrapped around real affection. It says "you", so the sender means it. Any friend fits, so anyone can send it.
+
+**Make ours with `"format": "notice"`** (layout in `automation/SPECS.md`). Rules:
+
+1. Speak to the friend: "you" or "we" must be on the picture. The critic blocks it otherwise.
+2. Pick an official voice (confirmation, terms, receipt, reminder, survey, ticket) and use it for something affectionate or ridiculous.
+3. The character means it in their own way. Ginger tolerates. Rocky signs you up. Frankie checks again. Leo approves your application. Coco makes lunch compulsory. Pablo adds a question to the terms.
+4. The character holds the proof: a certificate, a clipboard, a phone.
+5. 20 words or fewer, and the marked last line 8 or fewer.
+6. Never reuse another account's words, joke or character. Study the shape, write our own.
+
+Scored in `"mode": "notice"`: sends and relatability weigh most, the bar is 8.5, and the smile test applies. Ask: "Would I send this to one particular person right now?" If no name comes to mind, it isn't one.
+
+| ID | Post | Proof in hand |
+| --- | --- | --- |
+| P-20261217-19 | "This is to confirm that I tolerate you. Please keep this for your records." | Ginger's certificate |
+| P-20261217-20 | "You have been added to my next bad idea. No further action is needed." | Rocky's clipboard |
+| P-20261217-21 | "Hi. Just checking we're still friends. I'll ask again in 20 minutes." | Frankie's phone |
+
 ## 3. Rules that keep the critic honest
 
 - **Evidence or it didn't happen.** Every category gets a one-line reason quoting the actual words or naming the visible detail. "Funny" is not a reason.

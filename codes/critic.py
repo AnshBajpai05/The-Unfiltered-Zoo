@@ -16,11 +16,14 @@ AUTO = ROOT / "automation"
 PASS = 8.0
 PASS_COMEDY = 8.5  # raised 17 Dec 2026: "jokes should be enough to bring a smile"
 MAX_WORDS, MAX_PUNCH = 14, 6  # longer than this and the laugh arrives late
+NOTICE_WORDS, NOTICE_PUNCH = 20, 8  # a note to a friend may take a little longer
 MIN_REJECTED = 8  # the first idea is the one everybody has
 FEELING = {"Tender", "Bittersweet", "Nostalgia", "Vulnerable", "Kindness", "Comfort", "Hope", "Soft pride"}
 WEIGHTS = {
     "comedy": {"humour": 30, "surprise": 20, "relatability": 15, "character": 5, "visual": 10, "hook": 5,
                "readability": 5, "freshness": 5, "share": 5},
+    "notice": {"humour": 20, "surprise": 10, "relatability": 20, "character": 10, "visual": 10, "hook": 5,
+               "readability": 5, "freshness": 5, "share": 15},  # a message to a friend: sends matter most
     "feeling": {"resonance": 25, "specificity": 15, "relatability": 15, "character": 10, "visual": 10, "hook": 5,
                 "restraint": 10, "readability": 5, "freshness": 5},
 }
@@ -33,6 +36,8 @@ def load(p, default=None):
 
 
 def mode_of(spec):
+    if spec.get("format") == "notice":
+        return "notice"
     moods = [sl.get("mood") for sl in spec.get("slides", [])] + [spec.get("mood")]
     moods = [m for m in moods if m]
     feel = sum(m in FEELING for m in moods)
@@ -68,6 +73,7 @@ def smile_test(spec, crit):
     if len(set(map(str.lower, t.get("rejected", [])))) < MIN_REJECTED:
         why.append(f"smile test: list at least {MIN_REJECTED} rejected jokes or punchlines")
     cast = {u["cast"] for sl in spec.get("slides", []) for u in (sl.get("left") or {}, sl.get("right") or {}) if u.get("cast")}
+    cast |= {sl["cast"] for sl in spec.get("slides", []) if sl.get("type") == "notice"}
     for name in sorted(cast):
         if len(str((t.get("acting") or {}).get(name, ""))) < 12:
             why.append(f"smile test: say what {name} is physically doing while the line is said")
@@ -135,7 +141,7 @@ def facts(date, auto=AUTO):
                 continue
             cast = sl.get("cast", spec.get("cast"))
             recent = before.get(cast, [])[-8:]
-            same = lambda a, b: a == b or (a.startswith(("pose:", "scene:")) and a.split(":")[:2] == b.split(":")[:2])
+            same = lambda a, b: a == b or (a.startswith(("pose:", "scene:")) and drawing(cast, a) == drawing(cast, b))
             if any(same(r["art"], ch["art"]) and (r["layout"] == ch["layout"] or not ch["art"].startswith("poster"))
                    for r in recent):
                 block.append(f"slide {i}: {cast} repeats a recent drawing ({ch['art']}, {ch['layout']})")
@@ -151,15 +157,18 @@ def facts(date, auto=AUTO):
             if recent and recent[-1]["layout"] == ch["layout"]:
                 caps["freshness"] = min(caps.get("freshness", 10), 6)
         mode = mode_of(spec)
-        if mode == "comedy" and slides:
+        if mode in ("comedy", "notice") and slides:
+            most, last = (NOTICE_WORDS, NOTICE_PUNCH) if mode == "notice" else (MAX_WORDS, MAX_PUNCH)
             if len(slides) > 1 and not spec.get("creator_ok_carousel"):
                 block.append(f"{len(slides)} slides: one picture, one complete joke (creator, 17 Dec 2026)")
             said = [plain(x) for x in spoken(slides[-1])]
             total = sum(map(len, said))
-            if total > MAX_WORDS:
+            if total > most:
                 caps["humour"] = min(caps.get("humour", 10), 7)
-            if said and len(said[-1]) > MAX_PUNCH:
+            if said and len(said[-1]) > last:
                 caps["surprise"] = min(caps.get("surprise", 10), 7)
+            if mode == "notice" and not re.search(r"\byou('?re|r|rs)?\b|\bwe('?re)?\b", " ".join(spoken(slides[-1])).lower()):
+                block.append("a notice must speak to the friend who receives it: use 'you' or 'we'")
         first = slides[0] if slides else {}
         words = " ".join(first.get("lines", []) + [first.get("top", ""), first.get("bottom", "")]).strip()
         if len(words) > 110 and not first.get("title"):
@@ -203,10 +212,10 @@ def check(date, auto=AUTO, quiet=False):
                     if thin:
                         why.append("give a real reason for: " + ", ".join(thin))
                     score = overall(mode, {k: min(s[k], fx["caps"].get(k, 10)) for k in WEIGHTS[mode]})
-                    bar = PASS_COMEDY if mode == "comedy" else PASS
+                    bar = PASS_COMEDY if mode in ("comedy", "notice") else PASS
                     if score < bar:
                         why.append(f"overall {score} < {bar}; weakest: {c.get('weakest', '?')}; fix: {c.get('fix', '?')}")
-                    if mode == "comedy":
+                    if mode in ("comedy", "notice"):
                         why += smile_test(load(folder / f"{slot}.json", {}), c)
         passed = not why
         ok &= passed

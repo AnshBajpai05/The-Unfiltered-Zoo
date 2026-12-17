@@ -1,0 +1,28 @@
+{
+ "id": "P-20261217-21",
+ "kind": "post",
+ "title": "Still friends?",
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "topic": "friends",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Awkward",
+  "format": "notice",
+  "slides": [
+   {
+    "type": "notice",
+    "cast": "Frankie",
+    "pose": "soft_smile_F_2",
+    "lines": [
+     "Hi. Just checking we're still friends.",
+     "I'll ask again in 20 minutes."
+    ]
+   }
+  ],
+  "caption": "It has been four minutes.",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+  "alt": "A frog with enormous worried eyes grips a phone full of sent messages. Text: 'Hi. Just checking we're still friends. I'll ask again in 20 minutes.'",
+  "send_to": "the friend who needs to hear it, again"
+ }
+}
