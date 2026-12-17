@@ -222,6 +222,25 @@ def too_cool(p, w, h):  # Rocky: sunglasses, popcorn, here for the drama
         oval(p, x, 530, 27, 36, a, fill=(80, 68, 64), width=6)
 
 
+def grind_mode(p, w, h):  # Rocky: shades, GRIND headband, an enormous coffee, announcing the slogan
+    for q in (path(("m", 300, 170), ("l", 452, 152), ("l", 448, 208), ("q", 440, 262, 382, 266), ("q", 318, 266, 304, 218), close=True),
+              path(("m", 474, 148), ("l", 610, 124), ("l", 606, 172), ("q", 596, 224, 544, 230), ("q", 488, 234, 478, 196), close=True)):
+        p.shape(q, fill=(28, 24, 30), width=8)
+    p.shape(path(("m", 450, 166), ("l", 476, 162)), width=14)
+    p.shape(path(("m", 300, 182), ("l", 214, 176)), width=13)
+    band = path(("m", 236, 96), ("q", 430, 40, 640, 68), ("l", 642, 112), ("q", 430, 84, 240, 140), close=True)
+    p.shape(band, fill=(214, 66, 58), width=8)
+    p.text(438, 62, "GRIND", "head", 34, (255, 244, 220))
+    cup = path(("m", 396, 430), ("l", 590, 430), ("l", 560, 640), ("l", 426, 640), close=True)
+    p.shape(cup, fill=(250, 240, 222), width=8)
+    p.rrect(410, 500, 576, 580, 8, fill=(92, 56, 34), width=0, line=None)
+    p.text(493, 512, "XL", "head", 40, (255, 244, 220))
+    oval(p, 493, 430, 108, 22, 0, fill=(92, 56, 34), width=8)
+    steam(p, 493, 404, 1.0, 9)
+    for x, a in ((404, 20), (584, -20)):
+        oval(p, x, 540, 27, 36, a, fill=(80, 68, 64), width=6)
+
+
 def mitts(p, spots, fill, w, knuckle=True):
     """Paws in front of whatever is being held: (x, y, rx, ry, tilt, which way the fingers point)."""
     for x, y, rx, ry, a, d in spots:
@@ -380,6 +399,7 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/delighted_F": ("wistful_F", good_news),
     "Leo/smug_F_2": ("smug_F", was_right),
     "Coco/delighted_F_2": ("delighted_F", packed_lunch),
+    "Rocky/smug_F_2": ("laughing_F", grind_mode),
 }
 
 

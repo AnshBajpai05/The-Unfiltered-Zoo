@@ -55,6 +55,12 @@
    "layout": "duo",
    "expr": "soft_smile_F",
    "key": "2026-12-18_post_3_P-20261217-17#1"
+  },
+  {
+   "art": "pose:delighted_F_2.png:m",
+   "layout": "duo",
+   "expr": "delighted_F_2",
+   "key": "2026-12-19_post_1_P-20261219-04#1"
   }
  ],
  "Frankie": [
@@ -161,6 +167,12 @@
    "layout": "duo",
    "expr": "smug_F",
    "key": "2026-12-18_post_2_P-20261217-18#1"
+  },
+  {
+   "art": "pose:smug_F_2.png:n",
+   "layout": "duo",
+   "expr": "smug_F_2",
+   "key": "2026-12-19_post_1_P-20261219-04#1"
   }
  ],
  "Ginger": [

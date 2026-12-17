@@ -1,0 +1,54 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8,
+   "surprise": 9,
+   "relatability": 8,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 8,
+   "share": 8
+  },
+  "reasons": {
+   "humour": "'Has it eaten?' treats the hustle slogan as a skipping-meals toddler, a real flip of the grind-culture boast",
+   "surprise": "expected 'sleep when you're dead' style comeback, got a worried snack offer",
+   "relatability": "everyone knows the skip-lunch hustler, but it is a familiar type rather than a personal hit",
+   "character": "Rocky boasts with confident nonsense, Coco answers with food, as in her bible",
+   "visual": "Rocky in a GRIND headband with an XL coffee announces the slogan; Coco hugs a warm tiffin on the line about eating",
+   "hook": "the slogan is instantly recognised, the answer lands in the next bubble",
+   "readability": "six words in the setup and answer, two bubbles, nothing near the faces",
+   "freshness": "first grind post; Rocky's headband-and-coffee and Coco's tiffin are new remixes, logo top left",
+   "share": "goes to the friend who calls skipping lunch a work ethic"
+  },
+  "smile": {
+   "guess": "Sleep when you're dead.",
+   "punchline": "Poor thing. Has it eaten?",
+   "target": "hustle culture's boast that grind never rests",
+   "rejected": [
+    "Hustle never sleeps. / Neither does my landlord.",
+    "Rise and grind. / I'll rise. Grind is optional.",
+    "I have three side hustles. / Do any pay? / Exposure.",
+    "Sleep when you're dead. / Okay. Goodnight.",
+    "I work 20 hours a day. / On what?",
+    "I'm building my personal brand. / It's a hoodie.",
+    "Hustle never sleeps. / That explains the mood.",
+    "Hustle never sleeps. / Poor thing. Tuck it in?"
+   ],
+   "acting": {
+    "Rocky": "in shades and a GRIND headband, sipping an XL coffee, announcing the slogan like a headline",
+    "Coco": "hugging a warm steel tiffin, wide eyes, fretting over the poor hustle"
+   },
+   "duel": {
+    "against": "P-20261217-14",
+    "wins_because": "that joke agrees with the slogan; this one turns it into a worry about a child, and the tiffin on screen adds a second laugh"
+   }
+  },
+  "weakest": "relatability",
+  "fix": "sharpen so a specific person comes to mind, e.g. name a concrete habit; not delivered yet",
+  "round": 1,
+  "acting": {}
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "P-20261219-04",
+ "kind": "post",
+ "title": "Has it eaten",
+ "cast": "Rocky, Coco",
+ "mood": "Chaos",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Chaos",
+  "slides": [
+   {
+    "type": "duo",
+    "left": {
+     "cast": "Rocky",
+     "pose": "smug_F_2",
+     "text": "Hustle never sleeps."
+    },
+    "right": {
+     "cast": "Coco",
+     "pose": "delighted_F_2",
+     "flip": true,
+     "text": "Poor thing. Has it eaten?"
+    },
+    "logo": "top_left"
+   }
+  ],
+  "caption": "Hustle has been up since 2019.",
+  "hashtags": "#TheUnfilteredZoo #HustleCulture #WorkMemes #CorporateLife #RelatableMemes",
+  "alt": "A raccoon in sunglasses and a GRIND headband with an XL coffee and a brown bear hugging a warm tiffin. Raccoon: 'Hustle never sleeps.' Bear: 'Poor thing. Has it eaten?'",
+  "send_to": "the friend who calls 5 AM a lifestyle"
+ }
+}
