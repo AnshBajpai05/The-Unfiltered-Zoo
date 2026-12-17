@@ -773,7 +773,8 @@ def notice(img, d, slide, cast, history=None, key=''):
             draw_line(d, W / 2, y, line, 'hand', size, INK, 'm')
             y += size * 1.18
         y += size * 1.18 * .35
-    cutout(img, Image.open(pose['path']).convert('RGBA'), (170, int(max(y + 16, 600)), 910, 1318))
+    box = (110, int(max(y + 30, 470)), 970, 1318) if slide.get('roomy') else (170, int(max(y + 16, 600)), 910, 1318)
+    cutout(img, Image.open(pose['path']).convert('RGBA'), box)
     art = {'art': f"pose:{Path(pose['path']).name}:n", 'layout': 'notice', 'expr': slide['pose']}
     if history is not None:
         history.setdefault(cast, []).append({**art, 'key': key})

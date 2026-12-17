@@ -34,5 +34,17 @@
  "Frankie/soft_smile_F_2.png": {
   "base": "soft_smile_F.png",
   "changed": 0.277
+ },
+ "Pablo/delighted_F.png": {
+  "base": "wistful_F.png",
+  "changed": 0.191
+ },
+ "Leo/smug_F_2.png": {
+  "base": "smug_F.png",
+  "changed": 0.208
+ },
+ "Coco/delighted_F_2.png": {
+  "base": "delighted_F.png",
+  "changed": 0.205
  }
 }

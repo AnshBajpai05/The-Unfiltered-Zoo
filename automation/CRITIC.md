@@ -112,6 +112,33 @@ Scored in `"mode": "notice"`: sends and relatability weigh most, the bar is 8.5,
 | P-20261217-20 | "You have been added to my next bad idea. No further action is needed." | Rocky's clipboard |
 | P-20261217-21 | "Hi. Just checking we're still friends. I'll ask again in 20 minutes." | Frankie's phone |
 
+## 2e. Questions: one person comes to mind (since 17 Dec 2026)
+
+The creator flagged a second loved type from another account: a plain question about who helped you most this year. It showed **276K sends against 144K likes**, with 22.3K comments, 16.5K saves and 5,932 reposts. No joke and no drawing. The reader answers it in their head with a name, then sends it to that person.
+
+**How it differs from a notice:** a notice is written by the sender ("I tolerate you"). A question lets the reader choose who it is for, so it also earns comments.
+
+**Make ours with `"format": "question"`** (same layout as a notice, plus `"roomy": true`). Rules:
+
+1. One picture, one question, "you" in it, 14 words or fewer.
+2. A name must come to mind within a second. Ask about something small and specific ("Who always checks that you've eaten?"), not something grand.
+3. The answer must be a person the reader is glad to name. Nothing that points at loneliness, an ex, money or looks.
+4. Our character asks it their own way and holds something that shows the answer.
+5. The caption adds the push or the joke. Never write "tag someone" or "share this".
+6. Never reuse another account's question. Study the shape, write our own.
+
+Scored in `"mode": "question"`, bar 8.5. Instead of the smile test, write `"name"`: at least 3 different people it could mean, why they would be glad to get it, and at least 8 rejected questions.
+
+| ID | Question | In hand |
+| --- | --- | --- |
+| P-20261217-22 | "Who do you text first when something good happens?" | Pablo's phone |
+| P-20261217-23 | "Who always checks that you've eaten?" | Coco's tiffin |
+| P-20261217-24 | "Who was annoyingly right about you this year?" | Leo's trophy |
+
+## 2f. The day's three posts: laugh, send, answer
+
+Trial from 19 Dec 2026: one joke (comedy), one notice, one question. After a week, compare sends, comments and likes by type and lean towards the winner.
+
 ## 3. Rules that keep the critic honest
 
 - **Evidence or it didn't happen.** Every category gets a one-line reason quoting the actual words or naming the visible detail. "Funny" is not a reason.

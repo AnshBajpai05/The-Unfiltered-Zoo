@@ -24,6 +24,8 @@ WEIGHTS = {
                "readability": 5, "freshness": 5, "share": 5},
     "notice": {"humour": 20, "surprise": 10, "relatability": 20, "character": 10, "visual": 10, "hook": 5,
                "readability": 5, "freshness": 5, "share": 15},  # a message to a friend: sends matter most
+    "question": {"relatability": 30, "share": 25, "character": 10, "visual": 10, "hook": 10, "restraint": 5,
+                 "readability": 5, "freshness": 5},  # one person comes to mind, so it gets sent to them
     "feeling": {"resonance": 25, "specificity": 15, "relatability": 15, "character": 10, "visual": 10, "hook": 5,
                 "restraint": 10, "readability": 5, "freshness": 5},
 }
@@ -36,8 +38,8 @@ def load(p, default=None):
 
 
 def mode_of(spec):
-    if spec.get("format") == "notice":
-        return "notice"
+    if spec.get("format") in ("notice", "question"):
+        return spec["format"]
     moods = [sl.get("mood") for sl in spec.get("slides", [])] + [spec.get("mood")]
     moods = [m for m in moods if m]
     feel = sum(m in FEELING for m in moods)
@@ -92,6 +94,18 @@ def drawing(cast, art):
     name = rest.split(":")[0]
     r = load(ROOT / "02_Characters" / "remixes.json", {}).get(f"{cast}/{name}")
     return f"{kind}:{r['base']}" if r and r["changed"] < MIN_CHANGED else f"{kind}:{name}"
+
+
+def name_test(crit):
+    """A question only works when a real person comes to mind at once."""
+    why, t = [], crit.get("name") or {}
+    if len(set(map(str.lower, t.get("answers", [])))) < 3:
+        why.append("name test: list at least 3 different people it could bring to mind (mum, oldest friend, a teacher)")
+    if len(str(t.get("feels", ""))) < 12:
+        why.append("name test: say why the person would be glad to receive it")
+    if len(set(map(str.lower, t.get("rejected", [])))) < MIN_REJECTED:
+        why.append(f"name test: list at least {MIN_REJECTED} rejected questions")
+    return why
 
 
 def facts(date, auto=AUTO):
@@ -169,6 +183,16 @@ def facts(date, auto=AUTO):
                 caps["surprise"] = min(caps.get("surprise", 10), 7)
             if mode == "notice" and not re.search(r"\byou('?re|r|rs)?\b|\bwe('?re)?\b", " ".join(spoken(slides[-1])).lower()):
                 block.append("a notice must speak to the friend who receives it: use 'you' or 'we'")
+        if mode == "question" and slides:
+            ask = " ".join(spoken(slides[-1]))
+            if len(slides) > 1 or ask.count("?") != 1 or not ask.rstrip().endswith("?"):
+                block.append("a question post is one picture with one question, ending in a question mark")
+            if not re.search(r"\byou('?(re|ve|r|rs))?\b", ask.lower()):
+                block.append("a question must be about the reader: use 'you'")
+            if len(plain(ask)) > MAX_WORDS:
+                caps["hook"] = min(caps.get("hook", 10), 6)
+            if re.search(r"\b(tag|comment below|share this|send this)\b", (ask + " " + spec.get("caption", "")).lower()):
+                block.append("no 'tag someone' or 'share this': the question has to do that work")
         first = slides[0] if slides else {}
         words = " ".join(first.get("lines", []) + [first.get("top", ""), first.get("bottom", "")]).strip()
         if len(words) > 110 and not first.get("title"):
@@ -212,11 +236,13 @@ def check(date, auto=AUTO, quiet=False):
                     if thin:
                         why.append("give a real reason for: " + ", ".join(thin))
                     score = overall(mode, {k: min(s[k], fx["caps"].get(k, 10)) for k in WEIGHTS[mode]})
-                    bar = PASS_COMEDY if mode in ("comedy", "notice") else PASS
+                    bar = PASS_COMEDY if mode in ("comedy", "notice", "question") else PASS
                     if score < bar:
                         why.append(f"overall {score} < {bar}; weakest: {c.get('weakest', '?')}; fix: {c.get('fix', '?')}")
                     if mode in ("comedy", "notice"):
                         why += smile_test(load(folder / f"{slot}.json", {}), c)
+                    if mode == "question":
+                        why += name_test(c)
         passed = not why
         ok &= passed
         rows.append((slot, fx["id"], fx["mode"], score, "PASS" if passed else "FAIL", why))

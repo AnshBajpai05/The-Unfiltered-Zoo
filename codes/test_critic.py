@@ -96,6 +96,17 @@ class CriticTest(unittest.TestCase):
         (self.day / "post_1.json").write_text(json.dumps(spec))
         self.assertFalse(any("friend who receives it" in b for b in critic.facts("2030-01-01", self.auto)["post_1"]["blockers"]))
 
+    def test_a_question_asks_one_thing_without_begging(self):
+        spec = {"id": "Q1", "caption": "c", "alt": "a", "cast": "Coco", "mood": "Kindness", "format": "question",
+                "slides": [{"type": "notice", "cast": "Coco", "pose": "delighted", "lines": ["Who always checks", "that you've eaten?"]}]}
+        blocks = lambda: (self.day / "post_1.json").write_text(json.dumps(spec)) and critic.facts("2030-01-01", self.auto)["post_1"]["blockers"]
+        self.assertEqual(blocks(), [])
+        spec["caption"] = "Tag them!"
+        self.assertTrue(any("tag someone" in b for b in blocks()))
+        spec["caption"], spec["slides"][0]["lines"] = "c", ["Who is it?", "Do you know?"]
+        self.assertTrue(any("one question" in b for b in blocks()))
+        self.assertEqual(critic.name_test({"name": {}})[0][:9], "name test")
+
 
 if __name__ == "__main__":
     unittest.main()

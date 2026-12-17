@@ -1,6 +1,6 @@
 {
  "built": "2026-12-17",
- "count": 239,
+ "count": 242,
  "items": [
   {
    "id": "Z001",
@@ -4959,6 +4959,96 @@
     "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
     "alt": "A frog with enormous worried eyes grips a phone full of sent messages. Text: 'Hi. Just checking we're still friends. I'll ask again in 20 minutes.'",
     "send_to": "the friend who needs to hear it, again"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-22",
+   "kind": "post",
+   "title": "Who hears it first",
+   "cast": "Pablo",
+   "mood": "Hope",
+   "topic": "friends",
+   "spec": {
+    "cast": "Pablo",
+    "mood": "Hope",
+    "format": "question",
+    "slides": [
+     {
+      "type": "notice",
+      "cast": "Pablo",
+      "pose": "delighted_F",
+      "lines": [
+       "Who do you text first",
+       "when something good happens?"
+      ],
+      "roomy": true
+     }
+    ],
+    "caption": "You thought of a name. They'd like to know.",
+    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #SendThisToThem #GoodNews",
+    "alt": "A penguin with sparkling eyes and confetti around him holds up a phone that says 'Guess what!!'. Text: 'Who do you text first when something good happens?'",
+    "send_to": "the first person who hears your good news"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-23",
+   "kind": "post",
+   "title": "Have you eaten",
+   "cast": "Coco",
+   "mood": "Kindness",
+   "topic": "friends",
+   "spec": {
+    "cast": "Coco",
+    "mood": "Kindness",
+    "format": "question",
+    "slides": [
+     {
+      "type": "notice",
+      "cast": "Coco",
+      "pose": "delighted_F_2",
+      "lines": [
+       "Who always checks",
+       "that you've eaten?"
+      ],
+      "roomy": true
+     }
+    ],
+    "caption": "That question is how some people say I love you.",
+    "hashtags": "#TheUnfilteredZoo #FamilyLove #MumsLove #BestFriends #SendThisToThem",
+    "alt": "A warm-eyed bear holds out a steaming steel tiffin with a heart on it. Text: 'Who always checks that you've eaten?'",
+    "send_to": "the person who asks if you have eaten before saying hello"
+   },
+   "source": "daily-originals"
+  },
+  {
+   "id": "P-20261217-24",
+   "kind": "post",
+   "title": "Annoyingly right",
+   "cast": "Leo",
+   "mood": "Soft pride",
+   "topic": "friends",
+   "spec": {
+    "cast": "Leo",
+    "mood": "Soft pride",
+    "format": "question",
+    "slides": [
+     {
+      "type": "notice",
+      "cast": "Leo",
+      "pose": "smug_F_2",
+      "lines": [
+       "Who was annoyingly right",
+       "about you this year?"
+      ],
+      "roomy": true
+     }
+    ],
+    "caption": "Tell them. They'll be unbearable, but tell them.",
+    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #SendThisToThem #YearInReview",
+    "alt": "A smug lion with one eye on you, next to a gold trophy that says 'Was right again'. Text: 'Who was annoyingly right about you this year?'",
+    "send_to": "the friend who saw it coming"
    },
    "source": "daily-originals"
   },

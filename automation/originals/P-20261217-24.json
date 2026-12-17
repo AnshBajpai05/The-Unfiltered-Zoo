@@ -1,0 +1,29 @@
+{
+ "id": "P-20261217-24",
+ "kind": "post",
+ "title": "Annoyingly right",
+ "cast": "Leo",
+ "mood": "Soft pride",
+ "topic": "friends",
+ "spec": {
+  "cast": "Leo",
+  "mood": "Soft pride",
+  "format": "question",
+  "slides": [
+   {
+    "type": "notice",
+    "cast": "Leo",
+    "pose": "smug_F_2",
+    "lines": [
+     "Who was annoyingly right",
+     "about you this year?"
+    ],
+    "roomy": true
+   }
+  ],
+  "caption": "Tell them. They'll be unbearable, but tell them.",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #SendThisToThem #YearInReview",
+  "alt": "A smug lion with one eye on you, next to a gold trophy that says 'Was right again'. Text: 'Who was annoyingly right about you this year?'",
+  "send_to": "the friend who saw it coming"
+ }
+}

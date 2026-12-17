@@ -297,6 +297,76 @@ def still_friends(p, w, h):  # Frankie: enormous eyes, phone in both hands, alre
     mitts(p, ((366, 940, 56, 74, 14, 1), (654, 940, 56, 74, -14, -1)), skin, 13)
 
 
+def good_news(p, w, h):  # Pablo: sparkling eyes, phone out, about to tell someone everything
+    cream = (254, 237, 206)
+    p.circle(672, 364, 116, fill=cream, width=0, line=None)
+    oval(p, 962, 320, 98, 100, 0, fill=cream, width=0, line=None)
+    oval(p, 926, 236, 46, 22, -10, fill=cream, width=0, line=None)
+    oval(p, 640, 262, 50, 26, -20, fill=cream, width=0, line=None)
+    eye(p, 668, 368, 96, look=(.1, -.1), pupil=.7, w=14)
+    eye(p, 966, 322, 80, look=(.1, -.1), pupil=.7, w=14)
+    beak = path(("m", 778, 400), ("c", 800, 346, 850, 328, 884, 342), ("c", 912, 352, 930, 378, 914, 388), ("c", 880, 398, 820, 426, 778, 400), close=True)
+    p.shape(beak, fill=(252, 188, 48), width=13)
+    p.shape(path(("m", 806, 432), ("q", 862, 474, 908, 416)), width=13)
+    for x, y, a, c in ((420, 130, 20, (234, 180, 109)), (560, 40, -30, (122, 160, 90)), (860, 36, 40, (206, 74, 64)), (1060, 120, -15, (234, 180, 109)),
+                       (330, 290, -40, (206, 74, 64)), (1130, 290, 25, (122, 160, 90)), (1150, 470, -30, (112, 160, 190)), (250, 450, 15, (112, 160, 190))):
+        p.c.save()
+        p.c.rotate(a, x, y)
+        p.rrect(x - 24, y - 12, x + 24, y + 12, 7, fill=c, width=8)
+        p.c.restore()
+    p.c.save()
+    p.c.rotate(-4, 800, 920)
+    p.rrect(630, 690, 970, 1168, 46, fill=(60, 52, 50), width=15)
+    p.rrect(656, 722, 944, 1136, 28, fill=(250, 240, 222), width=0, line=None)
+    p.rrect(676, 770, 924, 890, 32, fill=(150, 178, 106), width=10)
+    p.text(800, 792, "GUESS", "head", 46, INK)
+    p.text(800, 840, "WHAT!!", "head", 46, INK)
+    p.rrect(676, 1050, 872, 1106, 26, line=(176, 156, 132), width=7)
+    p.circle(908, 1078, 27, fill=(112, 160, 190), width=8)
+    p.c.restore()
+    mitts(p, ((628, 960, 58, 88, 12, 1), (974, 930, 58, 88, -14, -1)), (56, 46, 42), 14, knuckle=False)
+
+
+def was_right(p, w, h):  # Leo: one eye open to check you noticed the trophy
+    gold = (248, 190, 90)
+    oval(p, 342, 308, 44, 25, -4, fill=gold, width=0, line=None)
+    oval(p, 456, 294, 34, 22, -4, fill=gold, width=0, line=None)
+    eye(p, 344, 310, 31, look=(.7, .1), lid=.46, lid_fill=(232, 160, 66), w=7)
+    eye(p, 455, 296, 26, look=(.7, .1), lid=.46, lid_fill=(232, 160, 66), w=7)
+    cup, shade = (252, 206, 84), (226, 168, 56)
+    for d in (-1, 1):
+        q = path(("m", 474 + d * 92, 660), ("c", 474 + d * 176, 650, 474 + d * 168, 776, 474 + d * 66, 780))
+        p.shape(q, width=30)
+        p.shape(q, line=cup, width=14)
+    p.shape(path(("m", 372, 630), ("l", 576, 630), ("c", 574, 760, 540, 822, 496, 832), ("l", 496, 872), ("l", 452, 872), ("l", 452, 832), ("c", 408, 822, 374, 760, 372, 630), close=True), fill=cup, width=9)
+    p.shape(path(("m", 398, 660), ("c", 402, 726, 414, 766, 432, 792)), line=(255, 240, 180), width=11)
+    oval(p, 474, 630, 102, 19, 0, fill=shade, width=8)
+    p.rrect(356, 866, 592, 968, 10, fill=(122, 82, 54), width=9)
+    p.text(474, 882, "WAS RIGHT", "head", 35, (255, 240, 206))
+    p.text(474, 926, "AGAIN", "head", 35, (252, 206, 84))
+    sp.heart(p, 474, 722, 1.9, fill=(206, 74, 64))
+
+
+def packed_lunch(p, w, h):  # Coco: a steel tiffin, still warm, for you
+    fur = (203, 134, 78)
+    oval(p, 215, 220, 50, 32, -22, fill=fur, width=0, line=None)
+    oval(p, 392, 156, 50, 27, 12, fill=fur, width=0, line=None)
+    eye(p, 212, 218, 33, look=(.2, -.1), pupil=.66, w=7)
+    eye(p, 406, 160, 28, look=(.2, -.1), pupil=.66, w=7)
+    steel, dark = (214, 220, 224), (176, 186, 194)
+    for x in (366, 572):
+        p.shape(path(("m", x, 440), ("l", x, 226)), width=20)
+        p.shape(path(("m", x, 440), ("l", x, 226)), line=dark, width=8)
+    p.rrect(438, 200, 500, 232, 12, fill=dark, width=9)
+    for y in (376, 308, 240):
+        p.rrect(372, y, 566, y + 66, 12, fill=steel, width=9)
+        p.shape(path(("m", 392, y + 18), ("l", 392, y + 46)), line=(246, 250, 250), width=9)
+    p.rrect(362, 222, 576, 250, 12, fill=dark, width=9)
+    sp.heart(p, 470, 354, 2.1, fill=(206, 74, 64))
+    mitts(p, ((356, 352, 40, 48, 10, 1), (584, 336, 40, 48, -10, -1)), fur, 10)
+    steam(p, 618, 250, 1.0, 9)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -307,6 +377,9 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Ginger/deadpan_F_2": ("deadpan_F", certificate),
     "Rocky/scheming_F_2": ("scheming_F", safety_officer),
     "Frankie/soft_smile_F_2": ("soft_smile_F", still_friends),
+    "Pablo/delighted_F": ("wistful_F", good_news),
+    "Leo/smug_F_2": ("smug_F", was_right),
+    "Coco/delighted_F_2": ("delighted_F", packed_lunch),
 }
 
 
