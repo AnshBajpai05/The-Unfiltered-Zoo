@@ -1,8 +1,8 @@
 {
  "date": "2026-12-20",
  "via": "Picsart connector, approved by the creator in chat on 17 Dec",
- "media": "Picsart Drive: The Unfiltered Zoo/Notices 19 to 21 Dec",
- "note": "Only this slot is scheduled. The other posts of the day still need to be made and approved.",
+ "media": "Picsart Drive: The Unfiltered Zoo/Notices 19 to 21 Dec and Questions 19 to 21 Dec",
+ "note": "The notice and the question are scheduled. The joke of the day still needs to be made and approved; keep it clear of these two times.",
  "posts": [
   {
    "slot": "post_2",
@@ -14,6 +14,18 @@
     "postId": "6b237f6af60528081e7e97fa",
     "submittedAt": "2026-12-17T06:21:29.940Z",
     "contentHash": "ddff1af852f9b70189a685458a440533"
+   }
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261217-23",
+   "state": "scheduled",
+   "at": "2026-12-20T20:30:00+05:30",
+   "statusLookup": {
+    "accountId": "6b1f59ce4bfd67ce56a51132",
+    "postId": "6b2383715f11619907979ff7",
+    "submittedAt": "2026-12-17T06:38:40.470Z",
+    "contentHash": "cec0a2f8bac97c1949f4868f4bc0401b"
    }
   }
  ]

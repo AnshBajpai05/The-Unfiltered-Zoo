@@ -9,7 +9,7 @@ Write either line anywhere in this file, at the start of a line.
 - `AUTO-POST: OFF` stops all publishing until you delete the line.
 - `HOLD: <ID or date>, …` skips those items, for example `HOLD: Z076, 2026-12-20`. Today's IDs and times are in `automation/days/<date>/publish_plan.json`.
 
-HOLD: 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, P-20261217-19, P-20261217-20, P-20261217-21
+HOLD: 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, P-20261217-19, P-20261217-20, P-20261217-21, P-20261217-22, P-20261217-23, P-20261217-24
 
 (14 Dec went out through Picsart, see `automation/days/2026-12-14/picsart.json`. 15 to 18 Dec go out through Picsart too. The hold stops the other publisher from posting those days again. The three notices for 19, 20 and 21 Dec are already scheduled for 12:00, so only those IDs are held.)
 
@@ -25,6 +25,7 @@ HOLD: 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, P-20261217-19,
 - **The pose must act out the line** (creator, 17 Dec 2026). Nobody hugs a pillow in an office chat. Before picking a drawing, say what the character is physically doing while speaking. If no drawing fits, change the scene (`scene_set`, `screen`, props) or queue a new pose in `automation/pose_queue.json`. Never use one that contradicts the conversation.
 - **Another humour people love: notices** (creator, 17 Dec 2026). A short official-sounding message from one friend to another, made to be sent. Make one of the three daily posts a notice. See `automation/CRITIC.md` section 2d.
 - **Questions get shared even more** (creator, 17 Dec 2026). One warm question that brings one person to mind. Trial from 19 Dec: each day is one joke, one notice and one question ("laugh, send, answer"). Rotate the joke through tech, sleepless, grind, rizz, work and exams. See `automation/CRITIC.md` sections 2e and 2f.
+- **Mixed posting times** (creator, 17 Dec 2026: "you can have a mixed schedule, up to you"): vary the times from day to day and match them to the post, such as food at dinner time and sleepless jokes late at night. Keep posts at least two hours apart. Every post still needs the creator's yes first.
 - **Send bar and moving logo** (creator, 17 Dec 2026): every share post asks the reader to send it, in the character's voice, and the logo sits somewhere different on each post of the day. See `automation/CRITIC.md` section 2g.
 - **Free new poses** (creator, 17 Dec 2026: "bring out your creativity and free solution"). When the art tool is down or nothing fits, add a recipe to `codes/pose_remix.py`: new eyes, clothes and props drawn over a drawing we own, chosen for the joke. Never spend credits. At least 15% of the picture must change or the critic treats it as the old drawing. Look at every new remix before using it.
 - **Pictures only.** Reels come later.
