@@ -1,9 +1,21 @@
 {
  "date": "2026-12-19",
  "via": "Picsart connector, approved by the creator in chat on 17 Dec",
- "media": "Picsart Drive: The Unfiltered Zoo/Notices 19 to 21 Dec and Questions 19 to 21 Dec",
- "note": "The notice and the question are scheduled. The joke of the day still needs to be made and approved; keep it clear of these two times.",
+ "media": "Picsart Drive: The Unfiltered Zoo/Notices 19 to 21 Dec and Questions 19 to 21 Dec; the joke is in the Drive root as 2026-12-19_post_3_P-20261219-03_Job_portals.jpg",
+ "note": "All three posts are approved and scheduled. The joke of the day was approved by the creator in chat on 18 Dec and booked for 15:30 IST.",
  "posts": [
+  {
+   "slot": "post_3",
+   "id": "P-20261219-03",
+   "state": "scheduled",
+   "at": "2026-12-19T15:30:00+05:30",
+   "statusLookup": {
+    "accountId": "6b1f59ce4bfd67ce56a51132",
+    "postId": "6b24d785859c19972871a8f5",
+    "submittedAt": "2026-12-18T06:49:39.709Z",
+    "contentHash": "bd7f3360bc45545c5ef33b90487a444f"
+   }
+  },
   {
    "slot": "post_2",
    "id": "P-20261217-19",
