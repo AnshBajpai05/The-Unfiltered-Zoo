@@ -1,0 +1,34 @@
+{
+ "cast": "Leo",
+ "mood": "Dry",
+ "slides": [
+  {
+   "pose": "shocked",
+   "layout": "banner",
+   "logo": "top_right",
+   "sheet": {
+    "head": "GIT BLAME",
+    "rows": [
+     [
+      "Who wrote this?",
+      "Leo"
+     ],
+     [
+      "Who approved it?",
+      "Leo"
+     ]
+    ]
+   },
+   "lines": [
+    "“I withdraw the question.”"
+   ]
+  }
+ ],
+ "caption": "Production is down. The investigation lasted nine seconds.",
+ "alt": "A sweating lion in reading glasses, eyes sliding sideways, holds a laptop of code. Over it, a GIT BLAME table: 'Who wrote this? Leo. Who approved it? Leo.' Lion: 'I withdraw the question.'",
+ "send_to": "the developer who just ran git blame",
+ "id": "P-20261220-03",
+ "title": "Git blame",
+ "lead": "Leo",
+ "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #TechHumor"
+}

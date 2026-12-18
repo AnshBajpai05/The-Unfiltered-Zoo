@@ -384,6 +384,24 @@ def job_hunt(p, w, h):  # Ginger: eleven portal tabs deep, half-lidded, laptop b
     mitts(p, ((86, 600, 40, 46, 10, 1), (556, 600, 40, 46, -10, -1)), (255, 246, 224), 9)
 
 
+def caught_out(p, w, h):  # Leo: reading glasses, eyes sliding away from the blame screen, one sweat drop
+    gold = (244, 184, 84)
+    oval(p, 381, 300, 48, 42, 0, fill=gold, width=0, line=None)
+    oval(p, 477, 286, 42, 38, 0, fill=gold, width=0, line=None)
+    eye(p, 376, 296, 38, look=(-.8, .25), lid=.3, lid_fill=(232, 160, 66), pupil=.3, w=7)
+    eye(p, 480, 281, 33, look=(-.8, .25), lid=.3, lid_fill=(232, 160, 66), pupil=.3, w=7)
+    for cx, cy, r in ((376, 296, 56), (480, 281, 50)):
+        p.circle(cx, cy, r, fill=None, width=8)
+    p.shape(path(("m", 432, 290), ("l", 430, 286)), width=8)
+    drop = path(("m", 588, 230), ("c", 566, 268, 560, 292, 588, 296), ("c", 616, 292, 610, 268, 588, 230), close=True)
+    p.shape(drop, fill=(150, 214, 240), width=6)
+    p.rrect(130, 540, 650, 850, 22, fill=(48, 44, 52), width=9)
+    p.rrect(158, 566, 622, 792, 10, fill=(24, 30, 28), width=6)
+    for i, (x1, c) in enumerate(((330, (150, 230, 160)), (420, (150, 230, 160)), (380, (150, 230, 160)), (460, (240, 130, 110)), (300, (240, 130, 110)))):
+        p.shape(path(("m", 200, 600 + i * 38), ("l", x1 + 100, 600 + i * 38)), line=c, width=14)
+    p.rrect(100, 840, 680, 886, 14, fill=(92, 88, 98), width=8)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -398,6 +416,7 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Leo/smug_F_2": ("smug_F", was_right),
     "Coco/delighted_F_2": ("delighted_F", packed_lunch),
     "Ginger/deadpan_F_3": ("deadpan_F", job_hunt),
+    "Leo/shocked_F_3": ("shocked_F", caught_out),
 }
 
 

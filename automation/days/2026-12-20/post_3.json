@@ -1,0 +1,27 @@
+{
+ "cast": "Coco",
+ "mood": "Kindness",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Coco",
+   "pose": "delighted_F_2",
+   "lines": [
+    "Who always checks",
+    "that you've eaten?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. Then go eat something.",
+   "logo": "top_left",
+   "tone": "blush"
+  }
+ ],
+ "caption": "That question is how some people say I love you.",
+ "hashtags": "#TheUnfilteredZoo #FamilyLove #MumsLove #BestFriends #SendThisToThem",
+ "alt": "A warm-eyed bear holds out a steaming steel tiffin with a heart on it. Text: 'Who always checks that you've eaten?'",
+ "send_to": "the person who asks if you have eaten before saying hello",
+ "id": "P-20261217-23",
+ "title": "Have you eaten",
+ "lead": "Coco"
+}

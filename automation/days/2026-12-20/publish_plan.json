@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-20",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_2",
+   "id": "P-20261217-21",
+   "title": "Still friends?",
+   "type": "post",
+   "at": "12:00",
+   "caption": "It has been four minutes.",
+   "alt": "A frog with enormous worried eyes grips a phone full of sent messages. Text: 'Hi. Just checking we're still friends. I'll ask again in 20 minutes.'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+   "media": [],
+   "note": "already scheduled through Picsart (see picsart.json); do not offer again"
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261220-03",
+   "title": "Git blame",
+   "type": "post",
+   "at": "16:30",
+   "caption": "Production is down. The investigation lasted nine seconds.",
+   "alt": "A sweating lion in reading glasses, eyes sliding sideways, holds a laptop of code. Over it, a GIT BLAME table: 'Who wrote this? Leo. Who approved it? Leo.' Lion: 'I withdraw the question.'",
+   "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #TechHumor",
+   "media": [],
+   "note": "suggested slot, clear of the booked 12:00 and 20:30; needs the creator's yes"
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261217-23",
+   "title": "Have you eaten",
+   "type": "post",
+   "at": "20:30",
+   "caption": "That question is how some people say I love you.",
+   "alt": "A warm-eyed bear holds out a steaming steel tiffin with a heart on it. Text: 'Who always checks that you've eaten?'",
+   "hashtags": "#TheUnfilteredZoo #FamilyLove #MumsLove #BestFriends #SendThisToThem",
+   "media": [],
+   "note": "already scheduled through Picsart (see picsart.json); do not offer again"
+  }
+ ]
+}

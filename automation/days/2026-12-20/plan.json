@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261220-03",
+   "kind": "post",
+   "source": {
+    "id": "P-20261220-03",
+    "kind": "post",
+    "title": "Git blame",
+    "cast": "Leo",
+    "mood": "Dry",
+    "topic": "tech",
+    "spec": {
+     "cast": "Leo",
+     "mood": "Dry",
+     "slides": [
+      {
+       "pose": "shocked",
+       "layout": "banner",
+       "logo": "top_right",
+       "sheet": {
+        "head": "GIT BLAME",
+        "rows": [
+         [
+          "Who wrote this?",
+          "Leo"
+         ],
+         [
+          "Who approved it?",
+          "Leo"
+         ]
+        ]
+       },
+       "lines": [
+        "“I withdraw the question.”"
+       ]
+      }
+     ],
+     "caption": "Production is down. The investigation lasted nine seconds.",
+     "alt": "A sweating lion in reading glasses, eyes sliding sideways, holds a laptop of code. Over it, a GIT BLAME table: 'Who wrote this? Leo. Who approved it? Leo.' Lion: 'I withdraw the question.'",
+     "send_to": "the developer who just ran git blame",
+     "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #TechHumor"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "P-20261217-21",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-21",
+    "kind": "post",
+    "title": "Still friends?",
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "topic": "friends",
+    "spec": {
+     "cast": "Frankie",
+     "mood": "Awkward",
+     "format": "notice",
+     "slides": [
+      {
+       "type": "notice",
+       "cast": "Frankie",
+       "pose": "soft_smile_F_2",
+       "lines": [
+        "Hi. Just checking we're still friends.",
+        "I'll ask again in 20 minutes."
+       ]
+      }
+     ],
+     "caption": "It has been four minutes.",
+     "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+     "alt": "A frog with enormous worried eyes grips a phone full of sent messages. Text: 'Hi. Just checking we're still friends. I'll ask again in 20 minutes.'",
+     "send_to": "the friend who needs to hear it, again"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "P-20261217-23",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-23",
+    "kind": "post",
+    "title": "Have you eaten",
+    "cast": "Coco",
+    "mood": "Kindness",
+    "topic": "friends",
+    "spec": {
+     "cast": "Coco",
+     "mood": "Kindness",
+     "format": "question",
+     "slides": [
+      {
+       "type": "notice",
+       "cast": "Coco",
+       "pose": "delighted_F_2",
+       "lines": [
+        "Who always checks",
+        "that you've eaten?"
+       ],
+       "roomy": true,
+       "send": "Send it to them. Then go eat something.",
+       "logo": "top_left",
+       "tone": "blush"
+      }
+     ],
+     "caption": "That question is how some people say I love you.",
+     "hashtags": "#TheUnfilteredZoo #FamilyLove #MumsLove #BestFriends #SendThisToThem",
+     "alt": "A warm-eyed bear holds out a steaming steel tiffin with a heart on it. Text: 'Who always checks that you've eaten?'",
+     "send_to": "the person who asks if you have eaten before saying hello"
+    },
+    "source": "daily-originals"
+   }
+  }
+ ]
+}

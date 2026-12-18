@@ -1,0 +1,149 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 9,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 9,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Who wrote this? Leo. Who approved it? Leo.' then 'I withdraw the question.' — the inquisitor is the culprit and backs out",
+   "surprise": "expected rage or a cover-up; got a polite withdrawal, like a motion in a meeting",
+   "relatability": "every developer has run git blame and found their own name",
+   "character": "Leo gives verdicts, and here he rules himself out of order with total formality",
+   "visual": "new Leo remix: glasses, side-eye, sweat and a laptop of code under the blame table; the face acts the line",
+   "hook": "'GIT BLAME' with both rows reading Leo stops a developer's thumb",
+   "readability": "big table, punchline alone in two lines below, logo clear in the corner",
+   "freshness": "first git joke this week; new Leo drawing; logo top right",
+   "share": "goes to the developer who just ran git blame on production"
+  },
+  "smile": {
+   "guess": "He blames the intern.",
+   "punchline": "I withdraw the question.",
+   "target": "git blame, and the manager who finds his own commit",
+   "rejected": [
+    "It was like that when I got here.",
+    "I blame the previous developer.",
+    "Who is Leo?",
+    "Moving on.",
+    "Nobody touch anything.",
+    "This is a legacy decision.",
+    "Let's take this offline.",
+    "I'll allow it.",
+    "Great catch, whoever found it."
+   ],
+   "acting": {
+    "Leo": "stares at the blame screen, eyes sliding sideways as he quietly retracts his own question"
+   },
+   "duel": {
+    "against": "P-20261219-03",
+    "wins_because": "same dry turn but the target is the speaker himself, and the table shows the evidence at a glance"
+   }
+  },
+  "weakest": "hook",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 9,
+   "visual": 8,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 8,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'I'll ask again in 20 minutes.' turns a sweet check-in into a schedule",
+   "surprise": "expected 'text me back'; got a repeat timer",
+   "relatability": "anyone with an anxious friend, or who is one, knows this text",
+   "character": "Frankie spirals: huge eyes, phone held in both hands, already composing the next message",
+   "visual": "wide-eyed frog clutching a phone of sent bubbles; the picture shows the worry. Older notice look, no send bar (pre-booked)",
+   "hook": "'Just checking we're still friends.' opens like a message you have received",
+   "readability": "large type, brush-stroked last line, frog clear of the text",
+   "freshness": "first Frankie notice; plain look from before the send-bar change",
+   "share": "goes to the friend who needs to hear it, again"
+  },
+  "smile": {
+   "guess": "Reply when you can.",
+   "punchline": "I'll ask again in 20 minutes.",
+   "target": "Frankie's reassurance-seeking, and the polite 'just checking' text",
+   "rejected": [
+    "No pressure. (Pressure.)",
+    "Please confirm by 5 PM.",
+    "I've drafted three follow-ups.",
+    "Reply with a thumbs up.",
+    "Seen at 4:02. Just noting.",
+    "I'll assume yes.",
+    "Ping me if the answer changes.",
+    "Hi. Are we okay? (Do not answer yet.)"
+   ],
+   "acting": {
+    "Frankie": "holds the phone in both hands against his chest, wide eyes up, a nervous half-smile, thumbs ready"
+   },
+   "duel": {
+    "against": "P-20261217-19",
+    "wins_because": "the same cold-wrapper-around-affection shape, but the timer exposes the character instead of just stating the rule"
+   }
+  },
+  "weakest": "visual",
+  "fix": "none needed (already scheduled; keep as booked)",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 8
+  },
+  "reasons": {
+   "relatability": "'Who always checks that you've eaten?' brings a parent, grandparent or friend to mind at once",
+   "share": "the bar says 'Send it to them. Then go eat something.' and the answer is a named person",
+   "character": "Coco offers food: a hugged, steaming tiffin with a heart, delighted face",
+   "visual": "the tiffin and steam show the answer; legs tucked behind the send bar, logo top left",
+   "hook": "a plain warm question with a person attached",
+   "restraint": "no moral beyond the send line; the reader names the person in their head",
+   "readability": "two big lines on blush paper, bear and tiffin clear of the text, bar legible",
+   "freshness": "first food question; a different tone and logo spot from today's other posts"
+  },
+  "name": {
+   "answers": [
+    "mum",
+    "grandmother",
+    "flatmate",
+    "best friend",
+    "older sibling"
+   ],
+   "feels": "They'd be glad to learn their small daily question was noticed as love.",
+   "rejected": [
+    "Who knows your coffee order?",
+    "Who saves you a plate?",
+    "Who waits up for you?",
+    "Who calls when you're late?",
+    "Who packs extra?",
+    "Who remembers your favourite?",
+    "Who asks if you got home?",
+    "Who reminds you to sleep?"
+   ]
+  },
+  "weakest": "hook",
+  "fix": "none needed (already scheduled; keep as booked)",
+  "round": 1
+ }
+}

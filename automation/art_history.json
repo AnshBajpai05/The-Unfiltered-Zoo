@@ -29,6 +29,12 @@
    "layout": "duo",
    "expr": "shocked_F_2",
    "key": "2026-12-18_post_1_P-20261217-16#1"
+  },
+  {
+   "art": "pose:shocked_F_3.png:m",
+   "layout": "banner",
+   "expr": "shocked",
+   "key": "2026-12-20_post_1_P-20261220-03#1"
   }
  ],
  "Coco": [
@@ -55,6 +61,13 @@
    "layout": "duo",
    "expr": "soft_smile_F",
    "key": "2026-12-18_post_3_P-20261217-17#1"
+  },
+  {
+   "art": "pose:delighted_F_2.png:n",
+   "layout": "notice",
+   "expr": "delighted_F_2",
+   "logo": "top_left",
+   "key": "2026-12-20_post_3_P-20261217-23#1"
   }
  ],
  "Frankie": [
@@ -123,6 +136,13 @@
    "layout": "duo",
    "expr": "crying_F_2",
    "key": "2026-12-18_post_3_P-20261217-17#1"
+  },
+  {
+   "art": "pose:soft_smile_F_2.png:n",
+   "layout": "notice",
+   "expr": "soft_smile_F_2",
+   "logo": "top",
+   "key": "2026-12-20_post_2_P-20261217-21#1"
   }
  ],
  "Rocky": [
