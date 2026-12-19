@@ -1,6 +1,6 @@
 {
- "built": "2026-12-19",
- "count": 242,
+ "built": "2026-12-20",
+ "count": 243,
  "items": [
   {
    "id": "Z001",
@@ -1124,6 +1124,22 @@
     "A. Talk about it",
     "B. Eat in silence",
     "C. I talk about how bad my day was so you can eat in silence"
+   ],
+   "kind": "post",
+   "source": "bank"
+  },
+  {
+   "id": "Z079",
+   "title": "Production incident",
+   "cast": "Leo",
+   "mood": "Pride",
+   "fmt": "Carousel",
+   "pose": "",
+   "parts": [
+    "I found the line that brought down checkout.",
+    "“Who wrote this?” I ask the whole call.",
+    "I open git blame.",
+    "I’d like to withdraw the question."
    ],
    "kind": "post",
    "source": "bank"
@@ -5365,32 +5381,25 @@
    "kind": "post",
    "title": "Git blame",
    "cast": "Leo",
-   "mood": "Pride",
-   "topic": "work",
+   "mood": "Dry",
+   "topic": "tech",
    "spec": {
     "cast": "Leo",
-    "mood": "Pride",
+    "mood": "Dry",
     "slides": [
-     {
-      "title": "PRODUCTION IS DOWN",
-      "pose": "furious",
-      "lines": [
-       "“Who wrote this line?”",
-       "He asked the whole company."
-      ]
-     },
      {
       "pose": "shocked",
       "layout": "banner",
+      "logo": "top_right",
       "sheet": {
        "head": "GIT BLAME",
        "rows": [
         [
-         "Written by",
+         "Who wrote this?",
          "Leo"
         ],
         [
-         "Approved by",
+         "Who approved it?",
          "Leo"
         ]
        ]
@@ -5400,11 +5409,11 @@
       ]
      }
     ],
-    "caption": "He has blamed the previous developer. Also Leo.",
-    "alt": "Two-slide carousel. 1: 'Production is down'. A furious lion: 'Who wrote this line?' He asked the whole company. 2: Git blame shows 'Written by Leo. Approved by Leo.' The lion's jaw drops: 'I withdraw the question.'",
-    "send_to": "the developer who types git blame with confidence"
+    "caption": "Production is down. The investigation lasted nine seconds.",
+    "alt": "A sweating lion in reading glasses, eyes sliding sideways, holds a laptop of code. Over it, a GIT BLAME table: 'Who wrote this? Leo. Who approved it? Leo.' Lion: 'I withdraw the question.'",
+    "send_to": "the developer who just ran git blame",
+    "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #TechHumor"
    },
-   "adapted_from": "Z079",
    "source": "daily-originals"
   },
   {

@@ -35,6 +35,13 @@
    "layout": "banner",
    "expr": "shocked",
    "key": "2026-12-20_post_1_P-20261220-03#1"
+  },
+  {
+   "art": "pose:smug_F_2.png:n",
+   "layout": "notice",
+   "expr": "smug_F_2",
+   "logo": "bar_left",
+   "key": "2026-12-21_post_3_P-20261217-24#1"
   }
  ],
  "Coco": [
@@ -181,6 +188,13 @@
    "layout": "duo",
    "expr": "smug_F",
    "key": "2026-12-18_post_2_P-20261217-18#1"
+  },
+  {
+   "art": "pose:scheming_F_2.png:n",
+   "layout": "notice",
+   "expr": "scheming_F_2",
+   "logo": "top",
+   "key": "2026-12-21_post_2_P-20261217-20#1"
   }
  ],
  "Ginger": [
@@ -232,6 +246,12 @@
    "layout": "banner",
    "expr": "deadpan",
    "key": "2026-12-19_post_3_P-20261219-03#1"
+  },
+  {
+   "art": "pose:sleepy_F_2.png:n",
+   "layout": "side",
+   "expr": "sleepy",
+   "key": "2026-12-21_post_1_P-20261221-01#1"
   }
  ],
  "Pablo": [

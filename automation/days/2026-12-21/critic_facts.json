@@ -1,0 +1,20 @@
+{
+ "post_1": {
+  "id": "P-20261221-01",
+  "mode": "comedy",
+  "blockers": [],
+  "caps": {}
+ },
+ "post_2": {
+  "id": "P-20261217-20",
+  "mode": "notice",
+  "blockers": [],
+  "caps": {}
+ },
+ "post_3": {
+  "id": "P-20261217-24",
+  "mode": "question",
+  "blockers": [],
+  "caps": {}
+ }
+}

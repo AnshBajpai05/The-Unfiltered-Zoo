@@ -402,6 +402,22 @@ def caught_out(p, w, h):  # Leo: reading glasses, eyes sliding away from the bla
     p.rrect(100, 840, 680, 886, 14, fill=(92, 88, 98), width=8)
 
 
+def standup_mug(p, w, h):  # Ginger: eyes nearly shut, both paws round a MONDAY mug, nothing to report
+    cream = (253, 238, 208)
+    oval(p, 246, 284, 76, 48, -4, fill=cream, width=0, line=None)
+    oval(p, 440, 238, 70, 46, -14, fill=cream, width=0, line=None)
+    eye(p, 246, 282, 62, look=(-.2, .3), lid=.68, lid_fill=(238, 160, 76), w=11, bags=(170, 110, 70), shine=False)
+    eye(p, 440, 238, 56, look=(-.2, .3), lid=.62, lid_fill=(238, 160, 76), w=11, bags=(170, 110, 70), shine=False)
+    p.rrect(190, 520, 470, 800, 34, fill=(252, 244, 226), width=11)
+    p.shape(path(("m", 470, 580), ("c", 570, 566, 570, 730, 470, 720)), width=36)
+    p.shape(path(("m", 470, 580), ("c", 570, 566, 570, 730, 470, 720)), line=(252, 244, 226), width=18)
+    oval(p, 330, 520, 140, 26, 0, fill=(92, 56, 34), width=11)
+    p.text(330, 610, "MONDAY", "head", 52, (196, 62, 54))
+    p.text(330, 672, "(loading)", "bold", 28, (140, 112, 84))
+    steam(p, 330, 488, 1.0, 9)
+    mitts(p, ((176, 650, 38, 50, 10, 1), (484, 650, 38, 50, -10, -1)), (255, 246, 224), 9)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -417,6 +433,7 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Coco/delighted_F_2": ("delighted_F", packed_lunch),
     "Ginger/deadpan_F_3": ("deadpan_F", job_hunt),
     "Leo/shocked_F_3": ("shocked_F", caught_out),
+    "Ginger/sleepy_F_2": ("deadpan_F", standup_mug),
 }
 
 

@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'What did you do yesterday?' / 'Sunday.' \u2014 a literal answer to a stand-up question, deadpan",
+   "surprise": "expected 'nothing much'; got the day's name as the whole report",
+   "relatability": "every Monday stand-up has someone with no yesterday to report",
+   "character": "Ginger understates; one word, no elaboration",
+   "visual": "new Ginger remix: eyes nearly shut, paws round a 'MONDAY (loading)' mug; the drawing acts the flat answer",
+   "hook": "'MONDAY STAND-UP' with a team-lead bubble tells a worker the setting at once",
+   "readability": "big bubble, punchline alone on its own line, logo bottom right clear of face",
+   "freshness": "first stand-up joke this week; new Ginger drawing; logo top right, clear of other posts today",
+   "share": "goes to the colleague on your 9:30 call"
+  },
+  "smile": {
+   "guess": "Nothing much.",
+   "punchline": "Sunday.",
+   "target": "stand-up meetings and the manager's 'what did you do' ritual",
+   "rejected": [
+    "Recovered.",
+    "Nothing. Which was the point.",
+    "I attended a nap.",
+    "Blockers: Monday.",
+    "Ask me after coffee.",
+    "I was off the clock.",
+    "Rest. It's in the backlog.",
+    "Same as today, but earlier."
+   ],
+   "acting": {
+    "Ginger": "chin on paw, eyes half shut, answering the team lead without moving"
+   },
+   "duel": {
+    "against": "P-20261219-03",
+    "wins_because": "a single word that answers literally and needs no setup, versus a longer exchange"
+   }
+  },
+  "weakest": "visual",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8,
+   "surprise": 8,
+   "relatability": 9,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 8,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'No further action is needed.' - the calm admin line makes the dragging-along the joke",
+   "surprise": "a booking confirmation for a bad idea, not an invitation",
+   "relatability": "every friend group has the one who gets dragged along",
+   "character": "Rocky signs you up without asking; hard hat and clipboard 'Bad idea No. 47'",
+   "visual": "smug side-eye grin, hard hat, clipboard with two ticks; the face acts the line",
+   "hook": "'You have been added' reads like a real notification",
+   "readability": "two big lines, marked last line, logo top clear of the text",
+   "freshness": "first Rocky notice; hard-hat remix is new",
+   "share": "goes to the friend who always gets dragged along"
+  },
+  "smile": {
+   "guess": "Bring snacks.",
+   "punchline": "No further action is needed.",
+   "target": "the friend's consent, and admin language",
+   "rejected": [
+    "Bring a helmet.",
+    "Dress for bruises.",
+    "Don't tell your mother.",
+    "Bail is separate.",
+    "You're welcome.",
+    "Attendance is mandatory.",
+    "Waiver attached.",
+    "It will be fine."
+   ],
+   "acting": {
+    "Rocky": "grins sideways at you, holding up the numbered clipboard"
+   },
+   "duel": {
+    "against": "P-20261217-19",
+    "wins_because": "the affection is hidden in the threat, so the friend feels chosen as well as warned"
+   }
+  },
+  "weakest": "humour",
+  "fix": "none needed (already scheduled; keep as booked)",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 8
+  },
+  "reasons": {
+   "relatability": "'Who was annoyingly right about you this year?' brings one friend or sibling to mind at once",
+   "share": "the bar says 'Send it to them. They knew.' and the answer is a named person",
+   "character": "Leo gives verdicts: arms crossed, one eyebrow up, a 'WAS RIGHT AGAIN' trophy",
+   "visual": "smug lion, crown and trophy with a heart show the answer; legs tucked behind the send bar",
+   "hook": "'annoyingly right' is a small sting a reader recognises",
+   "restraint": "no moral; the reader names the person in their head",
+   "readability": "two big lines, trophy plate legible, bar clear, logo bar_left",
+   "freshness": "first Leo question; different tone and logo spot from today's other posts"
+  },
+  "name": {
+   "answers": [
+    "best friend",
+    "older sibling",
+    "a parent",
+    "a colleague",
+    "a flatmate"
+   ],
+   "feels": "They'd be glad to learn that being right about someone was noticed as care.",
+   "rejected": [
+    "Who told you so?",
+    "Who saw it coming?",
+    "Who never said I told you so?",
+    "Who gives you honest feedback?",
+    "Who knew you'd get the job?",
+    "Who was right about your ex?",
+    "Who never let you quit?",
+    "Who would you thank first?"
+   ]
+  },
+  "weakest": "hook",
+  "fix": "none needed (already scheduled; keep as booked)",
+  "round": 1
+ }
+}

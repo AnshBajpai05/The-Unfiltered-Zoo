@@ -54,5 +54,9 @@
  "Leo/shocked_F_3.png": {
   "base": "shocked_F.png",
   "changed": 0.424
+ },
+ "Ginger/sleepy_F_2.png": {
+  "base": "deadpan_F.png",
+  "changed": 0.363
  }
 }

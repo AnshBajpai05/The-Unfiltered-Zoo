@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261221-01",
+   "kind": "post",
+   "source": {
+    "id": "P-20261221-01",
+    "kind": "post",
+    "title": "Monday stand-up",
+    "cast": "Ginger",
+    "mood": "Dry",
+    "topic": "work",
+    "spec": {
+     "cast": "Ginger",
+     "mood": "Dry",
+     "slides": [
+      {
+       "title": "MONDAY STAND-UP",
+       "pose": "sleepy",
+       "quote": {
+        "from": "TEAM LEAD",
+        "text": "What did you do yesterday?"
+       },
+       "lines": [
+        "“Sunday.”"
+       ]
+      }
+     ],
+     "caption": "Blockers: Monday.",
+     "alt": "A barely awake cat holding a mug. Title: 'Monday stand-up'. Team lead: 'What did you do yesterday?' Cat: 'Sunday.'",
+     "send_to": "everyone on your 9:30 call"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "P-20261217-20",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-20",
+    "kind": "post",
+    "title": "Next bad idea",
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "topic": "friends",
+    "spec": {
+     "cast": "Rocky",
+     "mood": "Mischief",
+     "format": "notice",
+     "slides": [
+      {
+       "type": "notice",
+       "cast": "Rocky",
+       "pose": "scheming_F_2",
+       "lines": [
+        "You have been added to my next bad idea.",
+        "No further action is needed."
+       ]
+      }
+     ],
+     "caption": "Bring a helmet.",
+     "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+     "alt": "A grinning raccoon in a yellow hard hat holds a clipboard that says 'Bad idea No. 47'. Text: 'You have been added to my next bad idea. No further action is needed.'",
+     "send_to": "the friend who always gets dragged along"
+    },
+    "source": "daily-originals"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "P-20261217-24",
+   "kind": "post",
+   "source": {
+    "id": "P-20261217-24",
+    "kind": "post",
+    "title": "Annoyingly right",
+    "cast": "Leo",
+    "mood": "Soft pride",
+    "topic": "friends",
+    "spec": {
+     "cast": "Leo",
+     "mood": "Soft pride",
+     "format": "question",
+     "slides": [
+      {
+       "type": "notice",
+       "cast": "Leo",
+       "pose": "smug_F_2",
+       "lines": [
+        "Who was annoyingly right",
+        "about you this year?"
+       ],
+       "roomy": true,
+       "send": "Send it to them. They knew.",
+       "logo": "bar_left",
+       "tone": "honey",
+       "show": 0.985
+      }
+     ],
+     "caption": "Tell them. They'll be unbearable, but tell them.",
+     "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #SendThisToThem #YearInReview",
+     "alt": "A smug lion with one eye on you, next to a gold trophy that says 'Was right again'. Text: 'Who was annoyingly right about you this year?'",
+     "send_to": "the friend who saw it coming"
+    },
+    "source": "daily-originals"
+   }
+  }
+ ]
+}
