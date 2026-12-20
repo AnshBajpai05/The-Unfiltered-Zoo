@@ -1,0 +1,31 @@
+{
+ "id": "P-20261222-02",
+ "kind": "post",
+ "title": "Reached?",
+ "cast": "Frankie",
+ "mood": "Worry",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Worry",
+  "format": "question",
+  "slides": [
+   {
+    "type": "notice",
+    "cast": "Frankie",
+    "pose": "confused_F",
+    "lines": [
+     "Who texts “reached”",
+     "the minute you leave?"
+    ],
+    "roomy": true,
+    "send": "Send it to them. They're waiting.",
+    "logo": "bar_left",
+    "tone": "blush"
+   }
+  ],
+  "caption": "They will reply within four seconds. They were already holding the phone.",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #FamilyLove #SendThisToThem #RelatableMemes",
+  "alt": "A frog in a hoodie rests his chin on one hand, a big question mark over his head. Text: 'Who texts \"reached\" the minute you leave?'",
+  "send_to": "the person who asks if you reached"
+ }
+}

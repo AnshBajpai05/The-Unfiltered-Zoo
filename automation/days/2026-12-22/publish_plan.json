@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-22",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_2",
+   "id": "P-20261222-01",
+   "title": "Lunch slot",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Please arrive hungry. Bring the friend who skips meals.",
+   "alt": "A happy bear in a chef's hat hugs a burger beside a huge pot with a heart on it and a ladle. Text: 'Your lunch slot is confirmed for 1 PM. Cancellation is not permitted. I made extra.'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+   "media": []
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261222-02",
+   "title": "Reached?",
+   "type": "post",
+   "at": "17:15",
+   "caption": "They will reply within four seconds. They were already holding the phone.",
+   "alt": "A frog in a hoodie rests his chin on one hand, a big question mark over his head. Text: 'Who texts \"reached\" the minute you leave?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FamilyLove #SendThisToThem #RelatableMemes",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261217-04",
+   "title": "Friday deploy",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Ginger has muted the group. The alerts have not muted Ginger.",
+   "alt": "A glaring orange cat holding a pager that says 'ON CALL 3:07 AM' and a grinning raccoon with his hands over a giant red button. Cat: 'You deployed on a Friday evening?' Raccoon: 'Relax. You're the one on call.'",
+   "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes",
+   "media": []
+  }
+ ]
+}

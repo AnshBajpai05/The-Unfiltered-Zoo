@@ -1,0 +1,30 @@
+{
+ "id": "P-20261222-01",
+ "kind": "post",
+ "title": "Lunch slot",
+ "cast": "Coco",
+ "mood": "Kindness",
+ "spec": {
+  "cast": "Coco",
+  "mood": "Kindness",
+  "format": "notice",
+  "slides": [
+   {
+    "type": "notice",
+    "cast": "Coco",
+    "pose": "delighted_F_3",
+    "lines": [
+     "Your lunch slot is confirmed for 1 PM.",
+     "Cancellation is not permitted. I made extra."
+    ],
+    "logo": "top_left",
+    "tone": "sage",
+    "send": "Send it to someone who skips lunch."
+   }
+  ],
+  "caption": "Please arrive hungry. Bring the friend who skips meals.",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
+  "alt": "A happy bear in a chef's hat hugs a burger beside a huge pot with a heart on it and a ladle. Text: 'Your lunch slot is confirmed for 1 PM. Cancellation is not permitted. I made extra.'",
+  "send_to": "the friend who skips lunch"
+ }
+}

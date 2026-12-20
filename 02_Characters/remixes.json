@@ -58,5 +58,17 @@
  "Ginger/sleepy_F_2.png": {
   "base": "deadpan_F.png",
   "changed": 0.363
+ },
+ "Ginger/side_eye_F_2.png": {
+  "base": "deadpan_F.png",
+  "changed": 0.379
+ },
+ "Rocky/scheming_F_3.png": {
+  "base": "scheming_F.png",
+  "changed": 0.325
+ },
+ "Coco/delighted_F_3.png": {
+  "base": "delighted_F.png",
+  "changed": 0.497
  }
 }

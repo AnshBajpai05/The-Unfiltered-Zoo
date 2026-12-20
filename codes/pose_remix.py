@@ -418,6 +418,51 @@ def standup_mug(p, w, h):  # Ginger: eyes nearly shut, both paws round a MONDAY 
     mitts(p, ((176, 650, 38, 50, 10, 1), (484, 650, 38, 50, -10, -1)), (255, 246, 224), 9)
 
 
+def on_call(p, w, h):  # Ginger: tired eyes, a pager screaming 3 AM at her, not moving
+    cream = (253, 238, 208)
+    oval(p, 250, 268, 78, 46, -4, fill=cream, width=0, line=None)
+    oval(p, 438, 232, 70, 44, -14, fill=cream, width=0, line=None)
+    eye(p, 248, 266, 62, look=(.7, .15), lid=.46, lid_fill=(238, 160, 76), w=11, bags=(170, 110, 70), shine=False)
+    eye(p, 438, 230, 55, look=(.7, .15), lid=.42, lid_fill=(238, 160, 76), w=11, bags=(170, 110, 70), shine=False)
+    p.rrect(170, 470, 470, 800, 40, fill=(56, 52, 58), width=12)
+    p.rrect(196, 506, 444, 700, 18, fill=(214, 70, 60), width=7)
+    p.text(320, 570, "ON CALL", "head", 52, (255, 244, 226))
+    p.text(320, 640, "3:07 AM", "bold", 40, (255, 226, 200))
+    p.circle(320, 750, 22, fill=(236, 240, 244), width=7)
+    for x, y, dx in ((140, 540, -1), (500, 540, 1)):
+        for k in (0, 1, 2):
+            p.shape(path(("m", x + dx * 14 * k, y - 30 + k * 36), ("l", x + dx * (14 * k + 34), y - 44 + k * 36)), width=9)
+    mitts(p, ((190, 760, 40, 36, 10, 1), (450, 760, 40, 36, -10, -1)), (255, 246, 224), 9)
+
+
+def red_button(p, w, h):  # Rocky: one enormous red DEPLOY button, hands hovering over it
+    p.rrect(150, 600, 560, 800, 26, fill=(70, 64, 72), width=11)
+    for k in range(5):
+        p.rrect(190 + k * 68, 640, 238 + k * 68, 690, 8, fill=(250, 240, 222) if k % 2 else (252, 232, 150), width=6)
+    oval(p, 355, 580, 120, 52, 0, fill=(150, 40, 36), width=10)
+    oval(p, 355, 548, 120, 52, 0, fill=(222, 62, 52), width=10)
+    oval(p, 318, 536, 40, 14, -12, fill=(248, 140, 120), width=0, line=None)
+    mitts(p, ((260, 520, 44, 36, -20, 1), (452, 520, 44, 36, 20, -1)), (80, 66, 62), 8, knuckle=False)
+
+
+def head_chef(p, w, h):  # Coco: chef hat, a pot too big for the table, a ladle, plenty for everyone
+    white = (254, 250, 240)
+    for x, y, r in ((190, 40, 56), (270, 4, 66), (350, 40, 56)):
+        p.circle(x, y, r, fill=white, width=9)
+    p.rrect(150, 60, 392, 120, 12, fill=white, width=9)
+    pot = path(("m", 190, 470), ("l", 600, 470), ("l", 580, 690), ("q", 570, 730, 520, 730), ("l", 270, 730), ("q", 220, 730, 210, 690), close=True)
+    p.shape(pot, fill=(176, 186, 196), width=11)
+    p.rrect(170, 452, 620, 490, 14, fill=(206, 214, 222), width=9)
+    p.shape(path(("m", 190, 560), ("l", 150, 560)), width=18)
+    p.shape(path(("m", 600, 560), ("l", 640, 560)), width=18)
+    sp.heart(p, 395, 600, 2.2, fill=(206, 74, 64))
+    p.shape(path(("m", 470, 460), ("l", 640, 260)), width=22)
+    p.shape(path(("m", 470, 460), ("l", 640, 260)), line=(214, 220, 224), width=10)
+    oval(p, 660, 238, 36, 28, -40, fill=(214, 220, 224), width=9)
+    steam(p, 330, 440, 1.0, 9)
+    steam(p, 480, 436, .9, 9)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -434,6 +479,9 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Ginger/deadpan_F_3": ("deadpan_F", job_hunt),
     "Leo/shocked_F_3": ("shocked_F", caught_out),
     "Ginger/sleepy_F_2": ("deadpan_F", standup_mug),
+    "Ginger/side_eye_F_2": ("deadpan_F", on_call),
+    "Rocky/scheming_F_3": ("scheming_F", red_button),
+    "Coco/delighted_F_3": ("delighted_F", head_chef),
 }
 
 

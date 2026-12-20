@@ -1,0 +1,28 @@
+{
+ "cast": "Rocky",
+ "mood": "Mischief",
+ "slides": [
+  {
+   "type": "duo",
+   "left": {
+    "cast": "Ginger",
+    "pose": "side_eye_F_2",
+    "text": "You deployed on a Friday evening?"
+   },
+   "right": {
+    "cast": "Rocky",
+    "pose": "scheming_F_3",
+    "flip": true,
+    "text": "Relax. You're the one on call."
+   },
+   "logo": "top_right"
+  }
+ ],
+ "caption": "Ginger has muted the group. The alerts have not muted Ginger.",
+ "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DeveloperLife #CodingMemes #WorkMemes",
+ "alt": "A glaring orange cat holding a pager that says 'ON CALL 3:07 AM' and a grinning raccoon with his hands over a giant red button. Cat: 'You deployed on a Friday evening?' Raccoon: 'Relax. You're the one on call.'",
+ "send_to": "the teammate who deploys and leaves",
+ "id": "P-20261217-04",
+ "title": "Friday deploy",
+ "lead": "Rocky"
+}

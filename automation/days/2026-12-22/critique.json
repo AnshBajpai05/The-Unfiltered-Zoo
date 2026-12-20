@@ -1,0 +1,149 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 9,
+   "visual": 8.5,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Relax. You're the one on call.' - the deployer is calm because the pain is someone else's",
+   "surprise": "expected 'It'll be fine'; got the blame moved to the listener",
+   "relatability": "every team has someone who ships at 6 PM on a Friday",
+   "character": "Rocky schemes with rubbing paws; Ginger glares, unmoved",
+   "visual": "Ginger's heavy-lidded glare over a pager-style 'ON CALL 3:07 AM' remix; Rocky's hands hover over a giant 'DEPLOY Fri 6:02 PM' button — both drawings act the line",
+   "hook": "'You deployed on a Friday evening?' alarms any developer at once",
+   "readability": "two big bubbles, logo top right clear of both",
+   "freshness": "first deploy joke; new Ginger and Rocky remixes; logo top_right",
+   "share": "goes to the teammate who deploys and leaves"
+  },
+  "smile": {
+   "guess": "It'll be fine.",
+   "punchline": "Relax. You're the one on call.",
+   "target": "the dev who ships on Friday evening and leaves the pager to someone else",
+   "rejected": [
+    "What could go wrong?",
+    "Rollback is a lifestyle.",
+    "I'm not on call.",
+    "Monday me will handle it.",
+    "It worked on my laptop.",
+    "The tests were green. Mostly.",
+    "Ship it before the weekend wakes up.",
+    "Production is a state of mind."
+   ],
+   "acting": {
+    "Ginger": "sits rigid, one eyebrow down, glaring at Rocky",
+    "Rocky": "rubs his paws together beside the laptop, grinning sideways"
+   },
+   "duel": {
+    "against": "P-20261220-03",
+    "wins_because": "the second speaker's calm flips who suffers, in six words; git blame is a one-sided confession"
+   }
+  },
+  "weakest": "hook",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 9,
+   "visual": 9,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Cancellation is not permitted. I made extra.' - cold booking language, warm reason",
+   "surprise": "expected a reminder to eat; got a compulsory lunch with a food-first excuse",
+   "relatability": "every friend group has the person who feeds you without asking",
+   "character": "Coco offers food; the bear is mid-burger, eyes shut, delighted",
+   "visual": "Coco in a chef's hat, burger in one paw, a heart-marked pot and ladle: the drawing carries 'I made extra'",
+   "hook": "'Your lunch slot is confirmed' reads like a real notification",
+   "readability": "two lines, marked last line, logo top right, bar clear",
+   "freshness": "new drawing and new copy, but Coco's last post (20 Dec) also used the notice layout, so freshness is capped at 6",
+   "share": "goes to the friend who skips lunch"
+  },
+  "smile": {
+   "guess": "Please eat something.",
+   "punchline": "I made extra.",
+   "target": "the friend's right to cancel, and admin language",
+   "rejected": [
+    "No refunds on rice.",
+    "Bring yourself. I've brought the rest.",
+    "Dessert is not optional.",
+    "You may not bring a laptop.",
+    "Attendance is taken in samosas.",
+    "Late arrivals get the cold half.",
+    "Your seat has been warmed.",
+    "Hunger is not an excuse."
+   ],
+   "acting": {
+    "Coco": "leans back, eyes shut, happily hugging a burger"
+   },
+   "duel": {
+    "against": "P-20261217-20",
+    "wins_because": "the warmth is in the reason ('I made extra'), not the threat, so the friend feels cooked for"
+   }
+  },
+  "weakest": "freshness",
+  "fix": "none available: every character except Ginger last posted in the notice layout, and Ginger already leads the joke",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'reached?' brings one worried parent, friend or sibling to mind at once",
+   "share": "the bar says 'Send it to them. They're waiting.'; the answer is a named person",
+   "character": "Frankie spirals through what-ifs: chin in hand, a question mark, heavy-lidded worry",
+   "visual": "thinking pose with a question mark acts the 'who?'",
+   "hook": "quoting 'reached' gives an instant familiar sting",
+   "restraint": "no moral; the reader names the person",
+   "readability": "two big lines, bar clear, logo top left",
+   "freshness": "new drawing and new copy, but Frankie's last post (20 Dec) also used the notice layout, so freshness is capped at 6"
+  },
+  "name": {
+   "answers": [
+    "a parent",
+    "a best friend",
+    "an older sibling",
+    "a flatmate",
+    "a partner"
+   ],
+   "feels": "They would be glad to learn that their worrying was read as care.",
+   "rejected": [
+    "Who stays on the phone until you're home?",
+    "Who waits up for you?",
+    "Who texts 'text me when you get home'?",
+    "Who asks if you've reached?",
+    "Who worries when you're late?",
+    "Who checks you got in?",
+    "Who tracks your train?",
+    "Who asks 'did you eat?' first?"
+   ]
+  },
+  "weakest": "freshness",
+  "fix": "none available: every character except Ginger last posted in the notice layout, and Ginger already leads the joke",
+  "round": 1
+ }
+}
