@@ -1,0 +1,27 @@
+{
+ "cast": "Pablo",
+ "mood": "Hope",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Pablo",
+   "pose": "soft_smile_F_2",
+   "lines": [
+    "Who would you call at 3 AM",
+    "without explaining why?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. They'd pick up.",
+   "logo": "top_left",
+   "tone": "sage"
+  }
+ ],
+ "caption": "They'd answer on the second ring and ask nothing yet.",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #3AMThoughts #FriendshipGoals #SendThisToThem",
+ "alt": "A thoughtful penguin in a red scarf holds a phone showing a late-night clock. Text: 'Who would you call at 3 AM without explaining why?'",
+ "send_to": "the person who always picks up",
+ "id": "P-20261222-03",
+ "title": "3 AM call",
+ "lead": "Pablo"
+}

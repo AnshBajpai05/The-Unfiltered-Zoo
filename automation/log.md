@@ -10,3 +10,4 @@
 | 2026-12-19 | post_1 P-20261217-22, post_2 P-20261217-19, post_3 P-20261219-03 | [media](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/tree/daily-media/2026-12-19); joke also in Picsart Drive | Approved by the creator. Picsart: scheduled 12:00, 15:30 and 19:00 IST, see `automation/days/2026-12-19/picsart.json` |
 | 2026-12-20 | post_1 P-20261220-03, post_2 P-20261217-21, post_3 P-20261217-23 | [media](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/tree/daily-media/2026-12-20) | Private fallback · upload manually |
 | 2026-12-21 | post_1 P-20261221-01, post_2 P-20261217-20, post_3 P-20261217-24 | [media](https://github.com/AnshBajpai05/unfiltered-zoo-media/tree/main/2026-12-21) | Delivered · publication pending |
+| 2026-12-22 | post_1 Z100, post_2 Z007, post_3 T001+T002+S001+T003+S003 | [media](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/tree/daily-media/2026-12-22) | Private fallback · upload manually |

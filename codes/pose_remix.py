@@ -418,6 +418,57 @@ def standup_mug(p, w, h):  # Ginger: eyes nearly shut, both paws round a MONDAY 
     mitts(p, ((176, 650, 38, 50, 10, 1), (484, 650, 38, 50, -10, -1)), (255, 246, 224), 9)
 
 
+def password_note(p, w, h):  # Rocky: a yellow sticky note with the new password, held up like a trophy
+    p.c.save()
+    p.c.rotate(-7, 470, 560)
+    p.rrect(300, 400, 650, 700, 12, fill=(252, 226, 96), width=11)
+    p.rrect(300, 400, 650, 450, 10, fill=(238, 204, 70), width=0, line=None)
+    p.text(475, 520, "PASSWORD", "head", 46, INK)
+    p.text(475, 600, "Rocky123", "head", 70, (196, 62, 54))
+    p.shape(path(("m", 360, 664), ("l", 590, 664)), width=6)
+    p.c.restore()
+    mitts(p, ((296, 560, 50, 64, 10, 1), (640, 470, 50, 64, -10, -1)), (110, 102, 96), 12)
+    for x, y in ((90, 140), (610, 80)):
+        p.shape(path(("m", x - 26, y), ("l", x + 26, y)), width=10)
+        p.shape(path(("m", x, y - 26), ("l", x, y + 26)), width=10)
+
+
+def three_am_call(p, w, h):  # Pablo: night cap, a phone showing 3:07 AM and the call button, one star
+    cap = (112, 142, 196)
+    p.shape(path(("m", 260, 90), ("c", 330, -90, 600, -80, 690, 120), ("l", 700, 150), ("c", 560, 100, 400, 110, 260, 170), close=True), fill=cap, width=13)
+    p.shape(path(("m", 690, 120), ("c", 760, 130, 800, 210, 760, 270)), width=13)
+    p.circle(760, 285, 34, fill=(250, 240, 222), width=11)
+    p.c.save()
+    p.c.rotate(-6, 500, 960)
+    p.rrect(330, 640, 700, 1240, 52, fill=(48, 44, 54), width=15)
+    p.rrect(358, 676, 672, 1204, 32, fill=(26, 32, 52), width=0, line=None)
+    p.text(515, 790, "3:07 AM", "head", 72, (250, 240, 222))
+    p.text(515, 880, "Calling...", "bold", 40, (170, 190, 230))
+    p.circle(515, 1060, 70, fill=(120, 190, 110), width=10)
+    p.text(515, 1040, "CALL", "head", 34, (250, 250, 246))
+    p.c.restore()
+    for x, y, r in ((130, 260, 20), (880, 560, 16), (140, 700, 14)):
+        p.circle(x, y, r, fill=(244, 214, 98), width=7)
+
+
+def rejection_letter(p, w, h):  # Ginger: the rejection letter held at arm's length, a red NOT SELECTED stamp, unmoved
+    p.c.save()
+    p.c.rotate(4, 310, 650)
+    p.rrect(80, 440, 540, 840, 14, fill=(252, 248, 238), width=11)
+    p.text(310, 500, "Thank you for", "bold", 34, INK)
+    p.text(310, 542, "applying to us.", "bold", 34, INK)
+    for k in range(3):
+        p.shape(path(("m", 130, 600 + k * 36), ("l", 490 - (k == 2) * 120, 600 + k * 36)), line=(176, 160, 140), width=8)
+    p.c.save()
+    p.c.rotate(-12, 310, 730)
+    p.rrect(130, 680, 490, 790, 12, fill=None, line=(196, 62, 54), width=13)
+    p.text(310, 700, "NOT", "head", 52, (196, 62, 54))
+    p.text(310, 748, "SELECTED", "head", 44, (196, 62, 54))
+    p.c.restore()
+    p.c.restore()
+    mitts(p, ((70, 600, 44, 56, 10, 1), (556, 660, 44, 56, -10, -1)), (255, 246, 224), 9)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -434,6 +485,9 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Ginger/deadpan_F_3": ("deadpan_F", job_hunt),
     "Leo/shocked_F_3": ("shocked_F", caught_out),
     "Ginger/sleepy_F_2": ("deadpan_F", standup_mug),
+    "Rocky/scheming_F_3": ("scheming_F", password_note),
+    "Pablo/soft_smile_F_2": ("soft_smile_F", three_am_call),
+    "Ginger/side_eye_F_2": ("side_eye_F", rejection_letter),
 }
 
 

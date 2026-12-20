@@ -1,0 +1,147 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 9,
+   "visual": 8.5,
+   "hook": 8,
+   "readability": 9,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Depends on the friend.' turns the portal's survey into a threat to the company's referral chances",
+   "surprise": "expected 'Sure/No'; got a verdict on the friend, not the employer",
+   "relatability": "every rejected applicant has received this survey",
+   "character": "Ginger understates: four dry words, no elaboration",
+   "visual": "side-eye over a NOT SELECTED letter acts the flat answer",
+   "hook": "JOB PORTAL bubble sets the scene in a glance",
+   "readability": "bubble, big punchline, cat below, logo bottom left clear of the letter",
+   "freshness": "new Ginger rejection-letter remix; first rejection-survey joke (job portal 19 Dec was a different turn)",
+   "share": "goes to the friend who just got rejected"
+  },
+  "smile": {
+   "guess": "Sure, why not.",
+   "punchline": "Depends on the friend.",
+   "target": "job portals' tone-deaf feedback surveys after a rejection",
+   "rejected": [
+    "Only my enemies.",
+    "Is this a trick question?",
+    "Not selected. Not recommended.",
+    "Sure. Which friend do you hate?",
+    "I'll send you my references.",
+    "Five stars. Zero hires.",
+    "Ask me after I get hired.",
+    "I'd recommend you stop emailing."
+   ],
+   "acting": {
+    "Ginger": "holds up her own NOT SELECTED letter, side-eyeing the survey"
+   },
+   "duel": {
+    "against": "P-20261219-03",
+    "wins_because": "one short answer that flips the survey, versus a form-complaint with no flip"
+   }
+  },
+  "weakest": "hook",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 9,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 9,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Your password is now Rocky123.' then calm 'No further action is needed.'",
+   "surprise": "a reset email that sets the password to the sender's own name",
+   "relatability": "everyone knows a friend with bad password habits",
+   "character": "Rocky is confidently wrong and calls it protection",
+   "visual": "smug side-eye, holding up the PASSWORD Rocky123 sticky note: the picture shows the evidence",
+   "hook": "reads like a real security alert",
+   "readability": "two big lines, marked last line, logo top right clear of text",
+   "freshness": "new Rocky drawing, tone, logo spot and topic (tech), but the notice layout repeats Rocky's last post, so capped at 6",
+   "share": "goes to the friend who reuses one password"
+  },
+  "smile": {
+   "guess": "Please change it.",
+   "punchline": "No further action is needed.",
+   "target": "password policies and Rocky's idea of security",
+   "rejected": [
+    "Do not tell Pablo.",
+    "It is very secure.",
+    "I have also changed yours.",
+    "Please do not write it down.",
+    "It has a number now.",
+    "You're welcome.",
+    "Capital R, as a courtesy.",
+    "Your old one was fine, mine is better."
+   ],
+   "acting": {
+    "Rocky": "leans back in sunglasses with popcorn, watching you try to log in"
+   },
+   "duel": {
+    "against": "P-20261217-20",
+    "wins_because": "the same admin calm, but pointing at something every reader has lived (passwords)"
+   }
+  },
+  "weakest": "relatability",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'Who would you call at 3 AM' brings one person to mind instantly",
+   "share": "send bar says 'They'd pick up.' and the answer is a named person",
+   "character": "Pablo's heavy-lidded, faraway look; he asks the unexpected question",
+   "visual": "night cap, 3:07 AM calling screen and a sleepy smile act the question",
+   "hook": "3 AM is a stopping word",
+   "restraint": "no moral, nothing explained",
+   "readability": "three lines with marked last, bar clear, logo top left",
+   "freshness": "first 3 AM question, new Pablo drawing, tone and logo spot; the notice layout repeats Pablo's last post, so capped at 6"
+  },
+  "name": {
+   "answers": [
+    "best friend",
+    "a sibling",
+    "a parent",
+    "an old roommate"
+   ],
+   "feels": "They'd be glad to learn they are the person someone trusts without needing a reason.",
+   "rejected": [
+    "Who knows your worst 3 AM thought?",
+    "Who would you wake up for good news?",
+    "Who stays up with you?",
+    "Who do you trust with silence?",
+    "Who do you text when you can't sleep?",
+    "Who never asks what's wrong?",
+    "Who would answer on the first ring?",
+    "Who's your 3 AM person?"
+   ]
+  },
+  "weakest": "character",
+  "fix": "none needed",
+  "round": 1
+ }
+}

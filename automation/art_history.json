@@ -195,6 +195,13 @@
    "expr": "scheming_F_2",
    "logo": "top",
    "key": "2026-12-21_post_2_P-20261217-20#1"
+  },
+  {
+   "art": "pose:scheming_F_3.png:n",
+   "layout": "notice",
+   "expr": "scheming_F_3",
+   "logo": "top_right",
+   "key": "2026-12-22_post_2_P-20261222-02#1"
   }
  ],
  "Ginger": [
@@ -252,6 +259,12 @@
    "layout": "side",
    "expr": "sleepy",
    "key": "2026-12-21_post_1_P-20261221-01#1"
+  },
+  {
+   "art": "pose:side_eye_F_2.png:n",
+   "layout": "side",
+   "expr": "side_eye",
+   "key": "2026-12-22_post_1_Z100#1"
   }
  ],
  "Pablo": [
@@ -285,6 +298,13 @@
    "expr": "delighted_F",
    "logo": "bar_right",
    "key": "2026-12-19_post_1_P-20261217-22#1"
+  },
+  {
+   "art": "pose:soft_smile_F_2.png:n",
+   "layout": "notice",
+   "expr": "soft_smile_F_2",
+   "logo": "top_left",
+   "key": "2026-12-22_post_3_P-20261222-03#1"
   }
  ]
 }

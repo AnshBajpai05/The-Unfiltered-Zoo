@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z100",
+   "kind": "post",
+   "source": {
+    "id": "Z100",
+    "title": "Recruiter email",
+    "cast": "Ginger",
+    "mood": "Wry",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "“We were really impressed with your background.”",
+     "“We’ve decided to move forward with other candidates.”",
+     "“How likely are you to recommend us to a friend?”",
+     "Depends on the friend."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "Z007",
+   "kind": "post",
+   "source": {
+    "id": "Z007",
+    "title": "Group project",
+    "cast": "Leo",
+    "mood": "Pride",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "“Everyone put your name on the slide.”",
+     "“Where should we put yours, Leo?”",
+     "“Check the file properties.”"
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "T001+T002+S001+T003+S003",
+   "kind": "post",
+   "bundle": [
+    "T001",
+    "T002",
+    "S001",
+    "T003",
+    "S003"
+   ],
+   "source": [
+    {
+     "cast": "Frankie",
+     "twin": "Ginger",
+     "mood": "Drained",
+     "title": "The long week",
+     "parts": [
+      "me and twin trying to remember if all that happened today or yesterday"
+     ],
+     "pose": "Both on a lakeside wall at dusk. Frankie still has his work badge on. Ginger watches a single duck.",
+     "aside": "It’s Tuesday.",
+     "fmt": "Me & Twin",
+     "id": "T001",
+     "partner": "Ginger",
+     "kind": "post",
+     "source": "twins"
+    },
+    {
+     "cast": "Rocky",
+     "twin": "Leo",
+     "mood": "Chaos",
+     "title": "The shortcut",
+     "parts": [
+      "me and bro watching the bus we got off to take a shortcut go past us again"
+     ],
+     "pose": "Rocky holds a folded map. Leo stares through the bus window at their empty seats.",
+     "aside": "We waved.",
+     "fmt": "Me & Twin",
+     "id": "T002",
+     "partner": "Leo",
+     "kind": "post",
+     "source": "twins"
+    },
+    {
+     "id": "S001",
+     "cast": "Ginger",
+     "twin": "Rocky",
+     "mood": "Dry",
+     "title": "Door policy",
+     "parts": [
+      "my brother came into my room, turned the light on, looked at me and left the door open"
+     ],
+     "pose": "Ginger under a blanket, Rocky already halfway down the hall.",
+     "aside": "A very productive visit.",
+     "fmt": "Siblings",
+     "partner": "Rocky",
+     "kind": "post",
+     "source": "siblings"
+    },
+    {
+     "cast": "Pablo",
+     "twin": "Coco",
+     "mood": "Comfort",
+     "title": "The driveway",
+     "parts": [
+      "me and twin 47 minutes after “text me when you get home”"
+     ],
+     "pose": "Parked outside Coco’s house. Both still strapped in, porch light on, takeaway bag empty.",
+     "aside": "We live six minutes apart.",
+     "fmt": "Me & Twin",
+     "id": "T003",
+     "partner": "Coco",
+     "kind": "post",
+     "source": "twins"
+    },
+    {
+     "id": "S003",
+     "cast": "Coco",
+     "twin": "Ginger",
+     "mood": "Tender",
+     "title": "The apology",
+     "parts": [
+      "my sister and I haven’t spoken since lunch but she just slid a plate of cut mango through the door"
+     ],
+     "pose": "Coco on the floor. One paw and a plate visible through the gap.",
+     "aside": "She gave me the seed too.",
+     "fmt": "Siblings",
+     "partner": "Ginger",
+     "kind": "post",
+     "source": "siblings"
+    }
+   ]
+  }
+ ]
+}

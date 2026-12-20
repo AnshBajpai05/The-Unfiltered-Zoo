@@ -1,0 +1,31 @@
+{
+ "id": "P-20261222-02",
+ "kind": "post",
+ "title": "Password reset",
+ "cast": "Rocky",
+ "mood": "Mischief",
+ "topic": "tech",
+ "spec": {
+  "cast": "Rocky",
+  "mood": "Mischief",
+  "format": "notice",
+  "slides": [
+   {
+    "type": "notice",
+    "cast": "Rocky",
+    "pose": "smug_F",
+    "lines": [
+     "Your password is now Rocky123.",
+     "No further action is needed."
+    ],
+    "send": "Send it to your IT department.",
+    "logo": "top_right",
+    "tone": "honey"
+   }
+  ],
+  "caption": "For your protection. Mostly mine.",
+  "hashtags": "#TheUnfilteredZoo #TechHumor #ProgrammerHumor #PasswordProblems #SendThisToAFriend",
+  "alt": "A smug raccoon in a yellow hard hat grins at you. Text: 'Your password is now Rocky123. No further action is needed.'",
+  "send_to": "the friend who reuses one password everywhere"
+ }
+}

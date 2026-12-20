@@ -1,0 +1,25 @@
+{
+ "cast": "Ginger",
+ "mood": "Dry",
+ "slides": [
+  {
+   "pose": "side_eye",
+   "logo": "bottom_left",
+   "quote": {
+    "from": "JOB PORTAL",
+    "text": "Would you recommend us to a friend?"
+   },
+   "lines": [
+    "“Depends on the friend.”"
+   ],
+   "layout": "side"
+  }
+ ],
+ "caption": "Rate your experience: we'll be in touch. (We won't.)",
+ "alt": "A grumpy orange cat holds a rejection letter stamped NOT SELECTED. Job portal bubble: 'Would you recommend us to a friend?' Cat: 'Depends on the friend.'",
+ "send_to": "anyone who just got a rejection email with a feedback survey",
+ "id": "Z100",
+ "title": "Recruiter survey",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #JobSearch #CorporateHumor #RejectionEmail #WorkMemes"
+}

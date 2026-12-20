@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-22",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_2",
+   "id": "P-20261222-02",
+   "title": "Password reset",
+   "type": "post",
+   "at": "12:15",
+   "caption": "For your protection. Mostly mine.",
+   "alt": "A smug raccoon in a yellow hard hat grins at you. Text: 'Your password is now Rocky123. No further action is needed.'",
+   "hashtags": "#TheUnfilteredZoo #TechHumor #ProgrammerHumor #PasswordProblems #SendThisToAFriend",
+   "media": []
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261222-03",
+   "title": "3 AM call",
+   "type": "post",
+   "at": "17:15",
+   "caption": "They'd answer on the second ring and ask nothing yet.",
+   "alt": "A thoughtful penguin in a red scarf holds a phone showing a late-night clock. Text: 'Who would you call at 3 AM without explaining why?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #3AMThoughts #FriendshipGoals #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "Z100",
+   "title": "Recruiter survey",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Rate your experience: we'll be in touch. (We won't.)",
+   "alt": "A grumpy orange cat holds a rejection letter stamped NOT SELECTED. Job portal bubble: 'Would you recommend us to a friend?' Cat: 'Depends on the friend.'",
+   "hashtags": "#TheUnfilteredZoo #JobSearch #CorporateHumor #RejectionEmail #WorkMemes",
+   "media": []
+  }
+ ]
+}
