@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "host": "daily-media branch",
+ "host": "public media repo",
  "items": [
   {
    "slot": "post_2",
@@ -11,7 +11,9 @@
    "caption": "Bring a helmet.",
    "alt": "A grinning raccoon in a yellow hard hat holds a clipboard that says 'Bad idea No. 47'. Text: 'You have been added to my next bad idea. No further action is needed.'",
    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipMemes #SendThisToAFriend #RelatableMemes",
-   "media": []
+   "media": [
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-21/2026-12-21_post_2_P-20261217-20_01.jpg"
+   ]
   },
   {
    "slot": "post_3",
@@ -22,7 +24,9 @@
    "caption": "Tell them. They'll be unbearable, but tell them.",
    "alt": "A smug lion with one eye on you, next to a gold trophy that says 'Was right again'. Text: 'Who was annoyingly right about you this year?'",
    "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #SendThisToThem #YearInReview",
-   "media": []
+   "media": [
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-21/2026-12-21_post_3_P-20261217-24_01.jpg"
+   ]
   },
   {
    "slot": "post_1",
@@ -33,7 +37,9 @@
    "caption": "Blockers: Monday.",
    "alt": "A barely awake cat holding a mug. Title: 'Monday stand-up'. Team lead: 'What did you do yesterday?' Cat: 'Sunday.'",
    "hashtags": "#TheUnfilteredZoo #MondayMotivation #CorporateHumor #StandUpMeeting #WorkMemes",
-   "media": []
+   "media": [
+    "https://anshbajpai05.github.io/unfiltered-zoo-media/2026-12-21/2026-12-21_post_1_P-20261221-01_01.jpg"
+   ]
   }
  ]
 }
