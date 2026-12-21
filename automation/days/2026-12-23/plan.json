@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z116",
+   "kind": "post",
+   "source": {
+    "id": "Z116",
+    "title": "Interview silence",
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "They said “We’ll get back to you by Friday.”",
+     "It’s Friday, 5:58.",
+     "I’ve just checked Spam.",
+     "And, for reasons I can’t defend, Sent."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "Z118",
+   "kind": "post",
+   "source": {
+    "id": "Z118",
+    "title": "Creative feedback",
+    "cast": "Ginger",
+    "mood": "Wry",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "“Can you make it pop?”",
+     "I send three versions with different colours.",
+     "“Love the new direction.”",
+     "That’s the invoice."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z041",
+   "kind": "post",
+   "source": {
+    "id": "Z041",
+    "title": "Moving cities",
+    "cast": "Pablo",
+    "mood": "Proud",
+    "fmt": "Picture",
+    "pose": "Pablo looks at a map of his old neighbourhood.",
+    "parts": [
+     "How can I still know every shortcut and have nobody left to surprise?"
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  }
+ ]
+}

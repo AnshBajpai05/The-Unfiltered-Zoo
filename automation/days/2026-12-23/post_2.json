@@ -1,0 +1,27 @@
+{
+ "cast": "Frankie",
+ "mood": "Tender",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Frankie",
+   "pose": "cringe_F",
+   "lines": [
+    "This is to confirm I reread your last message eleven times.",
+    "It was fine.",
+    "You're fine."
+   ],
+   "send": "Send it to your overthinking friend.",
+   "logo": "top_left",
+   "tone": "blush"
+  }
+ ],
+ "caption": "Reviewed. Approved. Please stop checking.",
+ "hashtags": "#TheUnfilteredZoo #Overthinking #BestFriends #AnxiousButTrying #SendThisToAFriend",
+ "alt": "A nervous green frog in an olive hoodie, wincing. Text: 'This is to confirm I reread your last message eleven times. It was fine. You're fine.'",
+ "send_to": "the friend who is sure they said something weird",
+ "id": "P-20261223-02",
+ "title": "Message reviewed",
+ "lead": "Frankie"
+}

@@ -1,0 +1,25 @@
+{
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "slides": [
+  {
+   "title": "CODE REVIEW",
+   "pose": "panicked",
+   "quote": {
+    "from": "REVIEWER",
+    "text": "Why is this function 400 lines?"
+   },
+   "lines": [
+    "“2 AM me was very confident.”"
+   ],
+   "logo": "bottom_right"
+  }
+ ],
+ "caption": "Blame is a team sport. He's not on the team anymore.",
+ "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #CodeReview #DevLife #TechHumor",
+ "alt": "A panicked green frog in an olive hoodie. Title: 'Code review'. Reviewer: 'Why is this function 400 lines?' Frog: '2 AM me was very confident.'",
+ "send_to": "the developer whose commit says 'final fix v2'",
+ "id": "P-20261223-01",
+ "title": "2 AM code",
+ "lead": "Frankie"
+}

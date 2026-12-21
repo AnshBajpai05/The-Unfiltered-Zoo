@@ -1,0 +1,27 @@
+{
+ "cast": "Ginger",
+ "mood": "Hope",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Ginger",
+   "pose": "deadpan_F",
+   "lines": [
+    "Who asks how it went",
+    "and actually waits for the answer?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. They listen.",
+   "logo": "top_right",
+   "tone": "cream"
+  }
+ ],
+ "caption": "Even the long version. Even the boring bits.",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #Friendship #GoodListener #SendThisToThem",
+ "alt": "A dry orange cat looks straight at you with a flat, patient face. Text: 'Who asks how it went and actually waits for the answer?'",
+ "send_to": "the friend who listens to the whole story",
+ "id": "P-20261223-03",
+ "title": "How it went",
+ "lead": "Ginger"
+}
