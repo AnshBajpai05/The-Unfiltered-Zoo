@@ -11,3 +11,4 @@
 | 2026-12-20 | post_1 P-20261220-03, post_2 P-20261217-21, post_3 P-20261217-23 | [media](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/tree/daily-media/2026-12-20) | Private fallback · upload manually |
 | 2026-12-21 | post_1 P-20261221-01, post_2 P-20261217-20, post_3 P-20261217-24 | [media](https://github.com/AnshBajpai05/unfiltered-zoo-media/tree/main/2026-12-21) | Delivered · publication pending |
 | 2026-12-22 | post_1 Z100, post_2 Z007, post_3 T001+T002+S001+T003+S003 | [media](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/tree/daily-media/2026-12-22) | Private fallback · upload manually |
+| 2026-12-23 | post_1 Z116, post_2 Z118, post_3 Z041 | [media](https://github.com/AnshBajpai05/The-Unfiltered-Zoo/tree/daily-media/2026-12-23) | Private fallback · upload manually |

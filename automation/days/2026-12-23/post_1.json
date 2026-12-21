@@ -1,25 +1,25 @@
 {
- "cast": "Frankie",
- "mood": "Awkward",
+ "cast": "Ginger",
+ "mood": "Dry",
  "slides": [
   {
-   "title": "CODE REVIEW",
-   "pose": "panicked",
+   "title": "EXAM HALL",
+   "pose": "deadpan",
    "quote": {
-    "from": "REVIEWER",
-    "text": "Why is this function 400 lines?"
+    "from": "INVIGILATOR",
+    "text": "Any questions?"
    },
    "lines": [
-    "“2 AM me was very confident.”"
+    "“Yes. Is this the right exam?”"
    ],
-   "logo": "bottom_right"
+   "logo": "top_right"
   }
  ],
- "caption": "Blame is a team sport. He's not on the team anymore.",
- "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #CodeReview #DevLife #TechHumor",
- "alt": "A panicked green frog in an olive hoodie. Title: 'Code review'. Reviewer: 'Why is this function 400 lines?' Frog: '2 AM me was very confident.'",
- "send_to": "the developer whose commit says 'final fix v2'",
+ "caption": "Page one answered everything. Just not this paper's.",
+ "alt": "A deadpan orange cat at an exam desk. Title: 'Exam hall'. Invigilator: 'Any questions?' Cat: 'Yes. Is this the right exam?'",
+ "send_to": "the friend who revised the wrong unit",
  "id": "P-20261223-01",
- "title": "2 AM code",
- "lead": "Frankie"
+ "title": "Right exam",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeHumor #ExamMemes"
 }

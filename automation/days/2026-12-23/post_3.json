@@ -1,27 +1,27 @@
 {
- "cast": "Ginger",
- "mood": "Hope",
+ "cast": "Coco",
+ "mood": "Comfort",
  "format": "question",
  "slides": [
   {
    "type": "notice",
-   "cast": "Ginger",
-   "pose": "deadpan_F",
+   "cast": "Coco",
+   "pose": "sleepy_F_2",
    "lines": [
-    "Who asks how it went",
-    "and actually waits for the answer?"
+    "Who always saves you",
+    "the last bite?"
    ],
    "roomy": true,
-   "send": "Send it to them. They listen.",
-   "logo": "top_right",
-   "tone": "cream"
+   "send": "Send it to them. They saved you one.",
+   "logo": "top_left",
+   "tone": "sage"
   }
  ],
- "caption": "Even the long version. Even the boring bits.",
- "hashtags": "#TheUnfilteredZoo #BestFriends #Friendship #GoodListener #SendThisToThem",
- "alt": "A dry orange cat looks straight at you with a flat, patient face. Text: 'Who asks how it went and actually waits for the answer?'",
- "send_to": "the friend who listens to the whole story",
+ "caption": "They said they weren't hungry. They were lying.",
+ "alt": "A cosy brown bear leaning back on a pillow, hugging a warm steel tiffin with a heart on it. Text: 'Who always saves you the last bite?'",
+ "send_to": "the person who always saves you a plate",
  "id": "P-20261223-03",
- "title": "How it went",
- "lead": "Ginger"
+ "title": "Last bite",
+ "lead": "Coco",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #FoodLovers #FriendshipGoals #SendThisToThem"
 }

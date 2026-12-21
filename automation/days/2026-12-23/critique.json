@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 9,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'Yes. Is this the right exam?' - the only question is whether she is even in the right room",
+   "surprise": "expected 'No'; got a question that reveals the whole paper was a stranger",
+   "relatability": "every student has opened a paper and not recognised a single unit",
+   "character": "Ginger understates: flat, polite, devastating, chin on paw",
+   "visual": "unimpressed chin-on-paw side look acts the quiet doubt",
+   "hook": "EXAM HALL title plus INVIGILATOR bubble sets the scene at a glance",
+   "readability": "title, small bubble, big punchline, cat below, logo top right clear",
+   "freshness": "first wrong-paper joke; Ginger deadpan_F original unused for 8 looks; earlier exam posts were Unit 4 and exam sheets",
+   "share": "goes to the friend who revised the wrong unit"
+  },
+  "smile": {
+   "guess": "No.",
+   "punchline": "Yes. Is this the right exam?",
+   "target": "exam-hall rituals and the student's own revision",
+   "rejected": [
+    "Yes. Can I start over?",
+    "Only one: why.",
+    "Is Unit 4 on this paper?",
+    "Yes. When does the panic start?",
+    "Can I have my pen back? It's mine.",
+    "Which subject is this?",
+    "Yes. May I phone a friend?",
+    "Is there a Plan B paper?"
+   ],
+   "acting": {
+    "Ginger": "chin on paw, side-eyeing the paper in a flat stare"
+   },
+   "duel": {
+    "against": "P-20261216-02",
+    "wins_because": "one short question exposes the whole situation, versus a longer Unit 4 setup"
+   }
+  },
+  "weakest": "visual",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 9,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Nobody knows why. Do not touch it.' - the working code is treated as a fragile miracle",
+   "surprise": "expected congratulations; got a warning to leave it alone",
+   "relatability": "every developer has code that works for no known reason",
+   "character": "Frankie spirals and half-weeps, protecting the fragile win",
+   "visual": "hands on cheeks, tears and open mouth act the relief and dread together",
+   "hook": "'Your code is finally working' reads like a real build notice",
+   "readability": "two big lines, marked last line, bar clear, logo bar right",
+   "freshness": "first code-works notice; new Frankie drawing, blush tone, bar_right logo; notice layout repeats this character's last post, so capped at 6",
+   "share": "goes to the teammate whose fix is held together by luck"
+  },
+  "smile": {
+   "guess": "Great job.",
+   "punchline": "Do not touch it.",
+   "target": "fragile code nobody understands",
+   "rejected": [
+    "Please do not deploy on Friday.",
+    "Nobody knows why. Do not breathe.",
+    "Do not look at it.",
+    "Please do not add a comment.",
+    "Do not refactor it. Ever.",
+    "It works. Treat it kindly.",
+    "We have chosen not to know.",
+    "It runs. That is enough."
+   ],
+   "acting": {
+    "Frankie": "hands on cheeks, tearful, guarding the working screen"
+   },
+   "duel": {
+    "against": "P-20261222-02",
+    "wins_because": "a tender warning about something every reader owns, rather than a gag at their expense"
+   }
+  },
+  "weakest": "visual",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'Who always saves you the last bite?' brings one specific person to mind at once",
+   "share": "send bar 'They saved you one.' and the answer is a named person",
+   "character": "Coco offers food and comfort, leaning back with a warm tiffin",
+   "visual": "steaming heart tiffin hugged on a pillow shows the saved bite",
+   "hook": "'last bite' is a small act people feel they know",
+   "restraint": "no moral, no explaining; the reader names the person",
+   "readability": "two big lines, marked last line, bar clear, logo top left",
+   "freshness": "first food question; new Coco remix, sage tone, top_left logo; notice layout repeats this character's last post, so capped at 6"
+  },
+  "name": {
+   "answers": [
+    "a parent",
+    "best friend",
+    "a sibling",
+    "a flatmate",
+    "a grandparent"
+   ],
+   "feels": "They'd be glad to learn the small plate they kept aside was remembered.",
+   "rejected": [
+    "Who always makes sure you ate?",
+    "Who shares their fries without asking?",
+    "Who cooks for you when you're sick?",
+    "Who knows your order?",
+    "Who packs extra for you?",
+    "Who stays up to feed you?",
+    "Who gives you the bigger half?",
+    "Who texts 'did you eat?'"
+   ]
+  },
+  "weakest": "character",
+  "fix": "none needed",
+  "round": 1
+ }
+}

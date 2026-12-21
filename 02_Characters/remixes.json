@@ -70,5 +70,13 @@
  "Ginger/side_eye_F_2.png": {
   "base": "side_eye_F.png",
   "changed": 0.455
+ },
+ "Coco/soft_smile_F_2.png": {
+  "base": "soft_smile_F.png",
+  "changed": 0.22
+ },
+ "Coco/sleepy_F_2.png": {
+  "base": "sleepy_F.png",
+  "changed": 0.2
  }
 }

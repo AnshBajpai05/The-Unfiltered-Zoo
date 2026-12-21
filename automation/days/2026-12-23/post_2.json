@@ -1,27 +1,26 @@
 {
  "cast": "Frankie",
- "mood": "Tender",
+ "mood": "Awkward",
  "format": "notice",
  "slides": [
   {
    "type": "notice",
    "cast": "Frankie",
-   "pose": "cringe_F",
+   "pose": "panicked_F",
    "lines": [
-    "This is to confirm I reread your last message eleven times.",
-    "It was fine.",
-    "You're fine."
+    "Your code is finally working.",
+    "Nobody knows why. Do not touch it."
    ],
-   "send": "Send it to your overthinking friend.",
-   "logo": "top_left",
+   "send": "Send it to whoever wrote it.",
+   "logo": "bar_right",
    "tone": "blush"
   }
  ],
- "caption": "Reviewed. Approved. Please stop checking.",
- "hashtags": "#TheUnfilteredZoo #Overthinking #BestFriends #AnxiousButTrying #SendThisToAFriend",
- "alt": "A nervous green frog in an olive hoodie, wincing. Text: 'This is to confirm I reread your last message eleven times. It was fine. You're fine.'",
- "send_to": "the friend who is sure they said something weird",
+ "caption": "Please. I am begging you. Step away from the keyboard.",
+ "alt": "A tearful, wide-mouthed green frog in an olive hoodie, hands on his cheeks. Text: 'Your code is finally working. Nobody knows why. Do not touch it.'",
+ "send_to": "the teammate whose fix is held together by luck",
  "id": "P-20261223-02",
- "title": "Message reviewed",
- "lead": "Frankie"
+ "title": "Do not touch it",
+ "lead": "Frankie",
+ "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #DevLife #CodingMemes #SendThisToAFriend"
 }
