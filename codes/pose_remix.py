@@ -469,6 +469,41 @@ def rejection_letter(p, w, h):  # Ginger: the rejection letter held at arm's len
     mitts(p, ((70, 600, 44, 56, 10, 1), (556, 660, 44, 56, -10, -1)), (255, 246, 224), 9)
 
 
+def unread_syllabus(p, w, h):  # Rocky: a closed fat textbook on his belly, a pen behind the ear, a plan that is you
+    p.c.save()
+    p.c.rotate(-9, 520, 520)
+    p.rrect(330, 400, 720, 650, 16, fill=(70, 98, 150), width=11)
+    p.rrect(346, 416, 704, 634, 8, fill=(88, 120, 176), width=0, line=None)
+    p.shape(path(("m", 330, 650), ("l", 330, 668), ("l", 720, 668), ("l", 720, 650)), fill=(252, 246, 228), width=8)
+    p.rrect(440, 450, 690, 560, 10, fill=(252, 244, 220), width=7)
+    p.text(565, 478, "SYLLABUS", "head", 40, INK)
+    p.text(565, 526, "(unopened)", "bold", 28, (196, 62, 54))
+    p.c.restore()
+    mitts(p, ((372, 470, 46, 38, 12, 1), (712, 440, 40, 38, -12, -1)), (118, 108, 100), 10)
+    for x, y in ((760, 150), (840, 260)):
+        p.shape(path(("m", x - 22, y), ("l", x + 22, y)), width=9)
+        p.shape(path(("m", x, y - 22), ("l", x, y + 22)), width=9)
+
+
+def reached_home(p, w, h):  # Ginger: phone held up showing "Reached home?", unimpressed, already knows the answer
+    p.c.save()
+    p.c.rotate(-7, 300, 720)
+    p.rrect(130, 520, 470, 900, 40, fill=(48, 44, 54), width=13)
+    p.rrect(152, 556, 448, 868, 24, fill=(250, 244, 230), width=0, line=None)
+    p.rrect(170, 590, 420, 670, 22, fill=(214, 236, 196), width=7)
+    p.text(295, 606, "Reached", "bold", 32, INK)
+    p.text(295, 640, "home?", "bold", 32, INK)
+    p.rrect(190, 700, 430, 760, 20, fill=(228, 224, 214), width=6)
+    p.text(310, 718, "typing...", "bold", 28, (140, 128, 112))
+    p.rrect(170, 790, 420, 850, 20, fill=(214, 236, 196), width=7)
+    p.text(295, 806, "Reached?", "bold", 28, INK)
+    p.c.restore()
+    mitts(p, ((120, 700, 40, 52, 10, 1), (480, 760, 40, 52, -10, -1)), (255, 246, 224), 9)
+    for x, y in ((520, 560), (570, 640)):
+        p.circle(x, y, 20, fill=(214, 72, 66), width=7)
+        p.text(x, y - 14, "1", "head", 26, (255, 250, 240))
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -489,6 +524,8 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/soft_smile_F_2": ("soft_smile_F", three_am_call),
     "Ginger/side_eye_F_2": ("side_eye_F", rejection_letter),
     "Coco/sleepy_F_2": ("sleepy_F", packed_lunch),
+    "Rocky/laughing_F_2": ("laughing_F", unread_syllabus),
+    "Ginger/side_eye_F_3": ("side_eye_F", reached_home),
 }
 
 
