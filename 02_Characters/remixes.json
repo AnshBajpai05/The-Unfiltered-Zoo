@@ -78,5 +78,13 @@
  "Coco/sleepy_F_2.png": {
   "base": "sleepy_F.png",
   "changed": 0.2
+ },
+ "Rocky/laughing_F_2.png": {
+  "base": "laughing_F.png",
+  "changed": 0.297
+ },
+ "Ginger/side_eye_F_3.png": {
+  "base": "side_eye_F.png",
+  "changed": 0.339
  }
 }

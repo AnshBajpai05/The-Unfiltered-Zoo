@@ -1,0 +1,25 @@
+{
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "slides": [
+  {
+   "title": "CODE REVIEW",
+   "pose": "shocked",
+   "quote": {
+    "from": "TEAMMATE",
+    "text": "Tiny PR. Two minutes, max."
+   },
+   "lines": [
+    "“+4,812 lines.”"
+   ],
+   "logo": "top_right"
+  }
+ ],
+ "caption": "He has opened the file list. He has closed the file list. He has opened it again.",
+ "alt": "A wide-eyed green frog in an olive hoodie with both hands raised in alarm. Title: 'Code review'. Teammate: 'Tiny PR. Two minutes, max.' Frog: '+4,812 lines.'",
+ "send_to": "the teammate whose tiny PR is never tiny",
+ "id": "P-20261224-01",
+ "title": "Tiny PR",
+ "lead": "Frankie",
+ "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #CodeReview #DevLife #SoftwareEngineer"
+}

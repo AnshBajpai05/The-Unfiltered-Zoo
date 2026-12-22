@@ -1,0 +1,27 @@
+{
+ "cast": "Ginger",
+ "mood": "Comfort",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Ginger",
+   "pose": "side_eye_F_3",
+   "lines": [
+    "Who always asks you,",
+    "Did you reach home?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. Keep it short.",
+   "logo": "bar_left",
+   "tone": "honey"
+  }
+ ],
+ "caption": "They already knew. They wanted to hear it from you.",
+ "alt": "An unimpressed orange cat holding up a phone chat that reads 'Reached home?' and 'Reached?' with 'typing...' between. Text: 'Who always asks you, Did you reach home?'",
+ "send_to": "the person who always waits for you to get home",
+ "id": "P-20261224-03",
+ "title": "Reached home",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #FamilyLove #SendThisToThem"
+}

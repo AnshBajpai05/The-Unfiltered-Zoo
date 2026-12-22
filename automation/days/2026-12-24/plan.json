@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z055",
+   "kind": "post",
+   "source": {
+    "id": "Z055",
+    "title": "Negotiation",
+    "cast": "Leo",
+    "mood": "Pride",
+    "fmt": "Picture",
+    "pose": "Leo’s finger hovers over Send on a higher salary figure.",
+    "parts": [
+     "I’d like to thank my friend for physically removing “if that’s okay.”"
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "T005",
+   "kind": "post",
+   "source": {
+    "cast": "Leo",
+    "twin": "Rocky",
+    "mood": "Awkward",
+    "title": "The other section",
+    "parts": [
+     "me and twin after loudly explaining the answer to two different versions of the exam"
+    ],
+    "pose": "Two papers marked A and B. Leo looks straight ahead. Rocky quietly folds his in half.",
+    "aside": "We both got 17.",
+    "fmt": "Me & Twin",
+    "id": "T005",
+    "partner": "Rocky",
+    "kind": "post",
+    "source": "twins"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z044",
+   "kind": "post",
+   "source": {
+    "id": "Z044",
+    "title": "First week",
+    "cast": "Frankie",
+    "mood": "Vulnerable",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "Everyone’s going downstairs for tea.",
+     "I tie my shoe slowly to see if they wait.",
+     "“Frankie, lift’s here!”",
+     "Great. Now I have to untie the knot I just made."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  }
+ ]
+}

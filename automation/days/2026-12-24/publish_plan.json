@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-24",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_3",
+   "id": "P-20261224-03",
+   "title": "Reached home",
+   "type": "post",
+   "at": "12:15",
+   "caption": "They already knew. They wanted to hear it from you.",
+   "alt": "An unimpressed orange cat holding up a phone chat that reads 'Reached home?' and 'Reached?' with 'typing...' between. Text: 'Who always asks you, Did you reach home?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #FamilyLove #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261224-01",
+   "title": "Tiny PR",
+   "type": "post",
+   "at": "17:15",
+   "caption": "He has opened the file list. He has closed the file list. He has opened it again.",
+   "alt": "A wide-eyed green frog in an olive hoodie with both hands raised in alarm. Title: 'Code review'. Teammate: 'Tiny PR. Two minutes, max.' Frog: '+4,812 lines.'",
+   "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #CodeReview #DevLife #SoftwareEngineer",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261224-02",
+   "title": "The plan",
+   "type": "post",
+   "at": "21:15",
+   "caption": "The plan has no step two.",
+   "alt": "A raccoon lying back laughing with a thick blue textbook on his belly labelled 'Syllabus (unopened)'. Text: 'We have an exam tomorrow. I have a plan. It is you.'",
+   "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeHumor #StudyBuddy",
+   "media": []
+  }
+ ]
+}

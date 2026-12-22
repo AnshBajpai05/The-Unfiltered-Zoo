@@ -1,0 +1,26 @@
+{
+ "cast": "Rocky",
+ "mood": "Mischief",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Rocky",
+   "pose": "laughing_F_2",
+   "lines": [
+    "We have an exam tomorrow.",
+    "I have a plan. It is you."
+   ],
+   "send": "Send it to whoever has the notes.",
+   "logo": "top",
+   "tone": "cream"
+  }
+ ],
+ "caption": "The plan has no step two.",
+ "alt": "A raccoon lying back laughing with a thick blue textbook on his belly labelled 'Syllabus (unopened)'. Text: 'We have an exam tomorrow. I have a plan. It is you.'",
+ "send_to": "the friend who always has the notes",
+ "id": "P-20261224-02",
+ "title": "The plan",
+ "lead": "Rocky",
+ "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeHumor #StudyBuddy"
+}

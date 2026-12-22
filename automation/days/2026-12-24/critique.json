@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'Tiny PR. Two minutes, max.' answered by '+4,812 lines.' - the number is the whole rebuttal",
+   "surprise": "expected 'Sure' or a sigh; got a bare diff count that exposes 'tiny'",
+   "relatability": "every developer has been sent a 'tiny' PR that was not",
+   "character": "Frankie reacts with alarm, hands up, eyes rolled to the ceiling, no speech",
+   "visual": "both hands raised, eyes up: he is already pleading with the ceiling",
+   "hook": "CODE REVIEW title plus a teammate bubble sets up the scene at a glance",
+   "readability": "title, bubble, big punchline, frog below, logo top right clear",
+   "freshness": "first PR-size joke; shocked_F is unused in his last 8 looks; bottom layout, not a notice",
+   "share": "goes to the teammate whose tiny PR is never tiny"
+  },
+  "smile": {
+   "guess": "Sure, I'll take a look.",
+   "punchline": "+4,812 lines.",
+   "target": "the 'tiny PR' euphemism",
+   "rejected": [
+    "Define tiny.",
+    "Two minutes per file?",
+    "Is the diff in the room with us?",
+    "Sure. See you Thursday.",
+    "It has its own table of contents.",
+    "I'll start after lunch. Next week's.",
+    "Approved. I did not read it.",
+    "Please split it into 40 PRs."
+   ],
+   "acting": {
+    "Frankie": "both hands up in alarm, eyes rolled to the ceiling, staring at the diff count"
+   },
+   "duel": {
+    "against": "P-20261217-11",
+    "wins_because": "a concrete number does the punchline in two words, against a longer setup"
+   }
+  },
+  "weakest": "readability",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 9,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'I have a plan. It is you.' - the plan is borrowing someone else's brain",
+   "surprise": "expected 'let's study'; got 'the plan is you'",
+   "relatability": "every class has the friend who always has the notes",
+   "character": "Rocky is confidently wrong: laughing, textbook labelled unopened, plan has one step",
+   "visual": "a laughing raccoon hugging a 'Syllabus (unopened)' book acts the confidence",
+   "hook": "'We have an exam tomorrow.' lands as a real alert",
+   "readability": "two big lines, marked last line, send bar clear, logo top",
+   "freshness": "first exam-plan notice, new Rocky remix and cream tone, top logo; notice layout repeats Rocky's last post, capped at 6",
+   "share": "goes to the friend who always has the notes"
+  },
+  "smile": {
+   "guess": "Let's study together.",
+   "punchline": "I have a plan. It is you.",
+   "target": "Rocky's unopened syllabus and borrowed notes",
+   "rejected": [
+    "I have studied. Mostly the cover.",
+    "The plan is to copy loudly.",
+    "We are fine. Mostly you.",
+    "I will bring snacks. You bring answers.",
+    "Please bring a pen and the answers.",
+    "I have a plan. It is luck.",
+    "Revision starts at 3 AM.",
+    "I have read the title page."
+   ],
+   "acting": {
+    "Rocky": "lying back laughing, hugging an unopened syllabus to his belly"
+   },
+   "duel": {
+    "against": "P-20261222-02",
+    "wins_because": "he signs up the reader for a role in his plan, and the reader is the plan"
+   }
+  },
+  "weakest": "freshness",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 8.5
+  },
+  "reasons": {
+   "relatability": "'Who always asks you, Did you reach home?' brings one worried person to mind at once",
+   "share": "send bar 'Keep it short.' and the answer is a named person",
+   "character": "Ginger understates: unimpressed chin-on-paw while the chat nags on",
+   "visual": "the phone shows 'Reached home?', 'typing...' and 'Reached?', the nag in progress",
+   "hook": "'Reached home?' is a phrase everyone has received",
+   "restraint": "no moral, the reader names the person",
+   "readability": "two big lines, marked last line, bar clear, logo bottom left",
+   "freshness": "first reached-home question; new Ginger drawing, honey tone, bar_left logo, notice layout is new for Ginger"
+  },
+  "name": {
+   "answers": [
+    "a parent",
+    "a grandparent",
+    "a flatmate",
+    "a best friend",
+    "an older sibling"
+   ],
+   "feels": "They would be glad to learn the small nagging text was noticed as love.",
+   "rejected": [
+    "Who texts 'did you eat?'",
+    "Who waits up for you?",
+    "Who calls when you're late?",
+    "Who always says 'drive safe'?",
+    "Who checks the weather for you?",
+    "Who sends 'text when you land'?",
+    "Who remembers your exam date?",
+    "Who still packs your bag?"
+   ]
+  },
+  "weakest": "character",
+  "fix": "none needed",
+  "round": 1
+ }
+}
