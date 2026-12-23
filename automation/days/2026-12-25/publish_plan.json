@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-25",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_1",
+   "id": "P-20261225-01",
+   "title": "Festive build",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Merry Christmas. The pager disagrees.",
+   "alt": "A lion in a Santa hat with arms crossed, half-lidded and unimpressed, holding a laptop showing a red screen: 'Build failed'. Title: 'On-call, 25 Dec'. Manager: 'Why is the build red?' Lion: 'Festive.'",
+   "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #OnCall #DevLife #SoftwareEngineer",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261225-02",
+   "title": "Emergency contact",
+   "type": "post",
+   "at": "17:15",
+   "caption": "He will be calling at 1 AM. It is about a sandwich.",
+   "alt": "A penguin in a red scarf looking up with wide eyes, holding a phone that reads 'Emergency contact: You' above a red SOS button. Text: 'You are now my emergency contact. Is hunger an emergency?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #FriendsForever #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261225-03",
+   "title": "Shared lunch",
+   "type": "post",
+   "at": "21:15",
+   "caption": "They said they weren't hungry. They were.",
+   "alt": "A cheerful brown bear holding out a foil-wrapped roll with a red heart on it. Text: 'Who shared their lunch when you forgot yours?'",
+   "hashtags": "#TheUnfilteredZoo #CollegeLife #StudentLife #FriendshipGoals #LunchBreak",
+   "media": []
+  }
+ ]
+}

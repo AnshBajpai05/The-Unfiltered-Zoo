@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'Why is the build red?' answered with a flat 'Festive.' - the on-call engineer reframes a failure as decor",
+   "surprise": "expected 'I'm fixing it'; got a one-word seasonal excuse",
+   "relatability": "anyone who has been paged on a holiday knows the red build",
+   "character": "Leo gives a one-word verdict, arms crossed, half-lidded",
+   "visual": "Santa hat over the crown and a laptop reading BUILD FAILED show the joke without the caption",
+   "hook": "ON-CALL, 25 DEC title plus manager bubble reads at a glance",
+   "readability": "title, bubble, big punchline, character low, logo bottom left clear of the face",
+   "freshness": "first build-status joke; new Leo remix, bottom layout, different from 24 Dec PR post",
+   "share": "goes to whoever is on call this Christmas"
+  },
+  "smile": {
+   "guess": "I'm fixing it now.",
+   "punchline": "Festive.",
+   "target": "the red build and the manager asking on a holiday",
+   "rejected": [
+    "Santa has a bug.",
+    "It's seasonal. Green comes in January.",
+    "Ask the build. It's also off today.",
+    "Because it's a Christmas present.",
+    "Red means ship it. Right?",
+    "You tell me. I'm on leave. In spirit.",
+    "Because someone merged on Christmas Eve.",
+    "It matches the hat."
+   ],
+   "acting": {
+    "Leo": "arms crossed in a Santa hat, half-lidded, holding a laptop that says BUILD FAILED"
+   },
+   "duel": {
+    "against": "P-20261224-01",
+    "wins_because": "one word does the turn, while the PR joke needs a number plus setup"
+   }
+  },
+  "weakest": "visual",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Is hunger an emergency?' - the new emergency contact is told the real emergency is snacks",
+   "surprise": "expected a serious request; got a question about hunger",
+   "relatability": "everyone has someone they call for non-emergencies",
+   "character": "Pablo asks the unexpected question, eyes up, phone out",
+   "visual": "his phone shows 'Emergency contact: YOU' above an SOS button",
+   "hook": "'You are now my emergency contact.' reads as an official notice",
+   "readability": "two big lines, marked last line, send bar clear, logo top left",
+   "freshness": "new premise, new Pablo remix, sage tone, top-left logo; but the notice layout repeats Pablo's last post, so capped at 6",
+   "share": "'Send it to the one who picks up.' - one specific friend comes to mind at once"
+  },
+  "smile": {
+   "guess": "Please don't call me for small things.",
+   "punchline": "Is hunger an emergency?",
+   "target": "Pablo's definition of emergency and the friend's phone",
+   "rejected": [
+    "Please pick up on the first ring.",
+    "I will call. It's about a sandwich.",
+    "Please do not ask what for.",
+    "Terms: I call at 3 AM.",
+    "This includes snack emergencies.",
+    "Ringtone: loud.",
+    "You may not mute me.",
+    "Is Wi-Fi an emergency?"
+   ],
+   "acting": {
+    "Pablo": "eyes up, holding out a phone that says Emergency contact: YOU, mid question"
+   },
+   "duel": {
+    "against": "P-20261217-20",
+    "wins_because": "the question makes the reader's friend the answer, in plain words with a prop"
+   }
+  },
+  "weakest": "freshness",
+  "fix": "layout repeat is the format itself; vary tone, logo and drawing (done)",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'Who shared their lunch when you forgot yours?' brings a college friend to mind at once",
+   "share": "send bar 'Offer a bite back.' and the answer is a named person",
+   "character": "Coco offers food: a foil roll held out with a heart on it",
+   "visual": "the bear holds out a foil-wrapped roll with a red heart",
+   "hook": "the lunch question is instantly personal",
+   "restraint": "no moral, the reader names the person",
+   "readability": "two big lines, marked last line, bar clear, logo bottom right",
+   "freshness": "new premise, new Coco remix, blush tone, bar_right logo; notice layout repeats Coco's last post, so capped at 6"
+  },
+  "name": {
+   "answers": [
+    "a college roommate",
+    "a classmate",
+    "a coworker",
+    "a sibling",
+    "a best friend"
+   ],
+   "feels": "They would be glad to learn the small shared roll was remembered.",
+   "rejected": [
+    "Who still saves you the last bite?",
+    "Who knows your order?",
+    "Who waits for you at the canteen?",
+    "Who lent you money for chai?",
+    "Who saved you a seat?",
+    "Who shared their notes?",
+    "Who walked you to the bus?",
+    "Who covered your bill once?"
+   ]
+  },
+  "weakest": "freshness",
+  "fix": "same as post_2",
+  "round": 1
+ }
+}

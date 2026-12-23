@@ -1,0 +1,25 @@
+{
+ "cast": "Leo",
+ "mood": "Pride",
+ "slides": [
+  {
+   "title": "ON-CALL, 25 DEC",
+   "pose": "smug",
+   "quote": {
+    "from": "MANAGER",
+    "text": "Why is the build red?"
+   },
+   "lines": [
+    "“Festive.”"
+   ],
+   "logo": "bottom_left"
+  }
+ ],
+ "caption": "Merry Christmas. The pager disagrees.",
+ "alt": "A lion in a Santa hat with arms crossed, half-lidded and unimpressed, holding a laptop showing a red screen: 'Build failed'. Title: 'On-call, 25 Dec'. Manager: 'Why is the build red?' Lion: 'Festive.'",
+ "send_to": "the one engineer on call this Christmas",
+ "id": "P-20261225-01",
+ "title": "Festive build",
+ "lead": "Leo",
+ "hashtags": "#TheUnfilteredZoo #ProgrammerHumor #OnCall #DevLife #SoftwareEngineer"
+}

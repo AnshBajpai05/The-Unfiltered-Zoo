@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z063",
+   "kind": "post",
+   "source": {
+    "id": "Z063",
+    "title": "Science fair",
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "Our volcano wouldn’t erupt during judging.",
+     "We won a certificate for neatness.",
+     "The bus ride home cost us that reputation."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "Z046",
+   "kind": "post",
+   "source": {
+    "id": "Z046",
+    "title": "Social media manager",
+    "cast": "Ginger",
+    "mood": "Dry",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "“Can we make the brand sound more human?”",
+     "Wrote “Sorry, we messed up.”",
+     "Legal sent back “We regret any inconvenience caused.”",
+     "There he is. Our human."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z048",
+   "kind": "post",
+   "source": {
+    "id": "Z048",
+    "title": "Money between friends",
+    "cast": "Coco",
+    "mood": "Relief",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "“Where do you guys want to eat?”",
+     "I’m zooming in on a menu photo from 2021.",
+     "Someone finally says “Can we just get rolls outside?”",
+     "Whoever said that, I owe you two chutneys."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  }
+ ]
+}

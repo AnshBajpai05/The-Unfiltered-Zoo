@@ -1,0 +1,26 @@
+{
+ "cast": "Pablo",
+ "mood": "Awkward",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Pablo",
+   "pose": "soft_smile_F_3",
+   "lines": [
+    "You are now my emergency contact.",
+    "Is hunger an emergency?"
+   ],
+   "send": "Send it to the one who picks up.",
+   "logo": "top_left",
+   "tone": "sage"
+  }
+ ],
+ "caption": "He will be calling at 1 AM. It is about a sandwich.",
+ "alt": "A penguin in a red scarf looking up with wide eyes, holding a phone that reads 'Emergency contact: You' above a red SOS button. Text: 'You are now my emergency contact. Is hunger an emergency?'",
+ "send_to": "the friend who always picks up your calls",
+ "id": "P-20261225-02",
+ "title": "Emergency contact",
+ "lead": "Pablo",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #FriendsForever #SendThisToThem"
+}

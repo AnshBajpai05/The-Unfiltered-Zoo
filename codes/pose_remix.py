@@ -504,6 +504,67 @@ def reached_home(p, w, h):  # Ginger: phone held up showing "Reached home?", uni
         p.text(x, y - 14, "1", "head", 26, (255, 250, 240))
 
 
+def red_build(p, w, h):  # Leo: Santa hat over the crown, flat unamazed eyes, a laptop glowing red with BUILD FAILED
+    gold, red = (244, 184, 84), (206, 62, 56)
+    p.c.save()
+    p.c.translate(0, 40)
+    p.shape(path(("m", 262, 168), ("c", 300, 40, 430, 4, 540, 76), ("c", 560, 120, 560, 150, 556, 178), ("c", 460, 140, 360, 150, 262, 168), close=True), fill=red, width=11)
+    p.rrect(244, 148, 580, 206, 28, fill=(252, 246, 232), width=11)
+    p.circle(552, 66, 30, fill=(252, 246, 232), width=10)
+    p.c.restore()
+    oval(p, 254, 334, 58, 44, 0, fill=gold, width=0, line=None)
+    oval(p, 442, 344, 58, 44, 0, fill=gold, width=0, line=None)
+    eye(p, 254, 334, 40, look=(.8, .1), lid=.42, lid_fill=(232, 160, 66), pupil=.36, w=8, shine=False)
+    eye(p, 442, 344, 40, look=(.8, .1), lid=.42, lid_fill=(232, 160, 66), pupil=.36, w=8, shine=False)
+    p.shape(path(("m", 196, 292), ("l", 300, 306)), width=9)
+    p.shape(path(("m", 388, 310), ("l", 490, 304)), width=9)
+    p.rrect(70, 640, 600, 930, 24, fill=(52, 46, 54), width=10)
+    p.rrect(98, 668, 572, 880, 10, fill=(214, 70, 62), width=7)
+    p.shape(path(("m", 300, 700), ("l", 372, 772)), line=WHITE, width=22)
+    p.shape(path(("m", 372, 700), ("l", 300, 772)), line=WHITE, width=22)
+    p.text(335, 812, "BUILD FAILED", "head", 50, WHITE)
+    p.rrect(40, 920, 630, 960, 12, fill=(92, 88, 98), width=8)
+    mitts(p, ((84, 700, 44, 54, 10, 1), (588, 700, 44, 54, -10, -1)), gold, 10)
+
+
+def emergency_contact(p, w, h):  # Pablo: wide curious eyes, a phone with an SOS button, a real question forming
+    cream = (254, 237, 206)
+    oval(p, 450, 430, 120, 104, 0, fill=cream, width=0, line=None)
+    oval(p, 750, 330, 110, 96, 0, fill=cream, width=0, line=None)
+    eye(p, 450, 430, 82, look=(.3, -.7), pupil=.62, w=12)
+    eye(p, 750, 330, 72, look=(.3, -.7), pupil=.62, w=12)
+    p.shape(path(("m", 680, 236), ("q", 750, 190, 830, 232)), width=13)
+    p.c.save()
+    p.c.rotate(-5, 680, 800)
+    p.rrect(530, 540, 830, 1040, 40, fill=(60, 52, 50), width=13)
+    p.rrect(554, 570, 806, 1010, 24, fill=(250, 240, 222), width=0, line=None)
+    p.text(680, 612, "EMERGENCY", "head", 40, (196, 62, 54))
+    p.text(680, 660, "CONTACT:", "head", 40, INK)
+    p.text(680, 712, "YOU", "head", 62, INK)
+    p.circle(680, 880, 66, fill=(206, 62, 56), width=10)
+    p.text(680, 858, "SOS", "head", 50, WHITE)
+    p.c.restore()
+    mitts(p, ((530, 860, 50, 74, 12, 1), (838, 840, 50, 74, -12, -1)), (56, 46, 42), 13, knuckle=False)
+
+
+def shared_roll(p, w, h):  # Coco: eyes open and fixed on you, a foil roll held out, half already offered
+    fur = (203, 134, 78)
+    oval(p, 231, 238, 62, 54, -10, fill=fur, width=0, line=None)
+    oval(p, 388, 156, 56, 46, 10, fill=fur, width=0, line=None)
+    eye(p, 231, 238, 40, look=(.2, -.1), pupil=.62, w=8)
+    eye(p, 388, 156, 34, look=(.2, -.1), pupil=.62, w=8)
+    foil, shade = (222, 228, 232), (178, 188, 196)
+    p.c.save()
+    p.c.rotate(-25, 460, 310)
+    p.rrect(300, 244, 640, 388, 64, fill=foil, width=11)
+    for x in (380, 450, 520, 590):
+        p.shape(path(("m", x, 262), ("l", x + 10, 370)), line=shade, width=8)
+    p.shape(path(("m", 626, 262), ("c", 676, 288, 676, 348, 626, 372)), fill=(240, 184, 96), width=10)
+    sp.heart(p, 455, 316, 1.5, fill=(206, 74, 64))
+    p.c.restore()
+    mitts(p, ((360, 388, 44, 52, 10, 1), (560, 292, 44, 52, -10, -1)), fur, 11)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -526,6 +587,9 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Coco/sleepy_F_2": ("sleepy_F", packed_lunch),
     "Rocky/laughing_F_2": ("laughing_F", unread_syllabus),
     "Ginger/side_eye_F_3": ("side_eye_F", reached_home),
+    "Leo/smug_F_3": ("smug_F", red_build),
+    "Pablo/soft_smile_F_3": ("soft_smile_F", emergency_contact),
+    "Coco/delighted_F_3": ("delighted_F", shared_roll),
 }
 
 

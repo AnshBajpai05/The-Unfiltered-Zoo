@@ -1,0 +1,27 @@
+{
+ "cast": "Coco",
+ "mood": "Comfort",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Coco",
+   "pose": "delighted_F_3",
+   "lines": [
+    "Who shared their lunch",
+    "when you forgot yours?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. Offer a bite back.",
+   "logo": "bar_right",
+   "tone": "blush"
+  }
+ ],
+ "caption": "They said they weren't hungry. They were.",
+ "alt": "A cheerful brown bear holding out a foil-wrapped roll with a red heart on it. Text: 'Who shared their lunch when you forgot yours?'",
+ "send_to": "the college friend who split their tiffin with you",
+ "id": "P-20261225-03",
+ "title": "Shared lunch",
+ "lead": "Coco",
+ "hashtags": "#TheUnfilteredZoo #CollegeLife #StudentLife #FriendshipGoals #LunchBreak"
+}
