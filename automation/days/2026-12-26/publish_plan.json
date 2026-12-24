@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_3",
+   "id": "P-20261226-03",
+   "title": "Your chai",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Two sugars. They never asked twice.",
+   "alt": "A happy brown bear with eyes closed hugging a steaming clay cup of chai. Text: 'Who still makes your chai exactly how you like it?'",
+   "hashtags": "#TheUnfilteredZoo #ChaiLovers #FriendshipGoals #FamilyLove #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261226-01",
+   "title": "Circle back",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Circling back is a lifestyle.",
+   "alt": "An orange tabby cat with a paw over one eye, looking tired and unimpressed. Title: 'Work, 26 Dec'. Manager: 'Let's circle back after the holidays.' Cat: 'Which year?'",
+   "hashtags": "#TheUnfilteredZoo #OfficeHumor #CorporateLife #WorkMemes #CircleBack",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261226-02",
+   "title": "Four minutes",
+   "type": "post",
+   "at": "21:15",
+   "caption": "The typing bubble appeared twice. Frankie noticed.",
+   "alt": "A green frog in an olive hoodie resting his chin on his hand, eyes rolled up in thought, with a question mark above. Text: 'Update: you took four minutes to reply. I am fine. I checked nine times.'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #LeftOnRead #FriendshipGoals #SendThisToThem",
+   "media": []
+  }
+ ]
+}

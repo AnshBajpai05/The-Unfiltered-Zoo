@@ -98,5 +98,9 @@
  "Coco/delighted_F_3.png": {
   "base": "delighted_F.png",
   "changed": 0.192
+ },
+ "Coco/delighted_F_4.png": {
+  "base": "delighted_F.png",
+  "changed": 0.196
  }
 }

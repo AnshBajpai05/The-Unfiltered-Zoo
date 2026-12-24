@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'Which year?' turns the manager's 'after the holidays' into a threat that the follow-up never comes",
+   "surprise": "expected 'Sure, see you then'; got a two-word deadpan",
+   "relatability": "anyone who has been promised a circle back knows it",
+   "character": "Ginger understates: two words, tired paw over the eye",
+   "visual": "facepalm matches a worn-out reply to a brush-off; empty middle left of the frame is the only flaw",
+   "hook": "WORK, 26 DEC banner plus the manager bubble reads in a glance",
+   "readability": "banner, bubble and large punchline stacked, logo bottom left clear of the cat",
+   "freshness": "new premise and Ginger facepalm, first use; bottom layout differs from earlier Ginger posts",
+   "share": "goes to the colleague whose follow-ups never come"
+  },
+  "smile": {
+   "guess": "Sure, see you then.",
+   "punchline": "Which year?",
+   "target": "manager-speak that postpones work forever",
+   "rejected": [
+    "Which holidays?",
+    "Is that a threat or a promise?",
+    "I'll put it in the calendar. Of 2031.",
+    "Circle? I only know spirals.",
+    "Noted. Deleting your name.",
+    "After which of them?",
+    "You said that before Diwali.",
+    "Will the circle have corners?"
+   ],
+   "acting": {
+    "Ginger": "paw rubbing her eye, one half-lidded eye on the manager, tired and unsurprised"
+   },
+   "duel": {
+    "against": "P-20261222-01",
+    "wins_because": "same office-speak target but the answer is two words and needs no setup"
+   }
+  },
+  "weakest": "visual",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'I am fine. I checked nine times.' - the denial and the count contradict each other",
+   "surprise": "expected a mild complaint; got a precise number of checks",
+   "relatability": "everyone has waited on a slow replier",
+   "character": "Frankie spirals: calm words, nine checks",
+   "visual": "chin on hand, eyes rolled up and a question mark show the waiting",
+   "hook": "'Update: you took four minutes to reply' reads like an official notice",
+   "readability": "two lines, marked last line, honey tone, logo top right, send bar clear",
+   "freshness": "new premise; new Frankie look (confused_F), honey tone, top_right logo",
+   "share": "send bar names the slow replier"
+  },
+  "smile": {
+   "guess": "Please reply faster.",
+   "punchline": "I am fine. I checked nine times.",
+   "target": "Frankie's claim to be fine",
+   "rejected": [
+    "I have drafted three apologies.",
+    "I assume the worst. It's a lot.",
+    "I rewatched our chat.",
+    "Please confirm you are alive.",
+    "I made tea. Then cold tea.",
+    "The typing bubble appeared twice.",
+    "I'm not worried. I'm informed.",
+    "Four minutes is long in frog."
+   ],
+   "acting": {
+    "Frankie": "chin on hand, eyes up, thinking about the unanswered text"
+   },
+   "duel": {
+    "against": "P-20261217-21",
+    "wins_because": "a concrete count (nine) is funnier than the vague 'checking again'"
+   }
+  },
+  "weakest": "humour",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'Who still makes your chai exactly how you like it?' brings one person to mind at once",
+   "share": "'Send it to them. Chai is on you.' gives the sender a small act",
+   "character": "Coco offers comfort: eyes shut, hugging a steaming cup",
+   "visual": "new drawing, the cup and steam are the answer to the question",
+   "hook": "a warm cup and a personal question stop a thumb",
+   "restraint": "no moral, the reader names the person",
+   "readability": "two big lines, bar clear, logo top left",
+   "freshness": "new premise, new remix (19.6% changed), sage tone, top_left logo; but the notice layout repeats Coco's previous post, so capped at 6"
+  },
+  "name": {
+   "answers": [
+    "a mother",
+    "a roommate",
+    "a grandparent",
+    "a best friend",
+    "a colleague who brews at 4 PM"
+   ],
+   "feels": "They would be glad to learn that someone noticed the sugar level.",
+   "rejected": [
+    "Who knows your order?",
+    "Who saved you a cup?",
+    "Who makes tea when you're sick?",
+    "Who waits with the kettle on?",
+    "Who adds extra ginger?",
+    "Who remembers your sugar?",
+    "Who brings chai to your desk?",
+    "Who made your first cup?"
+   ]
+  },
+  "weakest": "freshness",
+  "fix": "layout repeat is the format itself; vary tone, logo and drawing (done)",
+  "round": 1
+ }
+}

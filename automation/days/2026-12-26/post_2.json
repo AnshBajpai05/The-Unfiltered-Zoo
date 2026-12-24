@@ -1,0 +1,26 @@
+{
+ "cast": "Frankie",
+ "mood": "Awkward",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Frankie",
+   "pose": "confused_F",
+   "lines": [
+    "Update: you took four minutes to reply.",
+    "I am fine. I checked nine times."
+   ],
+   "send": "Send it to the slow replier.",
+   "logo": "top_right",
+   "tone": "honey"
+  }
+ ],
+ "caption": "The typing bubble appeared twice. Frankie noticed.",
+ "alt": "A green frog in an olive hoodie resting his chin on his hand, eyes rolled up in thought, with a question mark above. Text: 'Update: you took four minutes to reply. I am fine. I checked nine times.'",
+ "send_to": "the friend who replies in a business week",
+ "id": "P-20261226-02",
+ "title": "Four minutes",
+ "lead": "Frankie",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #LeftOnRead #FriendshipGoals #SendThisToThem"
+}

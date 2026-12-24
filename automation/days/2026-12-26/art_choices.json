@@ -1,0 +1,407 @@
+{
+ "date": "2026-12-26",
+ "posts": {
+  "post_1": {
+   "slides": [
+    {
+     "layout": "bottom",
+     "art": "pose:facepalm_F.png:m",
+     "expr": "facepalm"
+    }
+   ],
+   "problems": []
+  },
+  "post_2": {
+   "slides": [
+    {
+     "art": "pose:confused_F.png:n",
+     "layout": "notice",
+     "expr": "confused_F",
+     "logo": "top_right"
+    }
+   ],
+   "problems": []
+  },
+  "post_3": {
+   "slides": [
+    {
+     "art": "pose:delighted_F_4.png:n",
+     "layout": "notice",
+     "expr": "delighted_F_4",
+     "logo": "top_left"
+    }
+   ],
+   "problems": []
+  }
+ },
+ "history_before": {
+  "Leo": [
+   {
+    "art": "pose:smug_F.png:m",
+    "layout": "side",
+    "expr": "smug",
+    "key": "2026-12-14_post_2_P-20261214-01#1"
+   },
+   {
+    "art": "pose:shocked_F.png:m",
+    "layout": "bottom",
+    "expr": "shocked",
+    "key": "2026-12-14_post_2_P-20261214-01#2"
+   },
+   {
+    "art": "pose:proud_F.png:n",
+    "layout": "banner",
+    "expr": "proud",
+    "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#2"
+   },
+   {
+    "art": "pose:proud_F.png:n",
+    "layout": "duo",
+    "expr": "proud",
+    "key": "2026-12-17_post_2_P-20261217-14#1"
+   },
+   {
+    "art": "pose:shocked_F_2.png:m",
+    "layout": "duo",
+    "expr": "shocked_F_2",
+    "key": "2026-12-18_post_1_P-20261217-16#1"
+   },
+   {
+    "art": "pose:shocked_F_3.png:m",
+    "layout": "banner",
+    "expr": "shocked",
+    "key": "2026-12-20_post_1_P-20261220-03#1"
+   },
+   {
+    "art": "pose:smug_F_2.png:n",
+    "layout": "notice",
+    "expr": "smug_F_2",
+    "logo": "bar_left",
+    "key": "2026-12-21_post_3_P-20261217-24#1"
+   },
+   {
+    "art": "pose:smug_F_3.png:n",
+    "layout": "peek",
+    "expr": "smug",
+    "key": "2026-12-25_post_1_P-20261225-01#1"
+   }
+  ],
+  "Coco": [
+   {
+    "art": "pose:sleepy_F.png:n",
+    "layout": "peek",
+    "expr": "sleepy",
+    "key": "2026-12-16_post_3_P-20261216-03#1"
+   },
+   {
+    "art": "pose:delighted_F.png:m",
+    "layout": "bottom",
+    "expr": "delighted",
+    "key": "2026-12-16_post_3_P-20261216-03#2"
+   },
+   {
+    "art": "pose:sleepy_F.png:m",
+    "layout": "duo",
+    "expr": "sleepy",
+    "key": "2026-12-17_post_2_P-20261217-14#1"
+   },
+   {
+    "art": "pose:soft_smile_F.png:m",
+    "layout": "duo",
+    "expr": "soft_smile_F",
+    "key": "2026-12-18_post_3_P-20261217-17#1"
+   },
+   {
+    "art": "pose:delighted_F_2.png:n",
+    "layout": "notice",
+    "expr": "delighted_F_2",
+    "logo": "top_left",
+    "key": "2026-12-20_post_3_P-20261217-23#1"
+   },
+   {
+    "art": "pose:sleepy_F_2.png:n",
+    "layout": "notice",
+    "expr": "sleepy_F_2",
+    "logo": "top_left",
+    "key": "2026-12-23_post_3_P-20261223-03#1"
+   },
+   {
+    "art": "pose:delighted_F_3.png:n",
+    "layout": "notice",
+    "expr": "delighted_F_3",
+    "logo": "bar_right",
+    "key": "2026-12-25_post_3_P-20261225-03#1"
+   }
+  ],
+  "Frankie": [
+   {
+    "art": "pose:confused_F.png:n",
+    "layout": "peek",
+    "expr": "confused",
+    "key": "2026-12-14_post_3_P-20261214-02#1"
+   },
+   {
+    "art": "pose:panicked_F.png:n",
+    "layout": "banner",
+    "expr": "panicked",
+    "key": "2026-12-14_post_3_P-20261214-02#2"
+   },
+   {
+    "art": "pose:cringe_F.png:n",
+    "layout": "side",
+    "expr": "cringe",
+    "key": "2026-12-14_post_3_P-20261214-02#3"
+   },
+   {
+    "art": "pose:shocked_F.png:m",
+    "layout": "bottom",
+    "expr": "shocked",
+    "key": "2026-12-14_post_3_P-20261214-02#4"
+   },
+   {
+    "art": "pose:wistful_F.png:n",
+    "layout": "bottom",
+    "expr": "wistful",
+    "key": "2026-12-15_post_1_Z134#1"
+   },
+   {
+    "art": "pose:melting_F.png:n",
+    "layout": "side",
+    "expr": "melting",
+    "key": "2026-12-15_post_1_Z134#2"
+   },
+   {
+    "art": "pose:side_eye_F.png:n",
+    "layout": "bottom",
+    "expr": "side_eye",
+    "key": "2026-12-15_post_1_Z134#3"
+   },
+   {
+    "art": "pose:crying_F.png:n",
+    "layout": "peek",
+    "expr": "crying",
+    "key": "2026-12-15_post_1_Z134#4"
+   },
+   {
+    "art": "pose:soft_smile_F.png:n",
+    "layout": "banner",
+    "expr": "soft_smile",
+    "key": "2026-12-15_post_1_Z134#5"
+   },
+   {
+    "art": "pose:melting_F.png:n",
+    "layout": "duo",
+    "expr": "melting",
+    "key": "2026-12-17_post_3_P-20261217-15#1"
+   },
+   {
+    "art": "pose:crying_F_2.png:n",
+    "layout": "duo",
+    "expr": "crying_F_2",
+    "key": "2026-12-18_post_3_P-20261217-17#1"
+   },
+   {
+    "art": "pose:soft_smile_F_2.png:n",
+    "layout": "notice",
+    "expr": "soft_smile_F_2",
+    "logo": "top",
+    "key": "2026-12-20_post_2_P-20261217-21#1"
+   },
+   {
+    "art": "pose:panicked_F.png:n",
+    "layout": "notice",
+    "expr": "panicked_F",
+    "logo": "bar_right",
+    "key": "2026-12-23_post_2_P-20261223-02#1"
+   },
+   {
+    "art": "pose:shocked_F.png:n",
+    "layout": "bottom",
+    "expr": "shocked",
+    "key": "2026-12-24_post_1_P-20261224-01#1"
+   }
+  ],
+  "Rocky": [
+   {
+    "art": "poster:close:n",
+    "layout": "peek",
+    "expr": "panicked",
+    "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#3"
+   },
+   {
+    "art": "pose:scheming_F.png:n",
+    "layout": "banner",
+    "expr": "scheming",
+    "key": "2026-12-16_post_2_P-20261216-02#1"
+   },
+   {
+    "art": "pose:stress_eating_F.png:m",
+    "layout": "big",
+    "expr": "stress_eating",
+    "key": "2026-12-16_post_2_P-20261216-02#2"
+   },
+   {
+    "art": "pose:laughing_F.png:m",
+    "layout": "bottom",
+    "expr": "laughing",
+    "key": "2026-12-16_post_2_P-20261216-02#3"
+   },
+   {
+    "art": "pose:scheming_F.png:n",
+    "layout": "duo",
+    "expr": "scheming",
+    "key": "2026-12-17_post_1_P-20261217-13#1"
+   },
+   {
+    "art": "pose:smug_F.png:m",
+    "layout": "duo",
+    "expr": "smug_F",
+    "key": "2026-12-18_post_2_P-20261217-18#1"
+   },
+   {
+    "art": "pose:scheming_F_2.png:n",
+    "layout": "notice",
+    "expr": "scheming_F_2",
+    "logo": "top",
+    "key": "2026-12-21_post_2_P-20261217-20#1"
+   },
+   {
+    "art": "pose:scheming_F_3.png:n",
+    "layout": "notice",
+    "expr": "scheming_F_3",
+    "logo": "top_right",
+    "key": "2026-12-22_post_2_P-20261222-02#1"
+   },
+   {
+    "art": "pose:laughing_F_2.png:n",
+    "layout": "notice",
+    "expr": "laughing_F_2",
+    "logo": "top",
+    "key": "2026-12-24_post_2_P-20261224-02#1"
+   }
+  ],
+  "Ginger": [
+   {
+    "art": "poster:close:n",
+    "layout": "peek",
+    "expr": "melting",
+    "key": "2026-12-15_post_3_Z127_Z021_Z002_Z004#5"
+   },
+   {
+    "art": "pose:deadpan_F.png:n",
+    "layout": "side",
+    "expr": "deadpan",
+    "key": "2026-12-16_post_1_P-20261216-01#1"
+   },
+   {
+    "art": "pose:side_eye_F.png:m",
+    "layout": "banner",
+    "expr": "side_eye",
+    "key": "2026-12-16_post_1_P-20261216-01#2"
+   },
+   {
+    "art": "pose:facepalm_F.png:m",
+    "layout": "big",
+    "expr": "facepalm",
+    "key": "2026-12-16_post_1_P-20261216-01#3"
+   },
+   {
+    "art": "pose:side_eye_F.png:m",
+    "layout": "duo",
+    "expr": "side_eye",
+    "key": "2026-12-17_post_1_P-20261217-13#1"
+   },
+   {
+    "art": "pose:sleepy_F.png:n",
+    "layout": "duo",
+    "expr": "sleepy_F",
+    "key": "2026-12-18_post_2_P-20261217-18#1"
+   },
+   {
+    "art": "pose:deadpan_F_2.png:n",
+    "layout": "notice",
+    "expr": "deadpan_F_2",
+    "logo": "top",
+    "key": "2026-12-19_post_2_P-20261217-19#1"
+   },
+   {
+    "art": "pose:deadpan_F_3.png:m",
+    "layout": "banner",
+    "expr": "deadpan",
+    "key": "2026-12-19_post_3_P-20261219-03#1"
+   },
+   {
+    "art": "pose:sleepy_F_2.png:n",
+    "layout": "side",
+    "expr": "sleepy",
+    "key": "2026-12-21_post_1_P-20261221-01#1"
+   },
+   {
+    "art": "pose:side_eye_F_2.png:n",
+    "layout": "side",
+    "expr": "side_eye",
+    "key": "2026-12-22_post_1_Z100#1"
+   },
+   {
+    "art": "pose:deadpan_F.png:m",
+    "layout": "bottom",
+    "expr": "deadpan",
+    "key": "2026-12-23_post_1_P-20261223-01#1"
+   },
+   {
+    "art": "pose:side_eye_F_3.png:n",
+    "layout": "notice",
+    "expr": "side_eye_F_3",
+    "logo": "bar_left",
+    "key": "2026-12-24_post_3_P-20261224-03#1"
+   }
+  ],
+  "Pablo": [
+   {
+    "art": "pose:laughing_F.png:m",
+    "layout": "side",
+    "expr": "laughing",
+    "key": "2026-12-15_post_2_Z083#1"
+   },
+   {
+    "art": "pose:wistful_F.png:n",
+    "layout": "bottom",
+    "expr": "wistful",
+    "key": "2026-12-15_post_2_Z083#2"
+   },
+   {
+    "art": "pose:soft_smile_F.png:n",
+    "layout": "side",
+    "expr": "soft_smile",
+    "key": "2026-12-15_post_2_Z083#3"
+   },
+   {
+    "art": "pose:deadpan_F.png:n",
+    "layout": "duo",
+    "expr": "deadpan_F",
+    "key": "2026-12-18_post_1_P-20261217-16#1"
+   },
+   {
+    "art": "pose:delighted_F.png:n",
+    "layout": "notice",
+    "expr": "delighted_F",
+    "logo": "bar_right",
+    "key": "2026-12-19_post_1_P-20261217-22#1"
+   },
+   {
+    "art": "pose:soft_smile_F_2.png:n",
+    "layout": "notice",
+    "expr": "soft_smile_F_2",
+    "logo": "top_left",
+    "key": "2026-12-22_post_3_P-20261222-03#1"
+   },
+   {
+    "art": "pose:soft_smile_F_3.png:n",
+    "layout": "notice",
+    "expr": "soft_smile_F_3",
+    "logo": "top_left",
+    "key": "2026-12-25_post_2_P-20261225-02#1"
+   }
+  ]
+ }
+}

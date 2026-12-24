@@ -565,6 +565,17 @@ def shared_roll(p, w, h):  # Coco: eyes open and fixed on you, a foil roll held 
     mitts(p, ((360, 388, 44, 52, 10, 1), (560, 292, 44, 52, -10, -1)), fur, 11)
 
 
+def chai_cup(p, w, h):  # Coco: eyes shut, a steaming clay cup of chai held in both paws, nothing else matters
+    cup = path(("m", 350, 205), ("l", 580, 205), ("l", 552, 410), ("q", 545, 440, 515, 440), ("l", 415, 440), ("q", 385, 440, 378, 410), close=True)
+    p.shape(cup, fill=(214, 122, 78), width=11)
+    p.rrect(342, 190, 588, 232, 18, fill=(110, 70, 48), width=9)
+    p.shape(path(("m", 580, 250), ("c", 650, 250, 650, 360, 560, 372)), width=12)
+    for x in (410, 470, 530):
+        p.shape(path(("m", x, 160), ("c", x - 30, 120, x + 30, 90, x, 40)), line=(240, 236, 228), width=11)
+    p.circle(465, 330, 15, fill=(244, 214, 98), width=0, line=None)
+    mitts(p, ((372, 330, 46, 52, 10, 1), (556, 330, 46, 52, -10, -1)), (203, 134, 78), 11)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -590,6 +601,7 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Leo/smug_F_3": ("smug_F", red_build),
     "Pablo/soft_smile_F_3": ("soft_smile_F", emergency_contact),
     "Coco/delighted_F_3": ("delighted_F", shared_roll),
+    "Coco/delighted_F_4": ("delighted_F", chai_cup),
 }
 
 

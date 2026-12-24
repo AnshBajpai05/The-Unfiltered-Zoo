@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z061",
+   "kind": "post",
+   "source": {
+    "id": "Z061",
+    "title": "Team credit",
+    "cast": "Leo",
+    "mood": "Proud",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "“Great work, Leo.”",
+     "I nearly said “thanks.”",
+     "“Actually, that was our intern’s idea.”",
+     "Her camera came on."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "Z081",
+   "kind": "post",
+   "source": {
+    "id": "Z081",
+    "title": "QA testing",
+    "cast": "Rocky",
+    "mood": "Mischief",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "The ticket said “make sure the button can’t be clicked twice.”",
+     "I clicked it twice. Passed.",
+     "Then I hit Enter.",
+     "Anyway, your three parcels are on the way."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z062",
+   "kind": "post",
+   "source": {
+    "id": "Z062",
+    "title": "Left on read",
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "They haven’t replied in two days.",
+     "I decide to stop checking their profile.",
+     "A message comes in. “Sorry, rough week.”",
+     "I delete the entire argument they didn’t know we had."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  }
+ ]
+}

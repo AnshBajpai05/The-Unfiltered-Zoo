@@ -1,0 +1,27 @@
+{
+ "cast": "Coco",
+ "mood": "Comfort",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Coco",
+   "pose": "delighted_F_4",
+   "lines": [
+    "Who still makes your chai",
+    "exactly how you like it?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. Chai is on you.",
+   "logo": "top_left",
+   "tone": "sage"
+  }
+ ],
+ "caption": "Two sugars. They never asked twice.",
+ "alt": "A happy brown bear with eyes closed hugging a steaming clay cup of chai. Text: 'Who still makes your chai exactly how you like it?'",
+ "send_to": "the one who remembers how you take your chai",
+ "id": "P-20261226-03",
+ "title": "Your chai",
+ "lead": "Coco",
+ "hashtags": "#TheUnfilteredZoo #ChaiLovers #FriendshipGoals #FamilyLove #SendThisToThem"
+}
