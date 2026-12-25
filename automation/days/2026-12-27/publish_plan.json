@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-27",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_3",
+   "id": "P-20261227-03",
+   "title": "Your oldest joke",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Frankie winces at it. They still laugh.",
+   "alt": "A green frog in an olive hoodie cringing with both hands on his head. Text: 'Who still laughs at your oldest joke?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #InsideJokes #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261227-02",
+   "title": "Approved",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Verdict delivered. No appeals.",
+   "alt": "A proud lion with eyes closed holding a form titled 'Application to be friends' stamped APPROVED. Text: 'Your application to be my friend is approved. There were no other applicants.'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #FunnyFriends #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261227-01",
+   "title": "Noon winner",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Winning starts after breakfast.",
+   "alt": "An orange tabby cat giving a flat sideways glance. Title: 'Grind coach'. Coach: 'Winners wake up at 4 AM.' Cat: 'I win at noon.'",
+   "hashtags": "#TheUnfilteredZoo #HustleCulture #GrindCoach #SleepDeprived #WorkMemes",
+   "media": []
+  }
+ ]
+}

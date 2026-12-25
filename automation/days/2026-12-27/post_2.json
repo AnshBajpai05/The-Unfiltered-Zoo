@@ -1,0 +1,26 @@
+{
+ "cast": "Leo",
+ "mood": "Dry",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Leo",
+   "pose": "proud_F_2",
+   "lines": [
+    "Your application to be my friend is approved.",
+    "There were no other applicants."
+   ],
+   "send": "Send it to your first friend.",
+   "logo": "top_left",
+   "tone": "blush"
+  }
+ ],
+ "caption": "Verdict delivered. No appeals.",
+ "alt": "A proud lion with eyes closed holding a form titled 'Application to be friends' stamped APPROVED. Text: 'Your application to be my friend is approved. There were no other applicants.'",
+ "send_to": "the friend you adopted in the first week",
+ "id": "P-20261227-02",
+ "title": "Approved",
+ "lead": "Leo",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #FunnyFriends #SendThisToThem"
+}

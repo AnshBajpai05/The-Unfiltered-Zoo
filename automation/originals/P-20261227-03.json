@@ -1,0 +1,34 @@
+{
+ "id": "P-20261227-03",
+ "kind": "post",
+ "title": "Your oldest joke",
+ "cast": "Frankie",
+ "mood": "Tender",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Tender",
+  "format": "question",
+  "slides": [
+   {
+    "type": "notice",
+    "cast": "Frankie",
+    "pose": "cringe_F",
+    "lines": [
+     "Who still laughs at",
+     "your oldest joke?"
+    ],
+    "roomy": true,
+    "send": "Send it to them. Tell them thanks.",
+    "logo": "top_right",
+    "tone": "cream"
+   }
+  ],
+  "caption": "Frankie winces at it. They still laugh.",
+  "alt": "A green frog in an olive hoodie cringing with both hands on his head. Text: 'Who still laughs at your oldest joke?'",
+  "send_to": "the friend who laughs at your jokes anyway",
+  "id": "P-20261227-03",
+  "title": "Your oldest joke",
+  "lead": "Frankie",
+  "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #InsideJokes #SendThisToThem"
+ }
+}

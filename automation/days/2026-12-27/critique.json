@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'I win at noon.' keeps the coach's winning frame and just moves the clock",
+   "surprise": "expected 'I'm too tired'; got a calm claim to victory six hours later",
+   "relatability": "anyone who has been sold a 4 AM routine knows the urge",
+   "character": "Ginger understates: two-word-ish deadpan, flat sideways glare",
+   "visual": "chin on paw and side-eye read as unmoved; lower half a little empty",
+   "hook": "GRIND COACH banner and the 4 AM bubble read in a glance",
+   "readability": "banner, bubble, big answer stacked; logo bottom left clear of the cat",
+   "freshness": "new premise (grind culture), Ginger side_eye_F first use in 8, bottom layout",
+   "share": "goes to the friend who brags about 4 AM alarms"
+  },
+  "smile": {
+   "guess": "I'm too tired for that.",
+   "punchline": "I win at noon.",
+   "target": "hustle-culture 4 AM wake-up bragging",
+   "rejected": [
+    "Winners also nap.",
+    "Define winning.",
+    "I'm winning in my sleep.",
+    "Does 4 AM count if I haven't slept?",
+    "Noted. Setting no alarm.",
+    "Who is winning at 4 AM? The owls.",
+    "I'll win after breakfast.",
+    "Congratulations to them."
+   ],
+   "acting": {
+    "Ginger": "chin on one paw, eyes slid sideways at the coach, completely unmoved"
+   },
+   "duel": {
+    "against": "P-20261222-01",
+    "wins_because": "same office-culture target but the answer is four words and reuses the coach's own winner frame"
+   }
+  },
+  "weakest": "visual",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'There were no other applicants.' deflates the official approval with one fact",
+   "surprise": "expected a warm welcome; got the admission that he was the only option",
+   "relatability": "every friendship began with being the one who was nearby",
+   "character": "Leo gives a verdict, stamped APPROVED with eyes closed and a raised fist",
+   "visual": "new proud_F_2 remix holds the form and stamp, 31% changed",
+   "hook": "an application approval reads like a real notice",
+   "readability": "two lines, marked last line, blush paper, logo top left, send bar clear",
+   "freshness": "new premise and new Leo drawing; blush tone and top_left logo differ from yesterday",
+   "share": "send bar names the first friend"
+  },
+  "smile": {
+   "guess": "We will be great friends.",
+   "punchline": "There were no other applicants.",
+   "target": "Leo's pompous approval process",
+   "rejected": [
+    "Your probation period is for life.",
+    "Terms: you laugh at my verdicts.",
+    "Your references checked out. You are your own reference.",
+    "Welcome. Snacks are not included.",
+    "You passed. The test was staying.",
+    "Approved. Appeals are not accepted.",
+    "You were the only one who replied.",
+    "Congratulations. You were also the interviewer."
+   ],
+   "acting": {
+    "Leo": "holds the stamped form to the camera with eyes closed and a proud fist raised"
+   },
+   "duel": {
+    "against": "P-20261217-20",
+    "wins_because": "the joke turns on one flat fact and works for any friend, not only a reckless one"
+   }
+  },
+  "weakest": "humour",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'Who still laughs at your oldest joke?' brings one person to mind at once",
+   "share": "'Send it to them. Tell them thanks.' gives the sender a small act",
+   "character": "Frankie cringes at his own old joke, both hands on his head",
+   "visual": "the wince is the self-conscious answer to the question",
+   "hook": "a cringing frog and a personal question stop a thumb",
+   "restraint": "no moral, the reader names the person",
+   "readability": "two big lines, bar clear, logo top right, cream paper",
+   "freshness": "new premise, new Frankie drawing (cringe_F), cream tone, top_right logo; but the notice layout repeats Frankie's previous post, capped at 6"
+  },
+  "name": {
+   "answers": [
+    "a best friend",
+    "a sibling",
+    "a college roommate",
+    "a grandparent",
+    "a colleague who laughs politely"
+   ],
+   "feels": "They would be glad to learn their loyal laugh was noticed.",
+   "rejected": [
+    "Who knows all your jokes?",
+    "Who laughed at your first joke?",
+    "Who says 'again!'?",
+    "Who finishes your punchlines?",
+    "Who never groans?",
+    "Who keeps your bad puns alive?",
+    "Who texts back haha?",
+    "Who is your best audience?"
+   ]
+  },
+  "weakest": "freshness",
+  "fix": "layout is the format itself; drawing, tone and logo varied",
+  "round": 1
+ }
+}

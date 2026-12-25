@@ -102,5 +102,9 @@
  "Coco/delighted_F_4.png": {
   "base": "delighted_F.png",
   "changed": 0.196
+ },
+ "Leo/proud_F_2.png": {
+  "base": "proud_F.png",
+  "changed": 0.309
  }
 }

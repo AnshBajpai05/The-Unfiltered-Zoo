@@ -576,6 +576,22 @@ def chai_cup(p, w, h):  # Coco: eyes shut, a steaming clay cup of chai held in b
     mitts(p, ((372, 330, 46, 52, 10, 1), (556, 330, 46, 52, -10, -1)), (203, 134, 78), 11)
 
 
+def approved_form(p, w, h):  # Leo: a friendship application, a thick red APPROVED stamp, one thumb of approval
+    gold = (214, 160, 74)
+    p.rrect(250, 540, 600, 860, 14, fill=(255, 248, 230), width=9)
+    p.text(425, 566, "APPLICATION", "bold", 30, (140, 112, 84))
+    p.text(425, 606, "TO BE FRIENDS", "bold", 30, (140, 112, 84))
+    for k, x0, x1 in ((668, 292, 560), (700, 292, 500), (732, 292, 540)):
+        p.shape(path(("m", x0, k), ("l", x1, k)), line=(176, 156, 132), width=5)
+    p.c.save()
+    p.c.rotate(-12, 440, 800)
+    p.rrect(306, 764, 580, 842, 10, line=(200, 52, 46), width=9)
+    p.text(443, 777, "APPROVED", "head", 52, (200, 52, 46))
+    p.c.restore()
+    p.circle(260, 560, 12, fill=gold, width=5)
+    mitts(p, ((246, 760, 42, 54, 10, 1), (606, 760, 42, 54, -10, -1)), (252, 214, 140), 10)
+
+
 RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/deadpan_F": ("soft_smile_F", tech_support),
     "Leo/shocked_F_2": ("shocked_F", blown_up),
@@ -602,6 +618,7 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Pablo/soft_smile_F_3": ("soft_smile_F", emergency_contact),
     "Coco/delighted_F_3": ("delighted_F", shared_roll),
     "Coco/delighted_F_4": ("delighted_F", chai_cup),
+    "Leo/proud_F_2": ("proud_F", approved_form),
 }
 
 
