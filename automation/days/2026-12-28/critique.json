@@ -1,0 +1,149 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'Users did.' turns the manager's QA question into a confession in two words",
+   "surprise": "expected 'Yes' or an excuse; got that customers were the test team",
+   "relatability": "anyone who has shipped on a Friday or read a bug report from a user knows it",
+   "character": "Leo gives a verdict: arms folded, eyes shut, unbothered; Frankie doubts",
+   "visual": "the frog's suspicious side-eye and scratching hand against the lion's shut eyes and folded arms add a second laugh",
+   "hook": "two bubbles and two faces read the whole exchange in a glance",
+   "readability": "two bubbles, big text, characters face each other, logo top clear",
+   "freshness": "new premise (release testing), Leo smug_F first use in 8, bottom_right logo new",
+   "share": "goes to the developer who ships on Friday"
+  },
+  "smile": {
+   "guess": "Yes, of course.",
+   "punchline": "Users did.",
+   "target": "shipping untested code and calling users the QA team",
+   "rejected": [
+    "Tested it in production.",
+    "It compiled. That counts.",
+    "Define 'test'.",
+    "Works on my machine.",
+    "Ask me after the incident.",
+    "Every user is a tester.",
+    "Staging was busy.",
+    "The tests are in the next sprint."
+   ],
+   "acting": {
+    "Frankie": "side-eyes the lion, one hand scratching his head",
+    "Leo": "arms folded, eyes shut, small smug smile, crown level"
+   },
+   "duel": {
+    "against": "P-20261224-01",
+    "wins_because": "same dev-work target but the answer is two words and reframes the blame onto customers"
+   }
+  },
+  "weakest": "visual",
+  "fix": "swapped the quote layout for a duo so the picture adds a reaction",
+  "round": 3
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Neither of us opened the book.' is the flat shared confession",
+   "surprise": "expected a pep talk; got joint admission of doing nothing",
+   "relatability": "every student has had a night-before-exam awake friend",
+   "character": "Ginger understates: half-lidded, chin on paw, coffee, sleep mask pushed up",
+   "visual": "mask, eye bags and mug show the sleepless night",
+   "hook": "'I know you're awake' stops a thumb",
+   "readability": "two lines, marked last line, sage paper, logo top right, send bar clear",
+   "freshness": "new premise, Ginger sleepy_F first use in 8, sage and top_right",
+   "share": "send bar names the 3 AM revision buddy"
+  },
+  "smile": {
+   "guess": "Let's study together.",
+   "punchline": "Neither of us opened the book.",
+   "target": "the night-before-exam revision that never happens",
+   "rejected": [
+    "I am awake. Revision is not.",
+    "The syllabus is also awake.",
+    "We could start. We won't.",
+    "Seeing you online is my study plan.",
+    "Exam in 6 hours. Book still sealed.",
+    "I'll start when you do.",
+    "Let's panic in parallel.",
+    "Who is going to be sorry first?"
+   ],
+   "acting": {
+    "Ginger": "chin on one paw, eyes half open, mug in both paws, mask pushed up on forehead"
+   },
+   "duel": {
+    "against": "P-20261224-02",
+    "wins_because": "same exam target but a shared two-person confession instead of a plan, easier to send"
+   }
+  },
+  "weakest": "humour",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'Who stays on the call while you check your results?' brings one person to mind instantly",
+   "share": "'Send it to them. Thank them early.' gives a small act",
+   "character": "Frankie's worried half-lidded look suits waiting on results",
+   "visual": "wary hoodie frog reads as nervous waiting, hands in pocket",
+   "hook": "a personal question on honey paper with a worried frog",
+   "restraint": "no moral; the reader names the person",
+   "readability": "two big lines, bar clear, logo top",
+   "freshness": "new premise and drawing (wistful_F), honey tone, top_left logo; but the notice layout repeats Frankie's previous post, capped at 6"
+  },
+  "name": {
+   "answers": [
+    "a best friend",
+    "a sibling",
+    "a college roommate",
+    "a parent",
+    "a cousin"
+   ],
+   "feels": "They would be glad to learn their quiet company on a nervous day was noticed.",
+   "rejected": [
+    "Who texts you before results?",
+    "Who do you tell your marks first?",
+    "Who celebrates your pass?",
+    "Who calms you before exams?",
+    "Who waits outside the exam hall?",
+    "Who doesn't ask your score?",
+    "Who says it will be fine?",
+    "Who checks the results for you?"
+   ]
+  },
+  "weakest": "freshness",
+  "fix": "layout is the format itself; drawing, tone and logo varied",
+  "round": 1
+ }
+}

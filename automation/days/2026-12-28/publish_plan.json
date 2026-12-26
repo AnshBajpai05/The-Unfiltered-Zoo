@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-28",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_3",
+   "id": "P-20261228-03",
+   "title": "Results call",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Frankie has already refreshed the page twice. Who is with you?",
+   "alt": "A green frog in an olive hoodie with a wistful, hopeful look. Text: 'Who stays on the call while you check your results?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #ExamResults #CollegeLife #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261228-01",
+   "title": "Users did",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Testing is a team sport. The team is everyone who clicked.",
+   "alt": "A green frog in a hoodie giving a suspicious side-eye beside a smug lion with folded arms. Frog: 'Did you test this?' Lion: 'Users did.'",
+   "hashtags": "#TheUnfilteredZoo #DeveloperHumor #CodingMemes #ShipIt #WorkMemes",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261228-02",
+   "title": "Night before",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Confirmed: we are doing this together.",
+   "alt": "A tired orange tabby cat with a sleep mask pushed up, eye bags and a large coffee. Text: 'I know you're awake. So am I. Neither of us opened the book.'",
+   "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeMemes #SendThisToThem",
+   "media": []
+  }
+ ]
+}

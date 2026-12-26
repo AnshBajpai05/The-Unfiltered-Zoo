@@ -1,0 +1,28 @@
+{
+ "cast": "Leo",
+ "mood": "Smug",
+ "slides": [
+  {
+   "type": "duo",
+   "left": {
+    "cast": "Frankie",
+    "pose": "side_eye_F",
+    "text": "Did you test this?"
+   },
+   "right": {
+    "cast": "Leo",
+    "pose": "smug_F",
+    "text": "Users did.",
+    "flip": true
+   },
+   "logo": "top_left"
+  }
+ ],
+ "caption": "Testing is a team sport. The team is everyone who clicked.",
+ "alt": "A green frog in a hoodie giving a suspicious side-eye beside a smug lion with folded arms. Frog: 'Did you test this?' Lion: 'Users did.'",
+ "send_to": "the developer who ships on Friday",
+ "id": "P-20261228-01",
+ "title": "Users did",
+ "lead": "Leo",
+ "hashtags": "#TheUnfilteredZoo #DeveloperHumor #CodingMemes #ShipIt #WorkMemes"
+}

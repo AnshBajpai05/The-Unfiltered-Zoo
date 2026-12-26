@@ -1,0 +1,26 @@
+{
+ "cast": "Ginger",
+ "mood": "Dry",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Ginger",
+   "pose": "sleepy_F",
+   "lines": [
+    "I know you're awake. So am I.",
+    "Neither of us opened the book."
+   ],
+   "send": "Send it to your 3 AM revision buddy.",
+   "logo": "top_right",
+   "tone": "sage"
+  }
+ ],
+ "caption": "Confirmed: we are doing this together.",
+ "alt": "A tired orange tabby cat with a sleep mask pushed up, eye bags and a large coffee. Text: 'I know you're awake. So am I. Neither of us opened the book.'",
+ "send_to": "the friend who is also awake the night before the exam",
+ "id": "P-20261228-02",
+ "title": "Night before",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeMemes #SendThisToThem"
+}

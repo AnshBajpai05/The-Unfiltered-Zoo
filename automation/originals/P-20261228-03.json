@@ -1,0 +1,30 @@
+{
+ "id": "P-20261228-03",
+ "kind": "post",
+ "title": "Results call",
+ "cast": "Frankie",
+ "mood": "Tender",
+ "spec": {
+  "cast": "Frankie",
+  "mood": "Tender",
+  "slides": [
+   {
+    "type": "notice",
+    "cast": "Frankie",
+    "pose": "wistful_F",
+    "lines": [
+     "Who stays on the call",
+     "while you check your results?"
+    ],
+    "roomy": true,
+    "send": "Send it to them. Thank them early.",
+    "logo": "top",
+    "tone": "honey"
+   }
+  ],
+  "caption": "Frankie has already refreshed the page twice. Who is with you?",
+  "alt": "A green frog in an olive hoodie with a wistful, hopeful look. Text: 'Who stays on the call while you check your results?'",
+  "send_to": "the friend who waits on the line for your results",
+  "format": "question"
+ }
+}

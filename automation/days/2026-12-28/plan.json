@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261228-01",
+   "kind": "post",
+   "source": {
+    "id": "P-20261228-01",
+    "kind": "post",
+    "title": "Users did",
+    "cast": "Leo",
+    "mood": "Smug",
+    "spec": {
+     "cast": "Leo",
+     "mood": "Smug",
+     "slides": [
+      {
+       "title": "RELEASE DAY",
+       "pose": "smug",
+       "quote": {
+        "from": "MANAGER",
+        "text": "Did you test this?"
+       },
+       "lines": [
+        "“Users did.”"
+       ],
+       "logo": "bottom_right"
+      }
+     ],
+     "caption": "Testing is a team sport. The team is everyone who clicked.",
+     "alt": "A proud lion with a smug half-smile. Title: 'Release day'. Manager: 'Did you test this?' Lion: 'Users did.'",
+     "send_to": "the developer who ships on Friday"
+    },
+    "source": "original"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "P-20261228-02",
+   "kind": "post",
+   "source": {
+    "id": "P-20261228-02",
+    "kind": "post",
+    "title": "Night before",
+    "cast": "Ginger",
+    "mood": "Dry",
+    "spec": {
+     "cast": "Ginger",
+     "mood": "Dry",
+     "slides": [
+      {
+       "type": "notice",
+       "cast": "Ginger",
+       "pose": "sleepy_F",
+       "lines": [
+        "I know you're awake. So am I.",
+        "Neither of us opened the book."
+       ],
+       "send": "Send it to your 3 AM revision buddy.",
+       "logo": "top_right",
+       "tone": "sage"
+      }
+     ],
+     "caption": "Confirmed: we are doing this together.",
+     "alt": "A tired orange tabby cat with a sleep mask pushed up, eye bags and a large coffee. Text: 'I know you're awake. So am I. Neither of us opened the book.'",
+     "send_to": "the friend who is also awake the night before the exam",
+     "format": "notice"
+    },
+    "source": "original"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "P-20261228-03",
+   "kind": "post",
+   "source": {
+    "id": "P-20261228-03",
+    "kind": "post",
+    "title": "Results call",
+    "cast": "Frankie",
+    "mood": "Tender",
+    "spec": {
+     "cast": "Frankie",
+     "mood": "Tender",
+     "slides": [
+      {
+       "type": "notice",
+       "cast": "Frankie",
+       "pose": "wistful_F",
+       "lines": [
+        "Who stays on the call",
+        "while you check your results?"
+       ],
+       "roomy": true,
+       "send": "Send it to them. Thank them early.",
+       "logo": "top_left",
+       "tone": "honey"
+      }
+     ],
+     "caption": "Frankie has already refreshed the page twice. Who is with you?",
+     "alt": "A green frog in an olive hoodie with a wistful, hopeful look. Text: 'Who stays on the call while you check your results?'",
+     "send_to": "the friend who waits on the line for your results",
+     "format": "question"
+    },
+    "source": "original"
+   }
+  }
+ ]
+}
