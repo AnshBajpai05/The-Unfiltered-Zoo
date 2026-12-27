@@ -121,6 +121,13 @@
    "expr": "delighted_F_4",
    "logo": "top_left",
    "key": "2026-12-26_post_3_P-20261226-03#1"
+  },
+  {
+   "art": "pose:sleepy_F_3.png:n",
+   "layout": "notice",
+   "expr": "sleepy_F_3",
+   "logo": "top_left",
+   "key": "2026-12-30_post_2_P-20261230-02#1"
   }
  ],
  "Frankie": [
@@ -249,6 +256,12 @@
    "expr": "soft_smile_F",
    "logo": "bar_right",
    "key": "2026-12-29_post_3_P-20261229-03#1"
+  },
+  {
+   "art": "pose:crying_F.png:n",
+   "layout": "duo",
+   "expr": "crying_F",
+   "key": "2026-12-30_post_1_P-20261230-01#1"
   }
  ],
  "Rocky": [
@@ -308,6 +321,12 @@
    "expr": "laughing_F_2",
    "logo": "top",
    "key": "2026-12-24_post_2_P-20261224-02#1"
+  },
+  {
+   "art": "pose:smug_F_2.png:m",
+   "layout": "duo",
+   "expr": "smug_F_2",
+   "key": "2026-12-30_post_1_P-20261230-01#1"
   }
  ],
  "Ginger": [
@@ -457,6 +476,13 @@
    "expr": "soft_smile_F_3",
    "logo": "top_left",
    "key": "2026-12-25_post_2_P-20261225-02#1"
+  },
+  {
+   "art": "pose:wistful_F_2.png:n",
+   "layout": "notice",
+   "expr": "wistful_F_2",
+   "logo": "bar_left",
+   "key": "2026-12-30_post_3_P-20261230-03#1"
   }
  ]
 }

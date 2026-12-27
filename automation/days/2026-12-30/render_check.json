@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "post_1.json": "b52740d9604997c61de893ae4ef76414aae661f11d54e5df2843754be0b4e011",
+    "post_2.json": "54ff93db49a01630995d1a23a4995c80f58f9838cc4ae5c29bb1cf29675bc8e3",
+    "post_3.json": "e1469893a66f77802fc80111aab43cb741a8a406f9de058ddfce6df4d3d653cf"
+  },
+  "outputs": {
+    "2026-12-30_post_1_P-20261230-01_01.jpg": "a5faabefb4372db562a3baf4605fc5e115b7204d1578f3b9bc004a091467cda4",
+    "2026-12-30_post_2_P-20261230-02_01.jpg": "a19255b1f5eb144661c5fe497ad1ca47cc376ce0d3495d5128a9d2a0025fafcd",
+    "2026-12-30_post_3_P-20261230-03_01.jpg": "662efe5d16bbfa40eebfd0adf96d100d043b90d0eaf959321c896e6a95d4e1db"
+  }
+}

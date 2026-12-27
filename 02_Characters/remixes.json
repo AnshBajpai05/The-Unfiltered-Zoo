@@ -106,5 +106,17 @@
  "Leo/proud_F_2.png": {
   "base": "proud_F.png",
   "changed": 0.309
+ },
+ "Rocky/smug_F_2.png": {
+  "base": "scheming_F.png",
+  "changed": 0.203
+ },
+ "Coco/sleepy_F_3.png": {
+  "base": "sleepy_F.png",
+  "changed": 0.183
+ },
+ "Pablo/wistful_F_2.png": {
+  "base": "wistful_F.png",
+  "changed": 0.217
  }
 }

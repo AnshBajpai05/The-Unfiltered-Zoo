@@ -1,0 +1,147 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'Only reality.' answers a standup blocker check with the real blocker",
+   "surprise": "expected a ticket number or 'None'; got reality as the blocker",
+   "relatability": "every standup has an unrealistic deadline nobody names",
+   "character": "Rocky is confidently wrong and unbothered: sunglasses, popcorn; Frankie wilts",
+   "visual": "Rocky's popcorn adds a second laugh: he is watching the deadline burn; Frankie sobs",
+   "hook": "'Any blockers?' is instantly office",
+   "readability": "two big bubbles, logo top right clear",
+   "freshness": "new premise (standup), Rocky smug_F and crying_F, logo top_right",
+   "share": "goes to the teammate who says 'no blockers' every standup"
+  },
+  "smile": {
+   "guess": "No, all good.",
+   "punchline": "Only reality.",
+   "target": "unrealistic deadlines and standup theatre",
+   "rejected": [
+    "Just the deadline.",
+    "Only my manager.",
+    "Define 'blocker'.",
+    "Yes, the roadmap.",
+    "Only the plan.",
+    "Gravity, mostly.",
+    "Nope. Just everything.",
+    "It's in the sprint."
+   ],
+   "acting": {
+    "Frankie": "stands with clasped paws, tearful, bracing for the answer",
+    "Rocky": "leans back in sunglasses, popcorn in lap, grinning"
+   },
+   "duel": {
+    "against": "P-20261228-01",
+    "wins_because": "same work target as 'Users did' but a fresh premise (standup), and the popcorn gives the picture its own joke"
+   }
+  },
+  "weakest": "humour",
+  "fix": "considered 'Just the deadline.' but 'Only reality.' is the funnier, more honest turn",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'The syllabus will wait. I asked.' treats the syllabus as a person who agreed",
+   "surprise": "expected a study tip; got Coco suspending revision for lunch",
+   "relatability": "every student skips lunch to revise",
+   "character": "Coco offers food and rest, in policy voice",
+   "visual": "Coco eyes shut, hugging a steaming cup on a pillow: the rest break the notice orders",
+   "hook": "'Revision is suspended' stops a thumb",
+   "readability": "two lines, marked last line, cream paper, send bar clear",
+   "freshness": "new premise, new remix Coco sleepy_F_3 (chai on sleepy base), cream and top_left; but the notice layout repeats this character's previous post, capped at 6",
+   "share": "send bar names whoever skips lunch"
+  },
+  "smile": {
+   "guess": "Study hard, you've got this.",
+   "punchline": "The syllabus will wait. I asked.",
+   "target": "the exam syllabus and the guilt of eating before revising",
+   "rejected": [
+    "Hunger is not a study method.",
+    "Notes can't be digested.",
+    "Eat. Then panic. In that order.",
+    "The exam can wait. The samosa can't.",
+    "Brain needs fuel. Doctor's orders.",
+    "No lunch, no learning.",
+    "You cannot revise on an empty stomach, I tried.",
+    "The syllabus has been informed."
+   ],
+   "acting": {
+    "Coco": "eyes shut, leaning back on a pillow with both paws round a steaming cup, in no hurry"
+   },
+   "duel": {
+    "against": "P-20261228-02",
+    "wins_because": "same exam topic, but Coco's care replaces shared panic and 'I asked' makes the syllabus a person who agreed"
+   }
+  },
+  "weakest": "visual",
+  "fix": "first remix had a shocked face; swapped to a calm chai remix"
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 8.5,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'Who reads your risky texts before you send them?' brings one person to mind at once",
+   "share": "'Send it to them. They have saved you.' gives a small act of thanks",
+   "character": "Pablo asks a small unexpected question; wide eye and half-lidded eye read as wary thought",
+   "visual": "phone says EMERGENCY CONTACT: YOU with SOS: the picture adds a second smile",
+   "hook": "'risky texts' catches a thumb",
+   "restraint": "no moral; the reader names the person",
+   "readability": "marked last line, blush paper, send bar, logo bar_left clear",
+   "freshness": "new premise, new remix Pablo wistful_F_2, blush and bar_left; but the notice layout repeats this character's previous post, capped at 6"
+  },
+  "name": {
+   "answers": [
+    "a best friend",
+    "a sibling",
+    "a college roommate",
+    "a cousin"
+   ],
+   "feels": "They would be glad to know their quiet 'don't send that' saved the day.",
+   "rejected": [
+    "Who knows your worst secret?",
+    "Who would you tell first?",
+    "Who fixes your emails?",
+    "Who edits your CV?",
+    "Who helps you reply to a crush?",
+    "Who says 'send it'?",
+    "Who reads your drafts?",
+    "Who talks you out of the 2 AM text?"
+   ]
+  },
+  "weakest": "visual",
+  "fix": "none; the eyes on the remix are slightly odd but read as intent",
+  "round": 2
+ }
+}

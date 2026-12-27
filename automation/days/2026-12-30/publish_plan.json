@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-30",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_1",
+   "id": "P-20261230-01",
+   "title": "Blockers",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Standup ends when the deadline stops laughing.",
+   "alt": "A green frog in a hoodie crying with dread beside a smug raccoon. Frog: 'Any blockers?' Raccoon: 'Only reality.'",
+   "hashtags": "#TheUnfilteredZoo #StandupMemes #DeveloperHumor #WorkMemes #CorporateLife",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261230-02",
+   "title": "Lunch first",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Official policy. Lunch is compulsory.",
+   "alt": "A relaxed brown bear with a gentle smile. Text: 'Revision is suspended until you have eaten. The syllabus will wait. I asked.'",
+   "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeMemes #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261230-03",
+   "title": "Before you send",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Pablo wants to know: has anyone ever said 'don't send it'?",
+   "alt": "A thoughtful cartoon penguin with a wistful look. Text: 'Who reads your risky texts before you send them?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #GroupChat #SendThisToThem",
+   "media": []
+  }
+ ]
+}

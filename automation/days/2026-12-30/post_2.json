@@ -1,0 +1,26 @@
+{
+ "cast": "Coco",
+ "mood": "Comfort",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Coco",
+   "pose": "sleepy_F_3",
+   "lines": [
+    "Revision is suspended until you have eaten.",
+    "The syllabus will wait. I asked."
+   ],
+   "send": "Send it to whoever skips lunch.",
+   "logo": "top_left",
+   "tone": "cream"
+  }
+ ],
+ "caption": "Official policy. Lunch is compulsory.",
+ "alt": "A relaxed brown bear with a gentle smile. Text: 'Revision is suspended until you have eaten. The syllabus will wait. I asked.'",
+ "send_to": "the friend who studies through lunch",
+ "id": "P-20261230-02",
+ "title": "Lunch first",
+ "lead": "Coco",
+ "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeMemes #SendThisToThem"
+}

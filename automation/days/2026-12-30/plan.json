@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261213-01",
+   "kind": "post",
+   "source": {
+    "id": "P-20261213-01",
+    "kind": "post",
+    "title": "Zoo Rewind 2026",
+    "cast": "Ensemble",
+    "mood": "Wry",
+    "window": [
+     "2026-12-15",
+     "2026-12-31"
+    ],
+    "pin": "2026-12-30",
+    "spec": {
+     "cast": "Leo",
+     "slides": [
+      {
+       "title": "ZOO REWIND 2026",
+       "lines": [
+        "Your year. Six animals. Nobody asked."
+       ],
+       "portrait": "crew"
+      },
+      {
+       "title": "Leo",
+       "cast": "Leo",
+       "lines": [
+        "Times I was right: 365",
+        "Times someone agreed: 2",
+        "Top phrase: \"As I said earlier\""
+       ]
+      },
+      {
+       "title": "Frankie",
+       "cast": "Frankie",
+       "lines": [
+        "Drafts written: 1,204",
+        "Drafts sent: 37",
+        "Top phrase: \"no worries if not!!\""
+       ]
+      },
+      {
+       "title": "Rocky",
+       "cast": "Rocky",
+       "lines": [
+        "Plans made: 88",
+        "Plans completed: 1 (lunch)",
+        "Hobbies started: 9. Equipment bought: for all 9."
+       ]
+      },
+      {
+       "title": "Ginger",
+       "cast": "Ginger",
+       "lines": [
+        "Phone calls answered: 3",
+        "All three were to cancel something.",
+        "Top genre: sighs"
+       ]
+      },
+      {
+       "title": "Pablo",
+       "cast": "Pablo",
+       "lines": [
+        "Questions asked: 4,812",
+        "Answered: 0",
+        "Most replayed thought: \"Is a year long, or are we just slow?\""
+       ]
+      },
+      {
+       "title": "Coco",
+       "cast": "Coco",
+       "lines": [
+        "Naps: yes",
+        "Snacks: also yes",
+        "Personality: already lying down"
+       ]
+      },
+      {
+       "title": "See you in 2027.",
+       "lines": [
+        "Same nonsense. New calendar."
+       ],
+       "portrait": "crew"
+      }
+     ],
+     "caption": "Six animals. One year. Zero personal growth. Which slide was your 2026?",
+     "alt": "Eight-slide year-in-review carousel. Six cartoon animals each get a card of silly, made-up statistics. The first and last slides show all six together.",
+     "send_to": "the group chat, to argue about which slide is whose"
+    },
+    "source": "trend-remixes"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "S002",
+   "kind": "post",
+   "source": {
+    "id": "S002",
+    "cast": "Leo",
+    "twin": "Frankie",
+    "mood": "Pride",
+    "title": "The remote",
+    "parts": [
+     "being the oldest meant I got to pick what we watched until he learnt how to read “skip intro”"
+    ],
+    "pose": "Leo gripping the remote. Frankie pointing at the countdown.",
+    "aside": "I used to tell him it was an ad.",
+    "fmt": "Siblings",
+    "partner": "Frankie",
+    "kind": "post",
+    "source": "siblings"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "S004+S006+R002+S005",
+   "kind": "post",
+   "bundle": [
+    "S004",
+    "S006",
+    "R002",
+    "S005"
+   ],
+   "source": [
+    {
+     "id": "S004",
+     "cast": "Frankie",
+     "twin": "Rocky",
+     "mood": "Awkward",
+     "title": "The alibi",
+     "parts": [
+      "when Mum asks what time we got home and my brother starts with “which version did you hear”"
+     ],
+     "pose": "Frankie stares straight at Rocky. Rocky is still wearing one shoe.",
+     "aside": "We were four minutes late.",
+     "fmt": "Siblings",
+     "partner": "Rocky",
+     "kind": "post",
+     "source": "siblings"
+    },
+    {
+     "id": "S006",
+     "cast": "Rocky",
+     "twin": "Coco",
+     "mood": "Chaos",
+     "title": "Emergency meeting",
+     "parts": [
+      "me and my brother silently agreeing the broken fridge shelf was like that when we got here"
+     ],
+     "pose": "Both hold the shelf perfectly level as Mum walks past.",
+     "aside": "Nobody move.",
+     "fmt": "Siblings",
+     "partner": "Coco",
+     "kind": "post",
+     "source": "siblings"
+    },
+    {
+     "id": "R002",
+     "fmt": "Picture",
+     "cast": "Ginger",
+     "mood": "Dry",
+     "title": "Sibling evidence",
+     "parts": [
+      "my face when my sister says “ask her” and I realise we did not agree on a story"
+     ],
+     "aside": "We had the whole car ride.",
+     "pose": "Stiff smile, pupils darting left.",
+     "kind": "post",
+     "source": "visual-series"
+    },
+    {
+     "id": "S005",
+     "cast": "Pablo",
+     "twin": "Leo",
+     "mood": "Nostalgia",
+     "title": "Shared room",
+     "parts": [
+      "we spent 15 years asking for separate rooms and now he calls me to sit on the phone while he folds laundry"
+     ],
+     "pose": "Pablo beside an empty bunk. Leo on a video call holding a fitted sheet.",
+     "aside": "He still thinks I know how.",
+     "fmt": "Siblings",
+     "partner": "Leo",
+     "kind": "post",
+     "source": "siblings"
+    }
+   ]
+  }
+ ]
+}

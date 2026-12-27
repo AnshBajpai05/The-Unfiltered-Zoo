@@ -619,6 +619,9 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Coco/delighted_F_3": ("delighted_F", shared_roll),
     "Coco/delighted_F_4": ("delighted_F", chai_cup),
     "Leo/proud_F_2": ("proud_F", approved_form),
+    "Rocky/smug_F_2": ("scheming_F", too_cool),
+    "Coco/sleepy_F_3": ("sleepy_F", chai_cup),
+    "Pablo/wistful_F_2": ("wistful_F", emergency_contact),
 }
 
 
