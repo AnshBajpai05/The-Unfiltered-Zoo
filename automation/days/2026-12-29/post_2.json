@@ -1,0 +1,26 @@
+{
+ "cast": "Ginger",
+ "mood": "Dry",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Ginger",
+   "pose": "deadpan_F_2",
+   "lines": [
+    "Your tolerance has been renewed for next year.",
+    "Please don't make it weird."
+   ],
+   "send": "Send it to your longest-tolerated friend.",
+   "logo": "top",
+   "tone": "cream"
+  }
+ ],
+ "caption": "Terms unchanged. Fee waived. Eyes still rolling.",
+ "alt": "A grumpy orange tabby cat in round glasses holding a certificate marked TOLERATED. Text: 'Your tolerance has been renewed for next year. Please don't make it weird.'",
+ "send_to": "the friend who has put up with you the longest",
+ "id": "P-20261229-02",
+ "title": "Renewed",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #NewYear #SendThisToThem"
+}

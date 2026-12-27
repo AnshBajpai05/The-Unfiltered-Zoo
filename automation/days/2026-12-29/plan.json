@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z080",
+   "kind": "post",
+   "source": {
+    "id": "Z080",
+    "title": "New developer",
+    "cast": "Frankie",
+    "mood": "Vulnerable",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "Spent forty minutes writing a question for the senior dev.",
+     "Halfway through attaching screenshots, I saw the bug.",
+     "Deleted the message.",
+     "“Hey Frankie, saw you typing. Everything okay?”",
+     "Now I need forty more minutes."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "T004",
+   "kind": "post",
+   "source": {
+    "cast": "Ginger",
+    "twin": "Frankie",
+    "mood": "Dry",
+    "title": "Code review",
+    "parts": [
+     "us waiting for the senior dev to finish trying everything we said we already tried"
+    ],
+    "pose": "Two blank faces reflected in a dark monitor. A third mug sits by the keyboard.",
+    "aside": "He’s restarting it now.",
+    "fmt": "Me & Twin",
+    "id": "T004",
+    "partner": "Frankie",
+    "kind": "post",
+    "source": "twins"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "H006",
+   "kind": "post",
+   "source": {
+    "id": "H006",
+    "fmt": "Picture",
+    "cast": "Coco",
+    "mood": "Comfort",
+    "title": "A better day",
+    "parts": [
+     "Yesterday I ate over the sink. Today I set the table for one."
+    ],
+    "aside": "Even got the good plate out.",
+    "pose": "Small picnic in the last patch of sunlight.",
+    "kind": "post",
+    "source": "visual-series"
+   }
+  }
+ ]
+}

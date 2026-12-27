@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-29",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_3",
+   "id": "P-20261229-03",
+   "title": "First checker",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Frankie's checker found one typo and eleven opinions. Who's yours?",
+   "alt": "A green frog in an olive hoodie looking up with a hopeful, content smile. Text: 'Who reads your work before you submit it?'",
+   "hashtags": "#TheUnfilteredZoo #CollegeLife #StudentLife #BestFriends #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261229-01",
+   "title": "Only Enter",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Technically, Enter did it.",
+   "alt": "A shocked lion with a tilted crown screaming, beside a hooded green frog sinking low in shame. Lion: 'Who deleted production?!' Frog: 'I only pressed Enter.'",
+   "hashtags": "#TheUnfilteredZoo #DeveloperHumor #CodingMemes #DevOps #WorkMemes",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20261229-02",
+   "title": "Renewed",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Terms unchanged. Fee waived. Eyes still rolling.",
+   "alt": "A grumpy orange tabby cat in round glasses holding a certificate marked TOLERATED. Text: 'Your tolerance has been renewed for next year. Please don't make it weird.'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #FriendshipGoals #NewYear #SendThisToThem",
+   "media": []
+  }
+ ]
+}

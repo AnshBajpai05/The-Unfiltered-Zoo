@@ -1,0 +1,149 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'I only pressed Enter.' is the smallest possible excuse for the biggest possible disaster",
+   "surprise": "expected 'It wasn't me'; got a confession that shrinks the crime to one keypress",
+   "relatability": "anyone who has run a command on the wrong server knows the feeling",
+   "character": "Leo demands a verdict, jaw open, crown slipping; Frankie sinks into his hood, the what-if spiral gone quiet",
+   "visual": "screaming lion against a melting hooded frog is a second laugh before the words are read",
+   "hook": "'Who deleted production?!' with a screaming lion stops a thumb",
+   "readability": "two big bubbles, characters below, logo top left clear of faces",
+   "freshness": "new premise (production deleted), Leo shocked_F and Frankie melting_F both fresh in 8, new top_left logo",
+   "share": "goes to the developer who ran it on the wrong server"
+  },
+  "smile": {
+   "guess": "It wasn't me.",
+   "punchline": "I only pressed Enter.",
+   "target": "the tiny excuse for a catastrophic command",
+   "rejected": [
+    "It was like that when I got here.",
+    "Define deleted.",
+    "It's resting.",
+    "The backup is also deleted.",
+    "It worked on staging.",
+    "I blame the intern.",
+    "What if it comes back?",
+    "I thought it was staging."
+   ],
+   "acting": {
+    "Leo": "mouth wide, eyes bulging, crown slipping, facing the frog",
+    "Frankie": "hood up, eyes down, sunk low on his knees"
+   },
+   "duel": {
+    "against": "P-20261228-01",
+    "wins_because": "same dev-work target, but the excuse is shorter and the frog's shame adds a second laugh; Users did. is a blame flip, this one is a confession"
+   }
+  },
+  "weakest": "freshness",
+  "fix": "none needed",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 6,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Please don't make it weird.' is Ginger's flat warning after an official renewal of friendship",
+   "surprise": "expected a sweet new-year wish; got a certificate renewal with a request for no feelings",
+   "relatability": "every long friendship runs on being quietly put up with",
+   "character": "Ginger understates: half-lidded glare through round glasses, certificate held like evidence",
+   "visual": "the TOLERATED certificate and the side-eye are the proof in hand",
+   "hook": "'Your tolerance has been renewed' is an odd official line that stops a thumb",
+   "readability": "two lines, marked last line, cream paper, logo top, send bar clear",
+   "freshness": "new year-end premise and drawing; but the notice layout repeats Ginger's previous post (28 Dec), capped at 6",
+   "share": "send bar names the longest-tolerated friend"
+  },
+  "smile": {
+   "guess": "Happy new year, friend.",
+   "punchline": "Please don't make it weird.",
+   "target": "the unspoken terms of a long friendship",
+   "rejected": [
+    "Terms and conditions apply.",
+    "Auto-renewed. Cancel anytime. You won't.",
+    "We are in the same boat. Reluctantly.",
+    "Congratulations. Nothing has changed.",
+    "Another year. Same you.",
+    "No gift required. Don't bring one.",
+    "Your subscription includes me.",
+    "Still here. Don't read into it."
+   ],
+   "acting": {
+    "Ginger": "holds the certificate upright in both paws, eyes narrowed, glasses low"
+   },
+   "duel": {
+    "against": "P-20261217-19",
+    "wins_because": "that one confirmed tolerance once; this one renews it for the year, so it fits the week to send, and the last line asks for restraint instead of repeating the gag"
+   }
+  },
+  "weakest": "freshness",
+  "fix": "layout is the format itself; premise, tone and logo varied",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 9,
+   "character": 8.5,
+   "visual": 8,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 9,
+   "freshness": 6
+  },
+  "reasons": {
+   "relatability": "'Who checks your work before you submit it?' brings one person to mind within a second",
+   "share": "'Send it to them. Offer a snack.' gives a small act",
+   "character": "Frankie, hands clasped and eyes lifted, is hopeful and slightly anxious, as he would be before submitting",
+   "visual": "upward glance and clasped hands read as waiting on someone's verdict",
+   "hook": "a personal question on blush paper with a hopeful frog",
+   "restraint": "no moral; the reader names the person",
+   "readability": "two big lines, bar clear, logo bottom right",
+   "freshness": "new premise and drawing (soft_smile_F), blush tone, bar_right logo; but the notice layout repeats Frankie's previous post, capped at 6"
+  },
+  "name": {
+   "answers": [
+    "a best friend",
+    "a sibling",
+    "a college roommate",
+    "a colleague",
+    "a parent"
+   ],
+   "feels": "They would be glad to learn that their quiet double-checking was noticed before every deadline.",
+   "rejected": [
+    "Who tells you it's fine?",
+    "Who finds your typos?",
+    "Who reads your drafts?",
+    "Who stays up for your deadline?",
+    "Who proofreads your emails?",
+    "Who says send it?",
+    "Who knows your real grade?",
+    "Who answers at midnight?"
+   ]
+  },
+  "weakest": "freshness",
+  "fix": "layout is the format itself; drawing, tone and logo varied",
+  "round": 1
+ }
+}
