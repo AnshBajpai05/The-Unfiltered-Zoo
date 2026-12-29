@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261213-04",
+   "kind": "post",
+   "source": {
+    "id": "P-20261213-04",
+    "kind": "post",
+    "title": "Advice Animals: Frankie",
+    "cast": "Frankie",
+    "mood": "Awkward",
+    "series": "advice",
+    "spec": {
+     "cast": "Frankie",
+     "slides": [
+      {
+       "type": "macro",
+       "top": "Gets \"can we talk later?\"",
+       "bottom": "Deep-cleans room in case it's a video call"
+      }
+     ],
+     "caption": "It was a text. It stayed a text. The room has never looked better.",
+     "alt": "Cartoon frog in a green hoodie. Top text: gets 'can we talk later?' Bottom text: deep-cleans room in case it's a video call.",
+     "send_to": "the friend who panics at 'can we talk?'"
+    },
+    "source": "trend-remixes"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "R006",
+   "kind": "post",
+   "source": {
+    "id": "R006",
+    "fmt": "Picture",
+    "cast": "Coco",
+    "mood": "Mischief",
+    "title": "Leftovers",
+    "parts": [
+     "me hearing “I was saving that” with the fork still in my mouth"
+    ],
+    "aside": "I can explain half of it.",
+    "pose": "Fork suspended, cheeks full, eyes locked on the doorway.",
+    "kind": "post",
+    "source": "visual-series"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z073+Z074+Z077+Z078",
+   "kind": "post",
+   "bundle": [
+    "Z073",
+    "Z074",
+    "Z077",
+    "Z078"
+   ],
+   "source": [
+    {
+     "id": "Z073",
+     "title": "Advice desk",
+     "cast": "Leo",
+     "mood": "Soft pride",
+     "fmt": "Picture",
+     "pose": "Leo sits upright behind a tiny brass bell, paw already on it.",
+     "parts": [
+      "Bestie, my advice is free.",
+      "Hearing “you were right” six months later",
+      "is how I get paid."
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z074",
+     "title": "Reply service",
+     "cast": "Frankie",
+     "mood": "Vulnerable",
+     "fmt": "Picture",
+     "pose": "Frankie hunches over a phone, hoodie strings pulled tight, eyes huge.",
+     "parts": [
+      "Send me the screenshot.",
+      "I’ll tell you what to reply.",
+      "Please don’t ask why I haven’t replied to you."
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z077",
+     "title": "Time zones",
+     "cast": "Pablo",
+     "mood": "Tender",
+     "fmt": "Picture",
+     "pose": "Pablo in a scarf, cheek against his glowing phone, sleepy half smile.",
+     "parts": [
+      "I know it’s midnight here.",
+      "I’m waiting for midnight there.",
+      "You deserve two birthdays."
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z078",
+     "title": "Support menu",
+     "cast": "Coco",
+     "mood": "Relief",
+     "fmt": "Picture",
+     "pose": "Coco in slippers holds up two takeaway boxes with a solemn nod.",
+     "parts": [
+      "Bad day? Pick one.",
+      "A. Talk about it",
+      "B. Eat in silence",
+      "C. I talk about how bad my day was so you can eat in silence"
+     ],
+     "kind": "post",
+     "source": "bank"
+    }
+   ]
+  }
+ ]
+}

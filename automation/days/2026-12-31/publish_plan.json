@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-31",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_2",
+   "id": "P-20261231-02",
+   "title": "Appraisal",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Year-end review, signed with a nervous thumbs up.",
+   "alt": "A wide-eyed cartoon frog in a green hoodie holding a phone. Text: 'Your 2026 appraisal is ready. Rating: exceeds expectations as a friend. Increment: none. Budget cuts.'",
+   "hashtags": "#TheUnfilteredZoo #Appraisal #WorkMemes #OfficeLife #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20261231-01",
+   "title": "Comments",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Documentation is a promise to your future self.",
+   "alt": "A panicking cartoon frog in a green hoodie beside a deadpan orange cat on a keyboard. Frog: 'Did you comment your code?' Cat: '// fix later'.",
+   "hashtags": "#TheUnfilteredZoo #DeveloperHumor #CodingMemes #ProgrammerLife #TechHumor",
+   "media": []
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20261231-03",
+   "title": "Night before",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Frankie is still thinking about who it was.",
+   "alt": "A teary cartoon frog wrapped in a blanket holding a tub of ice cream. Text: 'Who stayed up with you the night before results?'",
+   "hashtags": "#TheUnfilteredZoo #ExamResults #StudentLife #BestFriends #SendThisToThem",
+   "media": []
+  }
+ ]
+}

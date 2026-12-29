@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'// fix later' answers 'did you comment your code' with a comment that documents nothing",
+   "surprise": "expected 'Yes, of course'; got a placeholder comment dressed as documentation",
+   "relatability": "every developer has written or inherited a '// fix later'",
+   "character": "Ginger understates: unbothered, three words, deadpan eyes",
+   "visual": "Frankie cries into both paws while Ginger sits on a keyboard unmoved: the second laugh",
+   "hook": "'Did you comment your code?' is instantly dev",
+   "readability": "two big bubbles, logo top right clear",
+   "freshness": "new premise (code comments), Frankie panicked_F and Ginger deadpan_F_3, logo top_right",
+   "share": "goes to the developer whose only comment is 'fix later'"
+  },
+  "smile": {
+   "guess": "Yes, every function.",
+   "punchline": "// fix later",
+   "target": "placeholder comments that pass as documentation",
+   "rejected": [
+    "It explains itself.",
+    "Yes. In my head.",
+    "// TODO: understand this",
+    "The code is the comment.",
+    "Define 'comment'.",
+    "I commented out the tests.",
+    "Only the bugs.",
+    "Yes. It says 'works'."
+   ],
+   "acting": {
+    "Frankie": "both paws on cheeks, tearful, mouth open in dread",
+    "Ginger": "sits on a keyboard, half-lidded, unmoved"
+   },
+   "duel": {
+    "against": "P-20261228-01",
+    "wins_because": "same dev topic as 'Users did', but a fresh premise and the answer is typed in code, which makes the dev reader smile"
+   }
+  },
+  "weakest": "humour",
+  "fix": "considered 'It explains itself.' but the code comment is more specific",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Increment: none. Budget cuts.' gives a friend an appraisal with the usual no-raise",
+   "surprise": "expected a warm thank-you; got an appraisal with no increment",
+   "relatability": "everyone has a year-end review and a colleague who carried them",
+   "character": "Frankie hedges nervously with an apology-shaped budget excuse; wide eyes, phone held tight",
+   "visual": "huge eyes and a clutched phone read as waiting for a reply",
+   "hook": "'Your 2026 appraisal is ready' stops a thumb on the last day of the year",
+   "readability": "marked last line, sage paper, send bar clear",
+   "freshness": "new premise (appraisal), Frankie soft_smile_F_2 not in last 8 looks, sage and top",
+   "share": "send bar names whoever carried your year; goes to a favourite colleague"
+  },
+  "smile": {
+   "guess": "Thank you for being a great friend.",
+   "punchline": "Increment: none. Budget cuts.",
+   "target": "appraisal season and the missing raise",
+   "rejected": [
+    "Rating: 5 stars. Pay: exposure.",
+    "Promotion: pending since 2024.",
+    "Bonus: one sticker.",
+    "Increment: a hug.",
+    "Feedback: please reply faster.",
+    "Rating: best friend. Pay: nothing.",
+    "Review meeting: never.",
+    "Next review: 2027."
+   ],
+   "acting": {
+    "Frankie": "holds the phone against his hoodie with huge hopeful eyes"
+   },
+   "duel": {
+    "against": "P-20261228-02",
+    "wins_because": "same work and exam family but an appraisal is a shared office joke and the budget-cut last line is the flip"
+   }
+  },
+  "weakest": "freshness",
+  "fix": "none; Frankie gets a second post today, which a bank swap would not fix",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 8.5,
+   "freshness": 8.5
+  },
+  "reasons": {
+   "relatability": "'Who stayed up with you the night before results?' brings one person to mind at once",
+   "share": "'Send it to them. Bring ice cream.' gives a small act of thanks",
+   "character": "Frankie spirals: teary, wrapped in a blanket with a tub of ice cream",
+   "visual": "the blanket and ice cream tub are the night-before-results scene",
+   "hook": "'night before results' catches every student",
+   "restraint": "no moral; the reader names the person",
+   "readability": "marked last line, honey paper, send bar, logo bar_left clear",
+   "freshness": "new premise, Frankie crying_F_2 not in last 8, honey and bar_left"
+  },
+  "name": {
+   "answers": [
+    "a roommate",
+    "a sibling",
+    "a best friend",
+    "a cousin"
+   ],
+   "feels": "They would be glad to hear that their quiet company is remembered.",
+   "rejected": [
+    "Who texted you after the exam?",
+    "Who knew your roll number?",
+    "Who waited with you for the result?",
+    "Who made you chai at 2 AM?",
+    "Who said 'it will be fine'?",
+    "Who ordered food for you?",
+    "Who called after the result?",
+    "Who still remembers your marks?"
+   ]
+  },
+  "weakest": "visual",
+  "fix": "none; the heart on the tub reads slightly sad, but the question is warm",
+  "round": 1
+ }
+}

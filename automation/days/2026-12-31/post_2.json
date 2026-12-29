@@ -1,0 +1,18 @@
+{
+ "cast": "Frankie",
+ "mood": "Wry",
+ "format": "notice",
+ "slides": [
+  {"type": "notice", "cast": "Frankie", "pose": "soft_smile_F_2",
+   "lines": ["Your 2026 appraisal is ready.", "Rating: exceeds expectations as a friend.", "Increment: none. Budget cuts."],
+   "send": "Send it to whoever carried your year.",
+   "logo": "top", "tone": "sage"}
+ ],
+ "caption": "Year-end review, signed with a nervous thumbs up.",
+ "alt": "A wide-eyed cartoon frog in a green hoodie holding a phone. Text: 'Your 2026 appraisal is ready. Rating: exceeds expectations as a friend. Increment: none. Budget cuts.'",
+ "send_to": "the colleague who carried your year",
+ "id": "P-20261231-02",
+ "title": "Appraisal",
+ "lead": "Frankie",
+ "hashtags": "#TheUnfilteredZoo #Appraisal #WorkMemes #OfficeLife #SendThisToThem"
+}

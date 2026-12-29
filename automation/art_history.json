@@ -262,6 +262,26 @@
    "layout": "duo",
    "expr": "crying_F",
    "key": "2026-12-30_post_1_P-20261230-01#1"
+  },
+  {
+   "art": "pose:panicked_F.png:n",
+   "layout": "duo",
+   "expr": "panicked_F",
+   "key": "2026-12-31_post_1_P-20261231-01#1"
+  },
+  {
+   "art": "pose:soft_smile_F_2.png:n",
+   "layout": "notice",
+   "expr": "soft_smile_F_2",
+   "logo": "top",
+   "key": "2026-12-31_post_2_P-20261231-02#1"
+  },
+  {
+   "art": "pose:crying_F_2.png:n",
+   "layout": "notice",
+   "expr": "crying_F_2",
+   "logo": "bar_left",
+   "key": "2026-12-31_post_3_P-20261231-03#1"
   }
  ],
  "Rocky": [
@@ -429,6 +449,12 @@
    "expr": "deadpan_F_2",
    "logo": "top",
    "key": "2026-12-29_post_2_P-20261229-02#1"
+  },
+  {
+   "art": "pose:deadpan_F_3.png:m",
+   "layout": "duo",
+   "expr": "deadpan_F_3",
+   "key": "2026-12-31_post_1_P-20261231-01#1"
   }
  ],
  "Pablo": [

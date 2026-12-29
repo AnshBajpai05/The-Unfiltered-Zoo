@@ -1,0 +1,19 @@
+{
+ "cast": "Frankie",
+ "mood": "Tender",
+ "format": "question",
+ "slides": [
+  {"type": "notice", "cast": "Frankie", "pose": "crying_F_2",
+   "lines": ["Who stayed up with you", "the night before results?"],
+   "roomy": true,
+   "send": "Send it to them. Bring ice cream.",
+   "logo": "bar_left", "tone": "honey"}
+ ],
+ "caption": "Frankie is still thinking about who it was.",
+ "alt": "A teary cartoon frog wrapped in a blanket holding a tub of ice cream. Text: 'Who stayed up with you the night before results?'",
+ "send_to": "the friend who stayed up before results",
+ "id": "P-20261231-03",
+ "title": "Night before",
+ "lead": "Frankie",
+ "hashtags": "#TheUnfilteredZoo #ExamResults #StudentLife #BestFriends #SendThisToThem"
+}

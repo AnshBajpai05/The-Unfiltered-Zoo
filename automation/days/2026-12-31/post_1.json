@@ -1,0 +1,17 @@
+{
+ "cast": "Ginger",
+ "mood": "Dry",
+ "slides": [
+  {"type": "duo",
+   "left": {"cast": "Frankie", "pose": "panicked_F", "text": "Did you comment your code?"},
+   "right": {"cast": "Ginger", "pose": "deadpan_F_3", "text": "// fix later", "flip": true},
+   "logo": "top_right"}
+ ],
+ "caption": "Documentation is a promise to your future self.",
+ "alt": "A panicking cartoon frog in a green hoodie beside a deadpan orange cat on a keyboard. Frog: 'Did you comment your code?' Cat: '// fix later'.",
+ "send_to": "the developer whose only comment is 'fix later'",
+ "id": "P-20261231-01",
+ "title": "Comments",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #DeveloperHumor #CodingMemes #ProgrammerLife #TechHumor"
+}
