@@ -1,0 +1,155 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z006+Z019+Z020",
+   "kind": "post",
+   "bundle": [
+    "Z006",
+    "Z019",
+    "Z020"
+   ],
+   "source": [
+    {
+     "id": "Z006",
+     "title": "After a shift",
+     "cast": "Coco",
+     "mood": "Comfort",
+     "fmt": "Picture",
+     "pose": "Coco slumps against his front door, still in uniform, one shoe off.",
+     "parts": [
+      "I’m home. The rest of me is on its way."
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z019",
+     "title": "Code review",
+     "cast": "Leo",
+     "mood": "Soft pride",
+     "fmt": "Picture",
+     "pose": "Leo beams at a tiny green check beside his first open-source contribution.",
+     "parts": [
+      "Yes, I fixed a typo. Scroll down to Contributors."
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z020",
+     "title": "School results",
+     "cast": "Frankie",
+     "mood": "Awkward",
+     "fmt": "Picture",
+     "pose": "Frankie zooms into a blurry class results screenshot.",
+     "parts": [
+      "I’m looking for my roll number at the speed of someone who doesn’t want to find it."
+     ],
+     "kind": "post",
+     "source": "bank"
+    }
+   ]
+  },
+  {
+   "slot": "post_2.json",
+   "id": "P-20261213-02",
+   "kind": "post",
+   "source": {
+    "id": "P-20261213-02",
+    "kind": "post",
+    "title": "Zoo-maxxing",
+    "cast": "Ensemble",
+    "mood": "Mischief",
+    "window": [
+     "2026-12-14",
+     "2027-03-31"
+    ],
+    "spec": {
+     "cast": "Coco",
+     "slides": [
+      {
+       "title": "Everyone's maxxing something.",
+       "lines": [
+        "Six animals. Six routines."
+       ],
+       "portrait": "crew"
+      },
+      {
+       "title": "SLEEPMAXXING",
+       "cast": "Coco",
+       "lines": [
+        "Coco. Since before it had a name."
+       ]
+      },
+      {
+       "title": "BACKUP-PLAN-MAXXING",
+       "cast": "Frankie",
+       "lines": [
+        "Frankie. Plan B through Plan K, laminated."
+       ]
+      },
+      {
+       "title": "SIDE-QUEST-MAXXING",
+       "cast": "Rocky",
+       "lines": [
+        "Rocky. Went out for milk.",
+        "Came back with a kayak paddle.",
+        "No milk."
+       ]
+      },
+      {
+       "title": "SILENCE-MAXXING",
+       "cast": "Ginger",
+       "lines": [
+        "Ginger. Aeroplane mode. On the ground."
+       ]
+      },
+      {
+       "title": "FEEDBACK-MAXXING",
+       "cast": "Leo",
+       "lines": [
+        "Leo. Accepts all feedback.",
+        "Implements his own."
+       ]
+      },
+      {
+       "title": "WONDER-MAXXING",
+       "cast": "Pablo",
+       "lines": [
+        "Pablo. 8:01 AM.",
+        "Already questioning the toaster."
+       ]
+      }
+     ],
+     "caption": "Pick your maxxing. Coco says he got there first.",
+     "alt": "Seven-slide carousel. Each of six cartoon animals has a 'maxxing' habit, from Coco's sleepmaxxing to Pablo questioning the toaster at 8 AM.",
+     "send_to": "the friend whose whole personality is one of these"
+    },
+    "source": "trend-remixes"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z008",
+   "kind": "post",
+   "source": {
+    "id": "Z008",
+    "title": "Lunch table",
+    "cast": "Frankie",
+    "mood": "Kindness",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "“You can sit with us.”",
+     "I sit on the edge. Bag on my lap.",
+     "Someone moves their bag so I can put mine down.",
+     "Oh. They actually meant it."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  }
+ ]
+}

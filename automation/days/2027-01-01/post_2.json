@@ -1,0 +1,27 @@
+{
+ "cast": "Leo",
+ "mood": "Smug",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Leo",
+   "pose": "smug_F_4",
+   "lines": [
+    "Verdict on your 2027 study plan:",
+    "Revising daily: rejected.",
+    "Panic revision: approved."
+   ],
+   "send": "Send it to your study buddy.",
+   "logo": "top_right",
+   "tone": "blush"
+  }
+ ],
+ "caption": "Leo has reviewed your resolutions. Appeals close never.",
+ "alt": "A smug cartoon lion with a brown mane. Text: 'Verdict on your 2027 study plan: Revising daily: rejected. Panic revision: approved.'",
+ "send_to": "the friend who starts revising the night before",
+ "id": "P-20270101-02",
+ "title": "Study plan verdict",
+ "lead": "Leo",
+ "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #NewYearResolution #SendThisToThem"
+}

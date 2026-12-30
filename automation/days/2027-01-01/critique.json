@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'Now it's the 2027 roadmap.' renames the missed deadline instead of admitting it",
+   "surprise": "expected 'Almost'; got the date simply being changed",
+   "relatability": "every team has a roadmap that slides into next quarter",
+   "character": "Rocky is confidently wrong: helmet, clipboard and a roaring laugh at his own plan",
+   "visual": "Frankie clutches his head in dread while Rocky gloats: second laugh",
+   "hook": "'Is the 2026 roadmap done?' on New Year's Day stops a thumb",
+   "readability": "two large bubbles, logo top left in empty space",
+   "freshness": "new premise (roadmap), Frankie cringe_F and Rocky laughing_F_3 (new remix) not in last 8 looks",
+   "share": "goes to the PM who rolls every deadline over"
+  },
+  "smile": {
+   "guess": "Almost. Just testing left.",
+   "punchline": "Now it's the 2027 roadmap.",
+   "target": "roadmaps and deadlines that slip into the new year",
+   "rejected": [
+    "It's a living document. It died.",
+    "We pivoted. The roadmap is now a vibe.",
+    "Define 'done'.",
+    "Done. Just not started.",
+    "Roadmap? I thought it was a wishlist.",
+    "Q5 was always the plan.",
+    "Yes. In spirit.",
+    "It shipped to staging in my heart."
+   ],
+   "acting": {
+    "Frankie": "both paws on head, eyes shut, teeth bared in dread",
+    "Rocky": "hard hat on, laughing, holding a clipboard of plans"
+   },
+   "duel": {
+    "against": "P-20261230-01",
+    "wins_because": "same work topic as 'Only reality', but this one reframes a missed deadline as a new plan and lands on the date itself, so it fits New Year's Day"
+   }
+  },
+  "weakest": "humour",
+  "fix": "none; considered 'Define done.' but the date change is more specific",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Panic revision: approved.' sanctions the exact thing every student does",
+   "surprise": "expected a motivational study tip; got a verdict approving panic",
+   "relatability": "every student's real plan is the night before",
+   "character": "Leo gives verdicts: rejected, approved, arms crossed and one eyebrow up",
+   "visual": "Leo holds the 2027 study plan stamped APPROVED, eyes shut in satisfaction",
+   "hook": "'Verdict on your 2027 study plan' lands on resolution day",
+   "readability": "marked last line on honey brush, send bar clear, logo top right",
+   "freshness": "new premise (study plan), Leo smug_F_4 (new remix), blush and top_right",
+   "share": "goes to the friend who revises the night before"
+  },
+  "smile": {
+   "guess": "Study plan: ready. Motivation: pending.",
+   "punchline": "Panic revision: approved.",
+   "target": "New Year study resolutions nobody keeps",
+   "rejected": [
+    "Starting early: denied.",
+    "Study plan: pending since 2019.",
+    "Motivation: out of stock.",
+    "Syllabus: ignored.",
+    "Resolution lifespan: 3 days.",
+    "Notes: borrowed.",
+    "Night-before: confirmed.",
+    "Sleep: waived."
+   ],
+   "acting": {
+    "Leo": "eyes shut, smug, holding a study plan form stamped APPROVED"
+   },
+   "duel": {
+    "against": "P-20261230-02",
+    "wins_because": "same exam family but a verdict is Leo's voice and the approval of panic is the flip, where lunch first was warm but not a joke"
+   }
+  },
+  "weakest": "freshness",
+  "fix": "none; Leo's second notice this week is not repeated in look",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 8.5,
+   "freshness": 8.5
+  },
+  "reasons": {
+   "relatability": "'Who do you want to text first in 2027?' brings one person to mind at once",
+   "share": "'Send it to them. Be first.' gives a small action on New Year's Day",
+   "character": "Ginger understates: half-lidded, a mug, a question asked quietly",
+   "visual": "Ginger cradles a mug in both paws, still waking up on 1 January",
+   "hook": "first day of the year makes a text-first question timely",
+   "restraint": "no moral; the reader names the person",
+   "readability": "two lines, marked last line, sage paper, send bar and logo bar_right clear",
+   "freshness": "new premise, Ginger sleepy_F_2 not in last 8, last layout was a duo, sage and bar_right"
+  },
+  "name": {
+   "answers": [
+    "a best friend",
+    "a sibling",
+    "a cousin",
+    "an old college roommate"
+   ],
+   "feels": "They would be glad to learn they are the first person on someone's mind for the year.",
+   "rejected": [
+    "Who will you call at midnight?",
+    "Who gets your first meme of 2027?",
+    "Who deserves a better text than 'hbd'?",
+    "Who did you miss most this year?",
+    "Who should you reply to today?",
+    "Who started your year well?",
+    "Who do you owe a long message?",
+    "Who made 2026 bearable?"
+   ]
+  },
+  "weakest": "visual",
+  "fix": "none",
+  "round": 1
+ }
+}

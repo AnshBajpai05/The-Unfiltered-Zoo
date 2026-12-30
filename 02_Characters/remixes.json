@@ -118,5 +118,17 @@
  "Pablo/wistful_F_2.png": {
   "base": "wistful_F.png",
   "changed": 0.217
+ },
+ "Rocky/laughing_F_3.png": {
+  "base": "laughing_F.png",
+  "changed": 0.342
+ },
+ "Leo/smug_F_4.png": {
+  "base": "smug_F.png",
+  "changed": 0.332
+ },
+ "Pablo/soft_smile_F_4.png": {
+  "base": "soft_smile_F.png",
+  "changed": 0.216
  }
 }

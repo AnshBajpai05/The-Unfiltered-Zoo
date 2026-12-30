@@ -1,0 +1,28 @@
+{
+ "cast": "Rocky",
+ "mood": "Smug",
+ "slides": [
+  {
+   "type": "duo",
+   "left": {
+    "cast": "Frankie",
+    "pose": "cringe_F",
+    "text": "Is the 2026 roadmap done?"
+   },
+   "right": {
+    "cast": "Rocky",
+    "pose": "laughing_F_3",
+    "text": "Now it's the 2027 roadmap.",
+    "flip": false
+   },
+   "logo": "top_left"
+  }
+ ],
+ "caption": "Happy New Year. The Q4 goals have been carried forward.",
+ "alt": "A wincing cartoon frog in a green hoodie beside a scheming raccoon. Frog: 'Is the 2026 roadmap done?' Raccoon: 'Now it's the 2027 roadmap.'",
+ "send_to": "the PM who rolls every deadline into next year",
+ "id": "P-20270101-01",
+ "title": "Roadmap",
+ "lead": "Rocky",
+ "hashtags": "#TheUnfilteredZoo #WorkMemes #CorporateLife #NewYear #OfficeHumor"
+}

@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-01",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_1",
+   "id": "P-20270101-01",
+   "title": "Roadmap",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Happy New Year. The Q4 goals have been carried forward.",
+   "alt": "A wincing cartoon frog in a green hoodie beside a scheming raccoon. Frog: 'Is the 2026 roadmap done?' Raccoon: 'Now it's the 2027 roadmap.'",
+   "hashtags": "#TheUnfilteredZoo #WorkMemes #CorporateLife #NewYear #OfficeHumor",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20270101-02",
+   "title": "Study plan verdict",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Leo has reviewed your resolutions. Appeals close never.",
+   "alt": "A smug cartoon lion with a brown mane. Text: 'Verdict on your 2027 study plan: Revising daily: rejected. Panic revision: approved.'",
+   "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #NewYearResolution #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20270101-03",
+   "title": "First text",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Ginger already knows. She isn't saying.",
+   "alt": "A sleepy cartoon orange cat holding a mug in both paws. Text: 'Who do you want to text first in 2027?'",
+   "hashtags": "#TheUnfilteredZoo #HappyNewYear #BestFriends #FriendshipGoals #SendThisToThem",
+   "media": []
+  }
+ ]
+}

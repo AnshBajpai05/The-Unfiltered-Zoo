@@ -1,0 +1,27 @@
+{
+ "cast": "Ginger",
+ "mood": "Tender",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Ginger",
+   "pose": "sleepy_F_2",
+   "lines": [
+    "Who do you want to text",
+    "first in 2027?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. Quietly.",
+   "logo": "bar_right",
+   "tone": "sage"
+  }
+ ],
+ "caption": "Ginger already knows. She isn't saying.",
+ "alt": "A sleepy cartoon orange cat holding a mug in both paws. Text: 'Who do you want to text first in 2027?'",
+ "send_to": "the friend you always text first",
+ "id": "P-20270101-03",
+ "title": "First text",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #HappyNewYear #BestFriends #FriendshipGoals #SendThisToThem"
+}

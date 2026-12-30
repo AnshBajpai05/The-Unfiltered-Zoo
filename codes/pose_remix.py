@@ -576,11 +576,11 @@ def chai_cup(p, w, h):  # Coco: eyes shut, a steaming clay cup of chai held in b
     mitts(p, ((372, 330, 46, 52, 10, 1), (556, 330, 46, 52, -10, -1)), (203, 134, 78), 11)
 
 
-def approved_form(p, w, h):  # Leo: a friendship application, a thick red APPROVED stamp, one thumb of approval
+def approved_form(p, w, h, head=("APPLICATION", "TO BE FRIENDS")):  # Leo: a form with a thick red APPROVED stamp
     gold = (214, 160, 74)
     p.rrect(250, 540, 600, 860, 14, fill=(255, 248, 230), width=9)
-    p.text(425, 566, "APPLICATION", "bold", 30, (140, 112, 84))
-    p.text(425, 606, "TO BE FRIENDS", "bold", 30, (140, 112, 84))
+    p.text(425, 566, head[0], "bold", 30, (140, 112, 84))
+    p.text(425, 606, head[1], "bold", 30, (140, 112, 84))
     for k, x0, x1 in ((668, 292, 560), (700, 292, 500), (732, 292, 540)):
         p.shape(path(("m", x0, k), ("l", x1, k)), line=(176, 156, 132), width=5)
     p.c.save()
@@ -590,6 +590,10 @@ def approved_form(p, w, h):  # Leo: a friendship application, a thick red APPROV
     p.c.restore()
     p.circle(260, 560, 12, fill=gold, width=5)
     mitts(p, ((246, 760, 42, 54, 10, 1), (606, 760, 42, 54, -10, -1)), (252, 214, 140), 10)
+
+
+def study_plan(p, w, h):  # Leo: the 2027 study plan form, stamped APPROVED
+    approved_form(p, w, h, ("2027 STUDY PLAN", "PANIC REVISION"))
 
 
 RECIPES = {  # new file: (character, base drawing, recipe)
@@ -622,6 +626,9 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Rocky/smug_F_2": ("scheming_F", too_cool),
     "Coco/sleepy_F_3": ("sleepy_F", chai_cup),
     "Pablo/wistful_F_2": ("wistful_F", emergency_contact),
+    "Rocky/laughing_F_3": ("laughing_F", safety_officer),
+    "Leo/smug_F_4": ("smug_F", study_plan),
+    "Pablo/soft_smile_F_4": ("soft_smile_F", good_news),
 }
 
 
