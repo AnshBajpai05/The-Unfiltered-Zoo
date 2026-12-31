@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-02",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_3",
+   "id": "P-20270102-03",
+   "title": "Saved seat",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Frankie checks the seat three times anyway.",
+   "alt": "A wide-eyed worried cartoon frog in a green hoodie with a hand at his jaw, holding a phone showing a typing chat. Text: 'Who saves you a seat in the lecture hall?'",
+   "hashtags": "#TheUnfilteredZoo #CollegeLife #StudentLife #BestFriends #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_1",
+   "id": "P-20270102-01",
+   "title": "Backup",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Ginger has a disaster recovery plan. It is also the disaster.",
+   "alt": "An alarmed cartoon lion with smoke puffs beside a deadpan orange cat with her chin on her paw at a keyboard. Lion: 'Did you back up the project?' Cat: 'Twice. Same folder.'",
+   "hashtags": "#TheUnfilteredZoo #CodingMemes #DeveloperHumor #ProgrammerLife #TechHumor",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20270102-02",
+   "title": "Exam tomorrow",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Rocky is very confident about the paper. It is the wrong paper.",
+   "alt": "A grey raccoon lying back with a textbook on his belly and a pen behind his ear. Text: 'Notice: you have an exam tomorrow. I have studied on your behalf. Do not ask which subject.'",
+   "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeLife #SendThisToThem",
+   "media": []
+  }
+ ]
+}

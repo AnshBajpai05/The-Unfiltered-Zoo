@@ -1,0 +1,28 @@
+{
+ "cast": "Ginger",
+ "mood": "Dry",
+ "slides": [
+  {
+   "type": "duo",
+   "left": {
+    "cast": "Leo",
+    "pose": "shocked_F_4",
+    "text": "Did you back up the project?"
+   },
+   "right": {
+    "cast": "Ginger",
+    "pose": "side_eye_F_4",
+    "text": "Twice. Same folder.",
+    "flip": true
+   },
+   "logo": "top_right"
+  }
+ ],
+ "caption": "Ginger has a disaster recovery plan. It is also the disaster.",
+ "alt": "An alarmed cartoon lion with smoke puffs beside a deadpan orange cat with her chin on her paw at a keyboard. Lion: 'Did you back up the project?' Cat: 'Twice. Same folder.'",
+ "send_to": "the friend whose backup lives next to the original",
+ "id": "P-20270102-01",
+ "title": "Backup",
+ "lead": "Ginger",
+ "hashtags": "#TheUnfilteredZoo #CodingMemes #DeveloperHumor #ProgrammerLife #TechHumor"
+}

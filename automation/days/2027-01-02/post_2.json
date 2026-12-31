@@ -1,0 +1,27 @@
+{
+ "cast": "Rocky",
+ "mood": "Chaos",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Rocky",
+   "pose": "scheming_F_4",
+   "lines": [
+    "Notice: you have an exam tomorrow.",
+    "I have studied on your behalf.",
+    "Do not ask which subject."
+   ],
+   "send": "Send it to your study buddy.",
+   "logo": "top_left",
+   "tone": "honey"
+  }
+ ],
+ "caption": "Rocky is very confident about the paper. It is the wrong paper.",
+ "alt": "A grey raccoon lying back with a textbook on his belly and a pen behind his ear. Text: 'Notice: you have an exam tomorrow. I have studied on your behalf. Do not ask which subject.'",
+ "send_to": "the friend who revises the wrong chapter",
+ "id": "P-20270102-02",
+ "title": "Exam tomorrow",
+ "lead": "Rocky",
+ "hashtags": "#TheUnfilteredZoo #ExamSeason #StudentLife #CollegeLife #SendThisToThem"
+}

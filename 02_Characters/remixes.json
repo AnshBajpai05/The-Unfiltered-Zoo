@@ -130,5 +130,37 @@
  "Pablo/soft_smile_F_4.png": {
   "base": "soft_smile_F.png",
   "changed": 0.216
+ },
+ "Rocky/laughing_F_4.png": {
+  "base": "laughing_F.png",
+  "changed": 0.364
+ },
+ "Coco/sleepy_F_4.png": {
+  "base": "sleepy_F.png",
+  "changed": 0.27
+ },
+ "Pablo/laughing_F_2.png": {
+  "base": "laughing_F.png",
+  "changed": 0.202
+ },
+ "Leo/shocked_F_4.png": {
+  "base": "proud_F.png",
+  "changed": 0.184
+ },
+ "Ginger/side_eye_F_4.png": {
+  "base": "side_eye_F.png",
+  "changed": 0.309
+ },
+ "Rocky/scheming_F_4.png": {
+  "base": "scheming_F.png",
+  "changed": 0.311
+ },
+ "Frankie/soft_smile_F_3.png": {
+  "base": "soft_smile_F.png",
+  "changed": 0.211
+ },
+ "Frankie/side_eye_F_2.png": {
+  "base": "side_eye_F.png",
+  "changed": 0.267
  }
 }

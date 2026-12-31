@@ -1,0 +1,62 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "Z076",
+   "kind": "post",
+   "source": {
+    "id": "Z076",
+    "title": "Friendship rates",
+    "cast": "Ginger",
+    "mood": "Dry",
+    "fmt": "Picture",
+    "pose": "Ginger leans back with a calculator and one raised brow.",
+    "parts": [
+     "Vent to me anytime.",
+     "Listening ₹0",
+     "Hating them with you ₹0",
+     "Acting surprised when you get back together ₹499"
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "Z093",
+   "kind": "post",
+   "source": {
+    "id": "Z093",
+    "title": "Friendship pact",
+    "cast": "Rocky",
+    "mood": "Chaos",
+    "fmt": "Picture",
+    "pose": "Rocky stands on a suitcase, pointing heroically at the wrong platform.",
+    "parts": [
+     "If we ever get lost, stay where you are. That way only one of us has to explain this to your mum."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z094",
+   "kind": "post",
+   "source": {
+    "id": "Z094",
+    "title": "Healthcare admin",
+    "cast": "Ginger",
+    "mood": "Dry",
+    "fmt": "Picture",
+    "pose": "Ginger in scrubs grips a pen tethered to the desk by string.",
+    "parts": [
+     "Somebody stole my pen during a workshop on trust."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  }
+ ]
+}

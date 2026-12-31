@@ -1,0 +1,27 @@
+{
+ "cast": "Frankie",
+ "mood": "Tender",
+ "format": "question",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Frankie",
+   "pose": "side_eye_F_2",
+   "lines": [
+    "Who saves you a seat",
+    "in the lecture hall?"
+   ],
+   "roomy": true,
+   "send": "Send it to them. Sit together.",
+   "logo": "bar_right",
+   "tone": "blush"
+  }
+ ],
+ "caption": "Frankie checks the seat three times anyway.",
+ "alt": "A wide-eyed worried cartoon frog in a green hoodie with a hand at his jaw, holding a phone showing a typing chat. Text: 'Who saves you a seat in the lecture hall?'",
+ "send_to": "the friend who saves your seat",
+ "id": "P-20270102-03",
+ "title": "Saved seat",
+ "lead": "Frankie",
+ "hashtags": "#TheUnfilteredZoo #CollegeLife #StudentLife #BestFriends #SendThisToThem"
+}

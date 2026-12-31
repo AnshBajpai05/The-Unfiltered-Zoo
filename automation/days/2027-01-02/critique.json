@@ -1,0 +1,148 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'Twice. Same folder.' counts the duplicate as safety",
+   "surprise": "expected 'Yes, cloud'; got two copies next to each other",
+   "relatability": "every developer has a final_v2_copy folder",
+   "character": "Ginger understates: chin on paw, half-lidded, a keyboard, answers a crisis in three words",
+   "visual": "Leo smokes and gapes while Ginger stays flat: second laugh",
+   "hook": "a lion screaming at 'Did you back up the project?' stops a thumb",
+   "readability": "two large bubbles, logo top right in empty space",
+   "freshness": "new premise (backup), Leo shocked_F_4 and Ginger side_eye_F_4 (new remixes), duo after a notice",
+   "share": "goes to the friend whose backup sits beside the original"
+  },
+  "smile": {
+   "guess": "Yes. It's in the cloud.",
+   "punchline": "Twice. Same folder.",
+   "target": "backups that die with the original",
+   "rejected": [
+    "It's on a USB. Somewhere.",
+    "I emailed it to myself. Draft.",
+    "Define project.",
+    "The backup is the project.",
+    "I trust my laptop.",
+    "Ctrl+S counts.",
+    "Backed up. Not restored.",
+    "I screenshotted it."
+   ],
+   "acting": {
+    "Leo": "smoking, wide-eyed, fist half-raised in panic",
+    "Ginger": "chin on paw at a keyboard, half-lidded, unbothered"
+   },
+   "duel": {
+    "against": "P-20261229-01",
+    "wins_because": "same tech topic as 'I only pressed Enter', but this one lands on a three-word flip where the safety measure is the flaw"
+   }
+  },
+  "weakest": "humour",
+  "fix": "none; swapped Rocky/Frankie for Leo/Ginger so every character's layout changes",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 9,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 9
+  },
+  "reasons": {
+   "humour": "'Do not ask which subject.' reveals the studying was unfocused",
+   "surprise": "expected 'good luck'; got studying on your behalf, subject unknown",
+   "relatability": "every student has skipped dinner before an exam",
+   "character": "Rocky is confidently wrong: smirking, holding an unopened syllabus, claims to have studied for you",
+   "visual": "Rocky holds a SYLLABUS (unopened) book: the picture is the evidence",
+   "hook": "'Notice: you have an exam tomorrow.' opens on a known dread",
+   "readability": "marked last line on honey brush, send bar, logo top left, honey paper",
+   "freshness": "new premise (studying on your behalf), Rocky scheming_F_4 (new remix), honey, top_left",
+   "share": "goes to the friend who skips dinner before exams"
+  },
+  "smile": {
+   "guess": "All the best. I believe in you.",
+   "punchline": "Do not ask which subject.",
+   "target": "confident, unprepared exam help",
+   "rejected": [
+    "I have studied. It was a different exam.",
+    "Your results will be my results.",
+    "I read the cover. It went well.",
+    "Confidence: 100%. Notes: 0.",
+    "I'll sit next to you. For moral support.",
+    "I have a plan. It's in the cloud.",
+    "Pass mark: vibes.",
+    "I revised the chapter title."
+   ],
+   "acting": {
+    "Rocky": "smirking, holding an unopened syllabus up like proof"
+   },
+   "duel": {
+    "against": "P-20261230-02",
+    "wins_because": "same exam family; this one is a joke with a flip in the last line, where the earlier was a kind suspension of revision"
+   }
+  },
+  "weakest": "freshness",
+  "fix": "none; recast from Coco to Rocky so the layout differs from his previous post",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 9,
+   "share": 8.5,
+   "character": 8.5,
+   "visual": 8,
+   "hook": 8.5,
+   "restraint": 9,
+   "readability": 8.5,
+   "freshness": 8.5
+  },
+  "reasons": {
+   "relatability": "'Who saves you a seat in the lecture hall?' brings one person to mind at once",
+   "share": "'Send it to them. Sit together.' gives a small action",
+   "character": "Frankie spirals: wide worried eyes, hand at his jaw, typing a text about seats",
+   "visual": "Frankie types nervously on his phone, wondering who saved him the seat",
+   "hook": "a seat in the lecture hall is a specific, instant memory",
+   "restraint": "no moral; the reader names the person",
+   "readability": "two lines, marked last line, blush paper, send bar and logo bar_right clear",
+   "freshness": "new premise (seat), Frankie side_eye_F_2 (new remix), after a duo, blush, bar_right"
+  },
+  "name": {
+   "answers": [
+    "a college best friend",
+    "a lab partner",
+    "a cousin in the same class",
+    "a hostel roommate"
+   ],
+   "feels": "They would be glad to learn that their small habit of saving a seat is noticed.",
+   "rejected": [
+    "Who explains the lecture after you slept?",
+    "Who shares notes the night before?",
+    "Who waits outside the exam hall?",
+    "Who sends you the attendance?",
+    "Who laughs at your bad jokes in class?",
+    "Who saves you samosas from the canteen?",
+    "Who walks with you to the viva?",
+    "Who knows your exact seat?"
+   ]
+  },
+  "weakest": "visual",
+  "fix": "none; no remix fits better today",
+  "round": 1
+ }
+}

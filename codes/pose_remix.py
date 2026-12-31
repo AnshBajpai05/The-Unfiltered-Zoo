@@ -629,6 +629,12 @@ RECIPES = {  # new file: (character, base drawing, recipe)
     "Rocky/laughing_F_3": ("laughing_F", safety_officer),
     "Leo/smug_F_4": ("smug_F", study_plan),
     "Pablo/soft_smile_F_4": ("soft_smile_F", good_news),
+    "Rocky/laughing_F_4": ("laughing_F", password_note),
+    "Coco/sleepy_F_4": ("sleepy_F", bookworm),
+    "Leo/shocked_F_4": ("proud_F", blown_up),
+    "Ginger/side_eye_F_4": ("side_eye_F", job_hunt),
+    "Rocky/scheming_F_4": ("scheming_F", unread_syllabus),
+    "Frankie/side_eye_F_2": ("side_eye_F", still_friends),
 }
 
 
