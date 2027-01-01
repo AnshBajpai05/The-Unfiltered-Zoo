@@ -1,0 +1,28 @@
+{
+ "cast": "Leo",
+ "mood": "Dry",
+ "slides": [
+  {
+   "type": "duo",
+   "left": {
+    "cast": "Rocky",
+    "pose": "laughing_F",
+    "text": "All tests passed. First try!"
+   },
+   "right": {
+    "cast": "Leo",
+    "pose": "shocked_F_2",
+    "text": "You deleted the tests.",
+    "flip": true
+   },
+   "logo": "top_left"
+  }
+ ],
+ "caption": "Green build. Zero tests. Leo read the logs.",
+ "alt": "A grey raccoon lying back laughing beside a wide-eyed lion with smoke puffs over his head. Raccoon: 'All tests passed. First try!' Lion: 'You deleted the tests.'",
+ "send_to": "the friend whose build is always green",
+ "id": "P-20270103-01",
+ "title": "First try",
+ "lead": "Rocky",
+ "hashtags": "#TheUnfilteredZoo #CodingMemes #DeveloperHumor #ProgrammerLife #TechHumor"
+}

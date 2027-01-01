@@ -1,0 +1,119 @@
+{
+ "date": "2027-01-03",
+ "items": [
+  {
+   "slot": "post_1.json",
+   "id": "P-20261213-05",
+   "kind": "post",
+   "source": {
+    "id": "P-20261213-05",
+    "kind": "post",
+    "title": "Advice Animals: Rocky",
+    "cast": "Rocky",
+    "mood": "Chaos",
+    "series": "advice",
+    "spec": {
+     "cast": "Rocky",
+     "slides": [
+      {
+       "type": "macro",
+       "top": "Buys a plant to prove he can look after things",
+       "bottom": "Plant learns to look after itself"
+      }
+     ],
+     "caption": "Thriving. Without him.",
+     "alt": "Cartoon raccoon leaning back with a smug grin. Top text: buys a plant to prove he can look after things. Bottom text: plant learns to look after itself.",
+     "send_to": "the friend whose plant survives without them"
+    },
+    "source": "trend-remixes"
+   }
+  },
+  {
+   "slot": "post_2.json",
+   "id": "Z095+Z092+Z096+Z111",
+   "kind": "post",
+   "bundle": [
+    "Z095",
+    "Z092",
+    "Z096",
+    "Z111"
+   ],
+   "source": [
+    {
+     "id": "Z095",
+     "title": "Career change",
+     "cast": "Pablo",
+     "mood": "Bittersweet",
+     "fmt": "Picture",
+     "pose": "Pablo in a work shirt sits cross-legged outside a beginner music class.",
+     "parts": [
+      "How come “you’re still so young” ends the minute I say I want to start over?"
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z092",
+     "title": "Almost dating",
+     "cast": "Frankie",
+     "mood": "Awkward",
+     "fmt": "Picture",
+     "pose": "Frankie covers his face while peeking through two fingers at a story like.",
+     "parts": [
+      "They liked a photo from 2022. I need everyone to stay calm and come over."
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z096",
+     "title": "Pocket money",
+     "cast": "Coco",
+     "mood": "Tender",
+     "fmt": "Picture",
+     "pose": "Coco examines a folded note tucked into his lunch bag.",
+     "parts": [
+      "Grandma, I earn now.",
+      "Grandma, whispering, “Then buy something your mother won’t let you.”"
+     ],
+     "kind": "post",
+     "source": "bank"
+    },
+    {
+     "id": "Z111",
+     "title": "Emergency contact",
+     "cast": "Rocky",
+     "mood": "Mischief",
+     "fmt": "Picture",
+     "pose": "Rocky grins, phone at 1%, tangled in a charging cable.",
+     "parts": [
+      "Putting me as your emergency contact is so sweet.",
+      "Put a second person."
+     ],
+     "kind": "post",
+     "source": "bank"
+    }
+   ]
+  },
+  {
+   "slot": "post_3.json",
+   "id": "Z084",
+   "kind": "post",
+   "source": {
+    "id": "Z084",
+    "title": "Remote work",
+    "cast": "Coco",
+    "mood": "Comfort",
+    "fmt": "Carousel",
+    "pose": "",
+    "parts": [
+     "I miss having a commute sometimes.",
+     "I used to have twenty minutes between a bad meeting and walking into my kitchen.",
+     "Now I’m annoyed at a potato."
+    ],
+    "kind": "post",
+    "source": "bank"
+   }
+  }
+ ]
+}

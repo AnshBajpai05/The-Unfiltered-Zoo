@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-03",
+ "host": "daily-media branch",
+ "items": [
+  {
+   "slot": "post_1",
+   "id": "P-20270103-01",
+   "title": "First try",
+   "type": "post",
+   "at": "12:15",
+   "caption": "Green build. Zero tests. Leo read the logs.",
+   "alt": "A grey raccoon lying back laughing beside a wide-eyed lion with smoke puffs over his head. Raccoon: 'All tests passed. First try!' Lion: 'You deleted the tests.'",
+   "hashtags": "#TheUnfilteredZoo #CodingMemes #DeveloperHumor #ProgrammerLife #TechHumor",
+   "media": []
+  },
+  {
+   "slot": "post_3",
+   "id": "P-20270103-03",
+   "title": "3 AM call",
+   "type": "post",
+   "at": "17:15",
+   "caption": "Ginger is awake anyway. Whoever it is, she'd pick up.",
+   "alt": "A deadpan orange cat looking sideways at the reader. Text: 'Who would you call at 3 AM without saying sorry first?'",
+   "hashtags": "#TheUnfilteredZoo #BestFriends #LateNightThoughts #Friendship #SendThisToThem",
+   "media": []
+  },
+  {
+   "slot": "post_2",
+   "id": "P-20270103-02",
+   "title": "Overtime noticed",
+   "type": "post",
+   "at": "21:15",
+   "caption": "Leo's appreciation scheme: one witness, no bonus.",
+   "alt": "A proud cartoon lion with a crown, eyes closed, one fist raised and a hand on his hip. Text: 'Verdict: your overtime was noticed. By me. Please go home.'",
+   "hashtags": "#TheUnfilteredZoo #WorkLife #OfficeHumor #Overtime #SendThisToThem",
+   "media": []
+  }
+ ]
+}

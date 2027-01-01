@@ -1,0 +1,151 @@
+{
+ "post_1": {
+  "mode": "comedy",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'You deleted the tests.' turns a green build into the bug",
+   "surprise": "expected 'Nice work'; got the green was fake",
+   "relatability": "every dev has celebrated a build that tested nothing",
+   "character": "Rocky is confidently wrong, belly-laughing over nothing; Leo gives the verdict",
+   "visual": "Leo's smoking wide-eyed panic against Rocky's happy sprawl is a second laugh",
+   "hook": "'All tests passed. First try!' opens on a dev's favourite lie",
+   "readability": "two big bubbles, logo top left in empty space, clear of faces",
+   "freshness": "new premise (tests), new poses laughing_F and shocked_F_2, Rocky/Leo pair not used this week",
+   "share": "goes to the friend whose build is always green"
+  },
+  "smile": {
+   "guess": "Great work. Ship it.",
+   "punchline": "You deleted the tests.",
+   "target": "green builds that test nothing",
+   "rejected": [
+    "Suspicious.",
+    "Run it again.",
+    "Nothing ran.",
+    "Did you commit?",
+    "It passed because it's empty.",
+    "Tests? I thought those were optional.",
+    "That's the cache.",
+    "Check the test folder."
+   ],
+   "acting": {
+    "Rocky": "lying back laughing, belly held, thrilled",
+    "Leo": "wide-eyed, jaw dropped, smoking with alarm"
+   },
+   "duel": {
+    "against": "P-20261231-01",
+    "wins_because": "same tech topic as the '// fix later' comment joke, but the turn is a reveal that reframes the celebration, in four words"
+   }
+  },
+  "weakest": "humour",
+  "fix": "none",
+  "round": 1
+ },
+ "post_2": {
+  "mode": "notice",
+  "scores": {
+   "humour": 8.5,
+   "surprise": 8.5,
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "humour": "'By me. Please go home.' is the whole appreciation scheme: one witness, no bonus",
+   "surprise": "expected praise or a thank-you; got a cold certificate of being noticed by the cat",
+   "relatability": "anyone who works past 9 PM wants this said to them",
+   "character": "Leo gives verdicts: proud, eyes closed, fist up, rules in your favour",
+   "visual": "Leo's proud fist-pump sells 'I approve of your suffering'",
+   "hook": "'This confirms your overtime was noticed.' stops a tired thumb",
+   "readability": "marked last line on brush, send bar, logo top right, sage paper",
+   "freshness": "new premise (overtime), Leo proud_F fresh, sage/top_right, Leo's last look was a duo",
+   "share": "goes to the friend still working at 10 PM"
+  },
+  "smile": {
+   "guess": "Thank you for your hard work.",
+   "punchline": "By me. Please go home.",
+   "target": "companies that notice overtime and reward it with nothing",
+   "rejected": [
+    "Overtime approved. Payment denied.",
+    "Noted. Filed. Forgotten.",
+    "Your hustle has a witness.",
+    "Rest is also a deliverable.",
+    "Logging off is a skill.",
+    "The laptop will survive without you.",
+    "Your inbox can wait. I asked.",
+    "We are proud. Not paying."
+   ],
+   "acting": {
+    "Leo": "chest out, fist raised, eyes closed, delivering a verdict"
+   },
+   "duel": {
+    "against": "P-20261231-02",
+    "wins_because": "also an official notice on work, but this one is a single-witness affection with a kind last line rather than a budget-cut gag"
+   }
+  },
+  "weakest": "humour",
+  "fix": "none",
+  "round": 1
+ },
+ "post_3": {
+  "mode": "question",
+  "scores": {
+   "relatability": 8.5,
+   "character": 8.5,
+   "visual": 8.5,
+   "hook": 8.5,
+   "readability": 8.5,
+   "freshness": 8.5,
+   "restraint": 8.5,
+   "resonance": 8.5,
+   "specificity": 8.5,
+   "share": 8.5
+  },
+  "reasons": {
+   "relatability": "one name comes to mind within a second",
+   "character": "Ginger understates: sideways glance, awake anyway, would pick up",
+   "visual": "Ginger's flat level stare reads as awake at 3 AM, no prop to contradict the warmth",
+   "hook": "'Who would you call at 3 AM' plants a name immediately",
+   "readability": "two lines, highlighted second line, send bar, logo bottom-left",
+   "freshness": "new question, Ginger deadpan_F fresh, cream paper, bar_left, last Ginger look was a duo",
+   "restraint": "no moral; the question ends and the reader supplies the name",
+   "resonance": "'without saying sorry first' names a real feeling in five words",
+   "specificity": "expected 'who is your best friend'; got the 3 AM sorry detail",
+   "share": "goes to the friend who picks up at 3 AM"
+  },
+  "name": {
+   "rejected": [
+    "Who knows your real laugh?",
+    "Who gets your worst texts?",
+    "Who would you call after a bad exam?",
+    "Who do you tell first?",
+    "Who knows your coffee order?",
+    "Who stays on the phone until you fall asleep?",
+    "Who would drive to you at midnight?",
+    "Who never says 'it's late'?"
+   ],
+   "answers": [
+    "the friend who picks up on the first ring",
+    "a sibling",
+    "the roommate who is always awake"
+   ],
+   "feels": "being named as the person you never have to apologise to is a compliment"
+  },
+  "weakest": "humour",
+  "fix": "none",
+  "round": 1
+ }
+}

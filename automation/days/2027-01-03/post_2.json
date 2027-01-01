@@ -1,0 +1,26 @@
+{
+ "cast": "Leo",
+ "mood": "Dry",
+ "format": "notice",
+ "slides": [
+  {
+   "type": "notice",
+   "cast": "Leo",
+   "pose": "proud_F",
+   "lines": [
+    "Verdict: your overtime was noticed.",
+    "By me. Please go home."
+   ],
+   "send": "Send it to someone still online.",
+   "logo": "top_right",
+   "tone": "sage"
+  }
+ ],
+ "caption": "Leo's appreciation scheme: one witness, no bonus.",
+ "alt": "A proud cartoon lion with a crown, eyes closed, one fist raised and a hand on his hip. Text: 'Verdict: your overtime was noticed. By me. Please go home.'",
+ "send_to": "the friend still working at 10 PM",
+ "id": "P-20270103-02",
+ "title": "Overtime noticed",
+ "lead": "Leo",
+ "hashtags": "#TheUnfilteredZoo #WorkLife #OfficeHumor #Overtime #SendThisToThem"
+}

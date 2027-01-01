@@ -80,6 +80,19 @@
    "layout": "duo",
    "expr": "shocked_F_4",
    "key": "2027-01-02_post_1_P-20270102-01#1"
+  },
+  {
+   "art": "pose:shocked_F_2.png:m",
+   "layout": "duo",
+   "expr": "shocked_F_2",
+   "key": "2027-01-03_post_1_P-20270103-01#1"
+  },
+  {
+   "art": "pose:proud_F.png:n",
+   "layout": "notice",
+   "expr": "proud_F",
+   "logo": "top_right",
+   "key": "2027-01-03_post_2_P-20270103-02#1"
   }
  ],
  "Coco": [
@@ -386,6 +399,12 @@
    "expr": "scheming_F_4",
    "logo": "top_left",
    "key": "2027-01-02_post_2_P-20270102-02#1"
+  },
+  {
+   "art": "pose:laughing_F.png:n",
+   "layout": "duo",
+   "expr": "laughing_F",
+   "key": "2027-01-03_post_1_P-20270103-01#1"
   }
  ],
  "Ginger": [
@@ -507,6 +526,13 @@
    "layout": "duo",
    "expr": "side_eye_F_4",
    "key": "2027-01-02_post_1_P-20270102-01#1"
+  },
+  {
+   "art": "pose:deadpan_F.png:n",
+   "layout": "notice",
+   "expr": "deadpan_F",
+   "logo": "bar_left",
+   "key": "2027-01-03_post_3_P-20270103-03#1"
   }
  ],
  "Pablo": [
